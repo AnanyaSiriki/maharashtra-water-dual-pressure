@@ -1,7 +1,7 @@
-scenario,year,direct_incremental_mld,indirect_mld,indirect_mld_low,indirect_mld_high
-high,2030,21.681,224.327,74.199,281.847
-high,2035,59.145,440.561,145.722,553.525
-low,2030,1.35,75.982,25.132,95.464
-low,2035,2.7,75.982,25.132,95.464
-mid,2030,1.35,75.982,25.132,95.464
-mid,2035,2.7,75.982,25.132,95.464
+scenario,year,direct_incremental_mld,indirect_total_mld,indirect_incremental_mld,indirect_total_mld_low,indirect_incremental_mld_low,indirect_total_mld_high,indirect_incremental_mld_high
+high,2030,21.681,224.327,148.345,74.199,49.067,281.847,186.383
+high,2035,59.145,440.561,364.579,145.722,120.59,553.525,458.061
+low,2030,1.35,75.982,0.0,25.132,0.0,95.464,0.0
+low,2035,2.7,75.982,0.0,25.132,0.0,95.464,0.0
+mid,2030,1.35,75.982,0.0,25.132,0.0,95.464,0.0
+mid,2035,2.7,75.982,0.0,25.132,0.0,95.464,0.0

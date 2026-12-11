@@ -1,6 +1,6 @@
 # S7 review: Outputs
 
-Generated 2026-12-11T17:07:25. Output fingerprint `d5ed5e813415dadb`.
+Generated 2026-12-12T01:03:54. Output fingerprint `2ac7273f2c5c3354`.
 
 **Automatic review: PASSED** (5 pass, 0 warn, 0 fail)
 
@@ -14,7 +14,7 @@ Generated 2026-12-11T17:07:25. Output fingerprint `d5ed5e813415dadb`.
 
 ## Notes from the stage
 
-- 629 numbers written; publishable = True
+- 641 numbers written; publishable = True
 
 ## Outputs
 

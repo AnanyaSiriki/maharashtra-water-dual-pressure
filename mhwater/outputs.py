@@ -46,12 +46,14 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
     labels = [f"{blend.get(r.demand_scenario, r.demand_scenario)} | {feed.get(r.feedstock_scenario, r.feedstock_scenario)} | {r.year}"
               for r in tab.itertuples()]
     x = np.arange(len(tab))
-    for i, q in enumerate(["allocated", "diversion", "net_new"]):
+    # net-new is not estimated (state-level irrigation proxy), so it is not drawn as a zero bar
+    for i, q in enumerate(["allocated", "diversion"]):
         if q in tab:
-            ax.bar(x + (i - 1) * 0.27, tab[q], width=0.27, label={"allocated": "Allocated", "diversion": "Diversion", "net_new": "Net-new (not estimated)"}[q])
+            ax.bar(x + (i - 0.5) * 0.38, tab[q], width=0.38,
+                   label={"allocated": "Allocated", "diversion": "Diversion (maize water)"}[q])
     ax.set_xticks(x, labels, fontsize=8, rotation=40, ha="right")
     ax.set_ylabel("Incremental blue water vs 2025 (MCM/yr)")
-    ax.set_title("Ethanol: incremental blue water by accounting framing (never summed)")
+    ax.set_title("Ethanol: incremental blue water by accounting framing (never summed; net-new not estimated)")
     ax.axhline(0, color="k", lw=0.6)
     ax.legend(frameon=False)
     _save(fig, out / "fig2_ethanol_by_framing.png", synthetic)
@@ -115,6 +117,12 @@ def numbers(stage_dir: dict[str, Path], synthetic: bool) -> dict:
     d = pd.read_csv(stage_dir["S3"] / "dc_incremental.csv")
     for (sc, yr), v in d.groupby(["scenario", "year"])["incremental_mld"].sum().items():
         put(f"dc.inc_mld.{sc}.{yr}", v, "S3/dc_incremental.csv", "sum over clusters")
+    ind = stage_dir["S3"] / "dc_indirect.csv"
+    if ind.exists():
+        for row in _indirect_table(pd.read_csv(ind)).itertuples():
+            put(f"dc.ind_total_mld.{row.scenario}.{row.year}", row.indirect_total_mld, "S3/dc_indirect.csv", "fleet total")
+            put(f"dc.ind_inc_mld.{row.scenario}.{row.year}", row.indirect_incremental_mld, "S3/dc_indirect.csv",
+                "fleet total minus the same scenario's 2025 total")
     e = pd.read_csv(stage_dir["S5"] / "ethanol_isr.csv")
     hcols = [c for c in e.columns if c.startswith("hotspot_")]
     for (ds, fs, yr, fr, sy), g in e.groupby(["demand_scenario", "feedstock_scenario", "year", "framing", "stress_year"]):
@@ -252,6 +260,21 @@ def _save_noTight(fig, path: Path, synthetic: bool):
 
 
 # ---------------------------------------------------------------- results export
+def _indirect_table(ic: pd.DataFrame) -> pd.DataFrame:
+    """Indirect water is computed for the whole fleet (a total). Report the total and the increment over the
+    same scenario's 2025 value, so that it can sit beside the incremental direct water."""
+    ic = ic.copy()
+    base = ic[ic["year"] == 2025].set_index("scenario")
+    out = ic[ic["year"] != 2025][["scenario", "year"]].copy()
+    for src, tot in (("indirect_mld", "indirect_total_mld"), ("indirect_mld_low", "indirect_total_mld_low"),
+                     ("indirect_mld_high", "indirect_total_mld_high")):
+        if src in ic:
+            vals = ic.loc[ic["year"] != 2025, src].to_numpy()
+            out[tot] = vals
+            out[tot.replace("total", "incremental")] = vals - base.loc[out["scenario"], src].to_numpy()
+    return out
+
+
 def export_results(stage_dir: dict[str, Path], nums: dict, results: Path) -> list[Path]:
     """results/numbers.json plus the summary tables the paper cites."""
     tabs = results / "tables"
@@ -269,8 +292,7 @@ def export_results(stage_dir: dict[str, Path], nums: dict, results: Path) -> lis
     ind = stage_dir["S3"] / "dc_indirect.csv"
     if ind.exists():
         ic = pd.read_csv(ind)
-        t2 = t2.merge(ic[[c for c in ic.columns if c in ("scenario", "year") or c.startswith("indirect_mld")]],
-                      on=["scenario", "year"], how="left")
+        t2 = t2.merge(_indirect_table(ic), on=["scenario", "year"], how="left")
     made.append(_w(t2.round(3), tabs / "table2_datacentre_mld.csv"))
     e = pd.read_csv(stage_dir["S5"] / "ethanol_isr.csv")
     hcols = [c for c in e.columns if c.startswith("hotspot_")]

@@ -118,9 +118,9 @@
     "n_warn": 0
   },
   "S7": {
-    "ran_at": "2026-12-11T17:07:25",
+    "ran_at": "2026-12-12T01:03:54",
     "auto_pass": true,
-    "fingerprint": "d5ed5e813415dadb",
+    "fingerprint": "2ac7273f2c5c3354",
     "outputs": [
       "outputs/S7/fig2_ethanol_by_framing.png",
       "outputs/S7/fig3_datacentre_scenarios.png",

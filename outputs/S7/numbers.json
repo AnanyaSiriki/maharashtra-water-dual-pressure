@@ -672,6 +672,66 @@
       "source": "S3/dc_incremental.csv",
       "how": "sum over clusters"
     },
+    "dc.ind_total_mld.low.2030": {
+      "value": 75.98178431999999,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.low.2030": {
+      "value": 0.0,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
+    "dc.ind_total_mld.low.2035": {
+      "value": 75.98178431999999,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.low.2035": {
+      "value": 0.0,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
+    "dc.ind_total_mld.mid.2030": {
+      "value": 75.98178431999999,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.mid.2030": {
+      "value": 0.0,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
+    "dc.ind_total_mld.mid.2035": {
+      "value": 75.98178431999999,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.mid.2035": {
+      "value": 0.0,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
+    "dc.ind_total_mld.high.2030": {
+      "value": 224.32717275428573,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.high.2030": {
+      "value": 148.34538843428572,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
+    "dc.ind_total_mld.high.2035": {
+      "value": 440.56104768,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total"
+    },
+    "dc.ind_inc_mld.high.2035": {
+      "value": 364.57926336,
+      "source": "S3/dc_indirect.csv",
+      "how": "fleet total minus the same scenario's 2025 total"
+    },
     "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2015-16.0.025": {
       "value": 3.0,
       "source": "S5/ethanol_isr.csv",

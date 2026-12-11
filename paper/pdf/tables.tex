@@ -24,13 +24,14 @@ Cane-heavy & 1,667.0 & 2,218.1 & −1.0 & 1.8\\
 Grain pivot & −451.1 & −135.3 & 68.8 & 79.4\\
 Zero diversion & −821.5 & −546.8 & 58.2 & 67.6\\
 \bottomrule\end{tabular}}
-\newcommand{\tabDC}{\begin{tabular}{@{}llrrr@{}}\toprule Scenario & Year & Direct & Indirect & Indirect range\\\midrule
-High & 2030 & 21.68 & 224.3 & 74.2--281.8\\
-High & 2035 & 59.15 & 440.6 & 145.7--553.5\\
-Low & 2030 & 1.35 & 76.0 & 25.1--95.5\\
-Low & 2035 & 2.70 & 76.0 & 25.1--95.5\\
-Mid & 2030 & 1.35 & 76.0 & 25.1--95.5\\
-Mid & 2035 & 2.70 & 76.0 & 25.1--95.5\\
+\newcommand{\tabDC}{\begin{tabular}{@{}llrrrr@{}}\toprule & & Direct & \multicolumn{3}{c}{Indirect}\\\cmidrule(l){4-6}
+Scenario & Year & $\Delta$ & Total & $\Delta$ & $\Delta$ range\\\midrule
+Low & 2030 & 1.35 & 76.0 & 0.0 & 0.0--0.0\\
+Low & 2035 & 2.70 & 76.0 & 0.0 & 0.0--0.0\\
+Mid & 2030 & 1.35 & 76.0 & 0.0 & 0.0--0.0\\
+Mid & 2035 & 2.70 & 76.0 & 0.0 & 0.0--0.0\\
+High & 2030 & 21.68 & 224.3 & 148.3 & 49.1--186.4\\
+High & 2035 & 59.15 & 440.6 & 364.6 & 120.6--458.1\\
 \bottomrule\end{tabular}}
 \newcommand{\tabHot}{\begin{tabular}{@{}llcccc@{}}\toprule Blend & Feedstock & 2.5\% & 5\% & 10\% & 5\% (diversion)\\\midrule
 20\% hold & Current mix & 0 & 0 & 0 & 0\\
@@ -52,15 +53,15 @@ Pune (PMC) & 2035 & 8.79 & 1,110 & 0.79 & no\\
 Thane (TMC) & 2030 & 2.95 & 590 & 0.50 & yes\\
 Thane (TMC) & 2035 & 8.19 & 590 & 1.39 & yes\\
 \bottomrule\end{tabular}}
-\newcommand{\tabSobol}{\begin{tabular}{@{}llrr@{}}\toprule Sector & Factor & $S_1$ & $S_T$\\\midrule
-Ethanol & Crop-coefficient scale & 0.23 & 0.23\\
-Ethanol & Molasses allocation & 0.60 & 0.60\\
-Ethanol & Molasses yield & 0.17 & 0.17\\
-Data centre & WUE, closed-loop & 0.01 & 0.00\\
-Data centre & WUE, hybrid & 0.01 & 0.01\\
-Data centre & WUE, evaporative & 0.05 & 0.04\\
-Data centre & Load factor & 0.19 & 0.20\\
-Data centre & High-path realisation (2030) & 0.74 & 0.74\\
+\newcommand{\tabSobol}{\begin{tabular}{@{}llrrc@{}}\toprule Sector & Factor & $S_1$ & $S_T$ & $S_T$ 95\% CI\\\midrule
+Ethanol & Crop-coefficient scale & 0.23 & 0.23 & 0.20--0.26\\
+Ethanol & Molasses allocation & 0.60 & 0.60 & 0.55--0.67\\
+Ethanol & Molasses yield & 0.17 & 0.17 & 0.15--0.20\\
+Data centre & WUE, closed-loop & 0.01 & 0.00 & 0.00--0.01\\
+Data centre & WUE, hybrid & 0.01 & 0.01 & 0.01--0.02\\
+Data centre & WUE, evaporative & 0.05 & 0.04 & 0.04--0.05\\
+Data centre & Load factor & 0.19 & 0.20 & 0.18--0.23\\
+Data centre & High-path realisation (2030) & 0.74 & 0.74 & 0.67--0.82\\
 \bottomrule\end{tabular}}
 \newcommand{\tabOv}{\begin{tabular}{@{}lrrr@{}}\toprule Stress year & Combinations & Ethanol hotspots (max) & Overlap\\\midrule
 2015-16 & 144 & 3 & 0\\
@@ -73,3 +74,24 @@ Current mix & 2 & 3 & 5 & Ahmadnagar, Pune, Solapur & Ahmadnagar, Pune, Sangli, 
 Grain pivot & 0 & 0 & 0 & -- & --\\
 Zero diversion & 0 & 0 & 0 & -- & --\\
 \hline\end{tabular}}
+\newcommand{\tabExp}{\begin{tabular}{@{}lccccc>{\raggedright\arraybackslash}p{0.62in}@{}}\toprule $\theta$ & Strict & Exposure & A & B & C & District\\\midrule
+2.5\% & 0 & 12 & 0 & 0 & 0 & Thane\\
+5\% & 0 & 0 & 0 & 0 & 0 & --\\
+10\% & 0 & 0 & 0 & 0 & 0 & --\\
+\bottomrule\end{tabular}}
+\newcommand{\tabProv}{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{1.35in}>{\raggedright\arraybackslash}p{0.8in}@{}}\toprule Input & Source & Type\\\midrule
+Climate (2010--2025) & IMD gridded rainfall and temperature & Gov. primary\\
+Crop area, production & DES district series, 2010--11 to 2022--23 & Gov. primary\\
+Groundwater & CGWB 2025 district table; categories from stage of extraction & Gov. primary, derived class\\
+Irrigated area, GW share & State fractions with district net-irrigated share & Proxy (state level)\\
+Reservoir storage & WRD regional bulletins, 15 October & Gov. primary, regional\\
+Drought 2026 & Relief and Rehabilitation GRs and annexures & Gov. primary (read)\\
+Drought 2024, 2015--16 & IMD rainfall departure $\le -20\%$ & Derived\\
+Sugar statistics & Sugar Commissionerate, 2020--21 to 2024--25 & Gov. primary, transcribed\\
+Distillery capacity & State capacity, allocated top-down & Gov. secondary + allocation\\
+Molasses recovery, allocation & Secondary price and recovery leads & Assumed / derived\\
+Data-centre capacity & Broker city shares; facility disclosures & Broker / operator\\
+PUE, WUE & Industry survey; operator and literature ranges & Secondary\\
+Grid water intensity & CEA specific water use $\times$ national thermal share & Gov. primary + placeholder share\\
+Municipal supply & BMC, TMC: secondary reports; PMC, NMMC: researcher-supplied & Secondary / researcher\\
+\bottomrule\end{tabular}}
