@@ -210,7 +210,7 @@ abstract = """
 <p><b>Highlights</b></p>
 <ul>
 <li>Ethanol blending and data centres are compared on one water-stress scale.</li>
-<li>Feedstock mix, not blend share, sets the sign of ethanol's water increment.</li>
+<li>The feedstock mix sets the sign of ethanol's water increment.</li>
 <li>Ethanol stress is inland and groundwater-driven; data-centre demand is coastal.</li>
 <li>No overlap of ethanol and data-centre hotspots in all 432 scenario combinations.</li>
 <li>Hotspot lists change if districts are labelled by taluka-level groundwater status.</li>
