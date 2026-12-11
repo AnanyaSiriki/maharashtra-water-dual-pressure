@@ -64,7 +64,7 @@ run_pipeline.py  stage runner with input fingerprints
 Requires Python 3.10 or later.
 
 ```bash
-git clone https://github.com/<owner>/maharashtra-water-dual-pressure.git
+git clone https://github.com/AnanyaSiriki/maharashtra-water-dual-pressure.git
 cd maharashtra-water-dual-pressure
 pip install -r requirements.txt
 

@@ -237,7 +237,7 @@ H1 is supported where ethanol keeps cane-heavy feedstock; H2 is supported; H3 is
 
 **CRediT author contributions:** [PLACEHOLDER: conceptualisation, methodology, software, formal analysis, investigation, data curation, writing].
 **Funding:** [PLACEHOLDER].
-**Data and code availability:** Pipeline code, configuration, decision log and the logged raw-file manifest (with SHA-256 hashes) are at [GitHub URL: PLACEHOLDER]; an archived release will be deposited at [Zenodo DOI: PLACEHOLDER]. Files whose licence does not permit redistribution are listed with source URLs instead.
+**Data and code availability:** Pipeline code, configuration, decision log and the logged raw-file manifest (with SHA-256 hashes) are at https://github.com/AnanyaSiriki/maharashtra-water-dual-pressure; an archived release will be deposited at [Zenodo DOI: PLACEHOLDER]. Files whose licence does not permit redistribution are listed with source URLs instead.
 **Competing interests:** [PLACEHOLDER: declare none or list].
 **Use of AI tools:** [PLACEHOLDER: declare drafting and analysis assistance as required by the journal].
 
