@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.11.19)  12 DEC 2026 00:11
+This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.11.19)  12 DEC 2026 00:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -864,10 +864,22 @@ Underfull \hbox (badness 4518) in paragraph at lines 87--88
  [] [] [][][][][][] [] [][][] []
  []
 
-(./refs.tex
-Underfull \hbox (badness 1264) in paragraph at lines 6--7
-\TU/TeXGyreTermes(0)/m/it/9 Int. J. Life Cycle Assess.\TU/TeXGyreTermes(0)/m/n/
-9 , vol. 23, pp. 368–378, 2018, doi:
+(./refs_conf.tex
+Underfull \hbox (badness 1082) in paragraph at lines 4--5
+[]\TU/TeXGyreTermes(0)/m/n/9 L. Rosa, M. Sangiorgio, B. R. Scanlon, M. Mazzotti
+, J. A.
+ []
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 4--5
+\TU/TeXGyreTermes(0)/m/n/9 ters are located in water-stressed areas,” \TU/TeXGy
+reTermes(0)/m/it/9 Environ. Sci. Tech-
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 4--5
+\TU/TeXGyreTermes(0)/m/it/9 nol.\TU/TeXGyreTermes(0)/m/n/9 , vol. 60, no. 39, p
+p. 27780–27791, Oct. 2026, doi:
  []
 
 
@@ -875,6 +887,12 @@ Package balance Warning: You have called \balance in second column
 (balance)                Columns might not be balanced.
 
 [5]
+Underfull \hbox (badness 1264) in paragraph at lines 6--7
+\TU/TeXGyreTermes(0)/m/it/9 Int. J. Life Cycle Assess.\TU/TeXGyreTermes(0)/m/n/
+9 , vol. 23, pp. 368–378, 2018, doi:
+ []
+
+
 Underfull \hbox (badness 3849) in paragraph at lines 14--15
 []\TU/TeXGyreTermes(0)/m/n/9 NITI Aayog and Ministry of Petroleum and Natural G
 as,
@@ -889,12 +907,12 @@ Package rerunfilecheck Info: File `conf.out' has not changed.
 (rerunfilecheck)             Checksum: F2F5BD80BAE5941FB655461C1150AF35;2428.
  ) 
 Here is how much of TeX's memory you used:
- 20065 strings out of 476846
- 367838 string characters out of 5803823
+ 20066 strings out of 476846
+ 367874 string characters out of 5803823
  1954627 words of memory out of 5000000
- 41745 multiletter control sequences out of 15000+600000
+ 41746 multiletter control sequences out of 15000+600000
  561121 words of font info for 86 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 101i,9n,128p,1140b,544s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 101i,9n,128p,1140b,542s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on conf.pdf (6 pages).

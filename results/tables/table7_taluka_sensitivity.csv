@@ -1,0 +1,17 @@
+demand_scenario,feedstock_scenario,year,n_A,districts_A,n_B,districts_B,n_C,districts_C
+e20_hold,cane_heavy,2030,1,Jalgaon,1,Jalgaon,1,Jalgaon
+e20_hold,cane_heavy,2035,1,Jalgaon,1,Jalgaon,1,Jalgaon
+e20_hold,current_mix,2030,0,,0,,0,
+e20_hold,current_mix,2035,0,,0,,0,
+e20_hold,grain_pivot,2030,0,,0,,0,
+e20_hold,grain_pivot,2035,0,,0,,0,
+e20_hold,zero_diversion,2030,0,,0,,0,
+e20_hold,zero_diversion,2035,0,,0,,0,
+higher_blend,cane_heavy,2030,3,Ahmadnagar;Jalgaon;Solapur,5,Ahmadnagar;Jalgaon;Nashik;Pune;Solapur,7,Ahmadnagar;Jalgaon;Nashik;Pune;Sangli;Satara;Solapur
+higher_blend,cane_heavy,2035,3,Ahmadnagar;Jalgaon;Solapur,5,Ahmadnagar;Jalgaon;Nashik;Pune;Solapur,7,Ahmadnagar;Jalgaon;Nashik;Pune;Sangli;Satara;Solapur
+higher_blend,current_mix,2030,2,Ahmadnagar;Solapur,3,Ahmadnagar;Pune;Solapur,5,Ahmadnagar;Pune;Sangli;Satara;Solapur
+higher_blend,current_mix,2035,2,Ahmadnagar;Solapur,3,Ahmadnagar;Pune;Solapur,5,Ahmadnagar;Pune;Sangli;Satara;Solapur
+higher_blend,grain_pivot,2030,0,,0,,0,
+higher_blend,grain_pivot,2035,0,,0,,0,
+higher_blend,zero_diversion,2030,0,,0,,0,
+higher_blend,zero_diversion,2035,0,,0,,0,

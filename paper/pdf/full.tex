@@ -10,6 +10,7 @@
 \newcommand{\floatMun}{\begin{table}[!t]\caption{Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply.}\centering\footnotesize\resizebox{\columnwidth}{!}{\tabMun}\end{table}}
 \newcommand{\floatOv}{\begin{table}[!t]\caption{Overlap between ethanol and data-centre hotspot districts (5\% threshold).}\centering\footnotesize\tabOv\end{table}\figbox{figure}{\columnwidth}{fig7_overlap_map.png}{Fig.~7. Overlap test for 2030 (2015--16 stress year): ethanol hotspot districts and data-centre hotspot districts; no district is flagged for both.}}
 \newcommand{\floatSobol}{\begin{table}[!t]\caption{Sobol indices for 2030 outputs (first-order $S_1$, total-order $S_T$). Factors with zero indices omitted.}\centering\footnotesize\tabSobol\end{table}\figbox{figure}{0.92\columnwidth}{fig6_sobol_eth.png}{Fig.~6a. Sobol indices, ethanol model (2030).}\figbox{figure}{0.92\columnwidth}{fig6_sobol_dc.png}{Fig.~6b. Sobol indices, data-centre model (2030).}}
+\newcommand{\floatTal}{\begin{table}[!t]\caption{Sensitivity of 2035 ethanol hotspots (5\% threshold, \emph{higher-blend}, 2026 stress year, allocated framing) to the district stress label. Rule A: district CGWB category (baseline). Rule B: A plus districts holding a critical or over-exploited taluka (Nashik, Pune). Rule C: B plus districts holding a semi-critical taluka (Akola, Satara, Sangli). Increments and headroom are unchanged; only the label changes.}\label{tab:tal}\centering\footnotesize\resizebox{\columnwidth}{!}{\tabTal}\end{table}}
 \begin{document}
 \twocolumn[\ieeetitle{Water Demand Under Dual Pressure: Matched-Scale Water Stress from Ethanol Blending and Data-Centre Expansion in Maharashtra, India, 2025--2035}
 \ieeeauthors\vspace{6pt}]
@@ -18,10 +19,25 @@ Abstract---Ethanol blending and data-centre growth are both expanding rapidly in
 \end{ieeeabstract}
 \noindent\small\textbf{\textit{Index Terms}---\textit{ethanol blending; data centres; water stress; groundwater; spatial decoupling; Maharashtra}}
 \normalsize
+\noindent\small\textbf{\textit{Highlights}}
+\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\topsep}{1pt}
+\item Ethanol blending and data centres are compared on one water-stress scale.
+\item Feedstock mix, not blend share, sets the sign of ethanol's water increment.
+\item Ethanol stress is inland and groundwater-driven; data-centre demand is coastal.
+\item No overlap of ethanol and data-centre hotspots in all 432 scenario combinations.
+\item Hotspot lists change if districts are labelled by taluka-level groundwater status.
+\end{itemize}
+\normalsize
 \input{body.tex}
 \section*{Data and Code Availability}
 Pipeline code, configuration, the decision log (D-01 to D-34) and the logged raw-file manifest with SHA-256 hashes are available at \url{https://github.com/AnanyaSiriki/maharashtra-water-dual-pressure}; an archived release will be deposited with a DOI. Files whose licences do not permit redistribution are listed with their source addresses.
-\section*{Acknowledgment}
-[To be completed by the authors. Per IEEE policy, the use of AI tools in preparing this work, and the sections where they were used, should be disclosed here.]
+\section*{CRediT authorship contribution statement}
+\textbf{A. Siriki:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft. \textbf{A. K.} and \textbf{S. C.:} Supervision, Writing -- review and editing. \emph{[Draft allocation; to be confirmed by all authors.]}
+\section*{Declaration of competing interest}
+\emph{[To be confirmed by the authors before submission.]}
+\section*{Funding}
+\emph{[To be confirmed by the authors before submission; list any funder and grant number, or state that no external funding was received.]}
+\section*{Acknowledgment and AI disclosure}
+An AI assistant (Claude, Anthropic) was used to help write and run the analysis code, to check numbers against the pipeline outputs and to draft and edit the manuscript text. The authors specified the research design, reviewed the outputs and take responsibility for the content.
 {\footnotesize\input{refs.tex}}
 \end{document}
