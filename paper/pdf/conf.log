@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.11.19)  12 DEC 2026 00:04
+This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.11.19)  12 DEC 2026 00:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -854,15 +854,21 @@ Underfull \vbox (badness 2401) has occurred while \output is active []
  [4]
 Underfull \vbox (badness 2213) has occurred while \output is active []
 
- (./refs.tex
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmtt' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+Underfull \hbox (badness 4518) in paragraph at lines 87--88
+\TU/TeXGyreTermes(0)/m/n/10 raw-file manifest are available at []$[][][][][] []
+ [] [] [][][][][][] [] [][][] []
+ []
+
+(./refs.tex
 Underfull \hbox (badness 1264) in paragraph at lines 6--7
 \TU/TeXGyreTermes(0)/m/it/9 Int. J. Life Cycle Assess.\TU/TeXGyreTermes(0)/m/n/
 9 , vol. 23, pp. 368–378, 2018, doi:
  []
-
-
-Underfull \vbox (badness 1735) has occurred while \output is active []
-
 
 
 Package balance Warning: You have called \balance in second column
@@ -883,12 +889,12 @@ Package rerunfilecheck Info: File `conf.out' has not changed.
 (rerunfilecheck)             Checksum: F2F5BD80BAE5941FB655461C1150AF35;2428.
  ) 
 Here is how much of TeX's memory you used:
- 20057 strings out of 476846
- 367696 string characters out of 5803823
+ 20065 strings out of 476846
+ 367838 string characters out of 5803823
  1954627 words of memory out of 5000000
- 41739 multiletter control sequences out of 15000+600000
- 561113 words of font info for 85 fonts, out of 8000000 for 9000
+ 41745 multiletter control sequences out of 15000+600000
+ 561121 words of font info for 86 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 101i,9n,128p,1140b,542s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 101i,9n,128p,1140b,544s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on conf.pdf (6 pages).
