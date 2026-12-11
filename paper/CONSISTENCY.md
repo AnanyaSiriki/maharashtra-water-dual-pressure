@@ -39,13 +39,13 @@ All three papers (11-page IEEE `paper/pdf/full.tex`, 6-page IEEE `paper/pdf/conf
 | Indirect DC increment, high 2030 / 2035 | 148.3 (49.1–186.4) / 364.6 (120.6–458.1) MLD | table2 |
 | Indirect DC increment, low = mid | 0 | table2 |
 | Direct + indirect increment, high 2035 | 423.7 MLD = 154.7 Mm³/yr | derived |
-| Ethanol cane-heavy 2035 / DC high 2035 increment | ≈14× (direct alone ≈100×) | derived |
+| Ethanol cane-heavy 2035 / DC high 2035 increment | ≈14× (direct alone ≈100×); a comparison of two specified scenario increments over 2025, not of total sectoral use | derived |
 | Indirect / direct increment, high 2035 | ≈6× | derived |
 | DC high 2035 increment as share of state extraction (16,570 Mm³) | 0.9% | derived |
 | Navi Mumbai ISR_mun, high 2030 / 2035 | 2.92% / 7.96% | table4 |
 | Strict overlap, 432 combinations (incl. net-new) | 0 | S5/overlap.csv |
 | Exposure overlap at 5% and 10%, 288 combinations (allocated, diversion) | 0 | table8_exposure_overlap |
-| Exposure overlap at 2.5% | Thane, 12 of 288 (cane-heavy, allocated, high DC; ethanol ISR_gw 2.7–4.1%, Thane classed safe) | table8_exposure_overlap |
+| Exposure overlap at 2.5% | Thane, 12 of 288 (cane-heavy, allocated, high DC; ethanol ISR_gw 2.7–4.1%). Not a strict hotspot on either side (groundwater safe; NMMC deficit undocumented): a threshold-sensitive exposure signal, not an established conflict | table8_exposure_overlap |
 | Sobol S_T (95% bootstrap CI), molasses allocation | 0.60 (0.55–0.67) | S6/eth_sobol.csv |
 | Sobol S_T, high-path realisation | 0.74 (0.67–0.82) | S6/dc_sobol.csv |
-| Sobol S_1 intervals | wide (e.g. molasses allocation −0.58 to 1.92): S_1 not resolved at base 512 | S6 |
+| Sobol S_1 intervals | untruncated percentile bootstrap, wide (e.g. molasses allocation −0.58 to 1.92): a negative bound is estimator variance, not a negative contribution; S_1 not resolved at base 512, only S_T interpreted | S6 |

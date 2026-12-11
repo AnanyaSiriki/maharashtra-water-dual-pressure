@@ -49,6 +49,11 @@ H = {  # label: string that must appear (as printed, rounded)
     "combinations": "432",
     "exposure 2.5% Thane": "Thane",
 }
+REQUIRED = {  # qualifications every paper must carry (review of 12 Dec 2026)
+    "S1 interval is estimator variance": r"(untruncated|not a negative contribution)",
+    "Thane exposure is not a strict hotspot": r"threshold-sensitive exposure signal",
+    "14x is a scenario-pair comparison": r"not (a comparison of )?total sectoral (water )?use",
+}
 FORBIDDEN = {  # superseded statements
     "old diversion definition": r"caused only by shifting cane",
     "storage called share of supply": r"(storage|surface)[^.]{0,60}(?<!not a )share of (local|annual) supply",
@@ -66,6 +71,7 @@ for name, pdf in PAPERS.items():
     t = text(pdf)
     miss = [k for k, v in H.items() if v not in t]
     bad = [k for k, rx in FORBIDDEN.items() if re.search(rx, t)]
+    bad += [f"missing qualification: {k}" for k, rx in REQUIRED.items() if not re.search(rx, t)]
     print(f"{name}: {len(H) - len(miss)}/{len(H)} headline values found; superseded wording: {bad or 'none'}")
     for k in miss:
         print(f"   MISSING {k}: '{H[k]}'")
