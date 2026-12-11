@@ -12,6 +12,14 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
+SOBOL_LABELS = {
+    "kc_scale": "Crop-coefficient scale", "alloc_molasses": "Molasses allocation", "yield_molasses": "Molasses yield",
+    "yield_cane_juice": "Cane-juice yield", "yield_maize": "Maize yield", "yield_fci_rice": "FCI-rice yield",
+    "yield_damaged_foodgrains": "Damaged-foodgrain yield", "wue_closed_loop_air_cooled": "WUE, closed-loop",
+    "wue_hybrid": "WUE, hybrid", "wue_evaporative": "WUE, evaporative", "load_factor": "Load factor",
+    "real_low_2030": "Low-path realisation (2030)", "real_mid_2030": "Mid-path realisation (2030)",
+    "real_high_2030": "High-path realisation (2030)"}
+
 STAMP = "NOT FOR PUBLICATION - built from SYNTHETIC test fixtures"
 
 
@@ -32,14 +40,18 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
     tot = sub.groupby(["demand_scenario", "feedstock_scenario", "year", "quantity"])["incremental_m3_per_yr"].sum() / 1e6
     tab = tot.unstack("quantity").reset_index()
     fig, ax = plt.subplots(figsize=(11, 5))
-    labels = [f"{r.demand_scenario} | {r.feedstock_scenario} | {r.year}" for r in tab.itertuples()]
+    blend = {"e20_hold": "20% Hold", "higher_blend": "27/30% Blend"}
+    feed = {"current_mix": "Current mix", "cane_heavy": "Cane-heavy", "grain_pivot": "Grain pivot",
+            "zero_diversion": "Zero diversion"}
+    labels = [f"{blend.get(r.demand_scenario, r.demand_scenario)} | {feed.get(r.feedstock_scenario, r.feedstock_scenario)} | {r.year}"
+              for r in tab.itertuples()]
     x = np.arange(len(tab))
     for i, q in enumerate(["allocated", "diversion", "net_new"]):
         if q in tab:
-            ax.bar(x + (i - 1) * 0.27, tab[q], width=0.27, label=q)
+            ax.bar(x + (i - 1) * 0.27, tab[q], width=0.27, label={"allocated": "Allocated", "diversion": "Diversion", "net_new": "Net-new (not estimated)"}[q])
     ax.set_xticks(x, labels, fontsize=8, rotation=40, ha="right")
     ax.set_ylabel("Incremental blue water vs 2025 (MCM/yr)")
-    ax.set_title("Ethanol: net-new blue water by accounting framing (never summed)")
+    ax.set_title("Ethanol: incremental blue water by accounting framing (never summed)")
     ax.axhline(0, color="k", lw=0.6)
     ax.legend(frameon=False)
     _save(fig, out / "fig2_ethanol_by_framing.png", synthetic)
@@ -47,8 +59,10 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
 
     d = pd.read_csv(stage_dir["S3"] / "dc_incremental.csv")
     piv = d.groupby(["scenario", "year"])["incremental_mld"].sum().unstack("year")
+    piv = piv.reindex([c for c in ("low", "mid", "high") if c in piv.index] + [c for c in piv.index if c not in ("low", "mid", "high")])
+    piv.index = [str(c).capitalize() for c in piv.index]
     fig, ax = plt.subplots(figsize=(6, 4))
-    piv.plot.bar(ax=ax)
+    piv.plot.bar(ax=ax, rot=0)
     ax.set_ylabel("Incremental direct water vs 2025 (MLD)")
     ax.set_xlabel("Capacity scenario")
     ax.set_title("Data centres: direct water by scenario")
@@ -79,7 +93,7 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
         y = np.arange(len(s))
         ax.barh(y - 0.2, s["S1"], height=0.4, xerr=[s["S1"] - s["S1_lo"], s["S1_hi"] - s["S1"]], label="first-order")
         ax.barh(y + 0.2, s["ST"], height=0.4, xerr=[s["ST"] - s["ST_lo"], s["ST_hi"] - s["ST"]], label="total")
-        ax.set_yticks(y, s["factor"])
+        ax.set_yticks(y, [SOBOL_LABELS.get(f, f) for f in s["factor"]])
         ax.invert_yaxis()
         ax.set_xlabel("Sobol index (95% bootstrap interval)")
         ax.set_title("Ethanol" if sector == "eth" else "Data centres")

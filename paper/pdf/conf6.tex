@@ -29,9 +29,9 @@ We searched OpenAlex on 12 December 2026 (title and abstract) with three queries
 \begin{table}[!t]\caption{Literature search, OpenAlex, 12 December 2026.}\centering\footnotesize
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.75in}rrr@{}}\toprule
 Query (title, abstract) & Records & Screened & Joint\\\midrule
-water $\wedge$ ethanol/biofuel $\wedge$ India/Maharashtra & 1,395 & 25 & 0\\
-water $\wedge$ data centre $\wedge$ India/Maharashtra/Mumbai/Pune & 138 & 25 & 0\\
-water $\wedge$ ethanol/biofuel $\wedge$ data centre & 18 & 18 & 0\\\bottomrule
+water AND ethanol/biofuel AND India/Maharashtra & 1,395 & 25 & 0\\
+water AND data centre AND India/Maharashtra/ Mumbai/Pune & 138 & 25 & 0\\
+water AND ethanol/biofuel AND data centre & 18 & 18 & 0\\\bottomrule
 \end{tabular}\end{table}
 
 \section{Study Area and Data}
@@ -43,7 +43,10 @@ Three stress years are used: 2024 (normal); 2026 (drought declared in 304 taluka
 \subsection{Incremental Supply Ratio and Hotspot Rule}
 For district $d$, scenario $s$, year $y$ and stress year $z$, with incremental ethanol water $\Delta W$ relative to 2025 and groundwater share $g$ of irrigated area,
 \begin{equation}
-\mathrm{ISR}_{gw}=\frac{g\,\Delta W_{d,s,y}}{H_d},\qquad \mathrm{ISR}_{sw}=\frac{(1-g)\,\Delta W_{d,s,y}}{S_{r(d),z}},
+\begin{aligned}
+\mathrm{ISR}_{gw}&=\frac{g\,\Delta W_{d,s,y}}{H_d},\\[2pt]
+\mathrm{ISR}_{sw}&=\frac{(1-g)\,\Delta W_{d,s,y}}{S_{r(d),z}},
+\end{aligned}
 \end{equation}
 where $H_d$ is groundwater headroom (extractable resource minus extraction) and $S$ is live storage of the district's WRD region on 15 October of $z$. For data centres, $\mathrm{ISR}_{mun}=\Delta D_{c,s,y}/\mathrm{supply}_c$ for city cluster $c$. A unit is a hotspot if $\mathrm{ISR}\ge\theta$ \emph{and} its denominator is stressed: a district semi-critical or worse, or a documented municipal deficit. The primary threshold is $\theta=0.05$, with 0.025 and 0.10 as pre-set checks.
 
@@ -56,7 +59,7 @@ Capacity is IT load, converted from facility load with a PUE of 1.56 (1.40--1.61
 \subsection{Supply, Uncertainty and Validation}
 Municipal supply is entered for Mumbai (3,975 MLD), Thane (590), Pune (1,110) and Navi Mumbai (402); only Mumbai and Thane have documented deficits (689 and 40 MLD). The groundwater share of irrigation is the state value, 66.7\%. A Latin hypercube of 5,000 draws \cite{mckay} propagates parameter ranges and Sobol indices \cite{sobol,saltelli} use a base sample of 512. The pipeline runs eight stages (S0--S7), each with automatic known-value, range and coverage reviews that stop the run on failure; 22 unit tests and a synthetic-fixture run precede the real-data run.
 
-\begin{table}[!t]\caption{Incremental ethanol water vs.\ 2025 (Mm$^3$/yr).}\centering\footnotesize\tabEthShort\end{table}
+\begin{table}[!t]\caption{Incremental ethanol water vs.\ 2025 (Mm$^3$/yr).}\centering\footnotesize\setlength{\tabcolsep}{4pt}\tabEthShort\end{table}
 \begin{figure*}[!t]\centering\includegraphics[width=0.74\textwidth]{fig2_ethanol_by_framing.png}\caption{Fig.~1. Incremental ethanol-related water demand by accounting framing, feedstock mix and year.}\end{figure*}
 
 \section{Results}
@@ -113,7 +116,7 @@ By 2035, ethanol adds 2,218 Mm$^3$/yr under a 30\% cane-heavy blend and 1,647 un
 \section*{Data Availability}
 Code, configuration, the decision log and the hashed raw-file manifest: \url{https://github.com/AnanyaSiriki/maharashtra-water-dual-pressure}.
 \section*{Acknowledgment and AI Disclosure}
-An AI assistant (Claude, Anthropic) helped write and run the analysis code, check numbers against pipeline outputs and draft the text; the authors reviewed the outputs and take responsibility for the content. Funding and competing-interest statements are to be confirmed by the authors.
+An AI assistant (Claude, Anthropic) helped write and run the analysis code, check numbers against pipeline outputs and draft the text; the authors reviewed the outputs and take responsibility for the content. This research received no specific grant from any funding agency, and the authors declare no competing interests.
 \balance
 {\footnotesize\input{refs_conf6.tex}}
 \end{document}
