@@ -1,0 +1,73 @@
+scenario,year,cluster,city,stress_year,municipal_year_used,incremental_mld,supply_mld,gap_mld,isr_municipal,city_stressed,demand_known,hotspot_0.025,isr_only_0.025,hotspot_0.05,isr_only_0.05,hotspot_0.1,isr_only_0.1
+low,2030,Mumbai,BMC,2024,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+low,2030,Mumbai,BMC,2026,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+low,2030,Mumbai,BMC,2015-16,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+low,2030,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+low,2030,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+low,2030,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+low,2030,Pune,PMC,2024,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+low,2030,Pune,PMC,2026,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+low,2030,Pune,PMC,2015-16,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+low,2030,Thane,TMC,2024,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+low,2030,Thane,TMC,2026,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+low,2030,Thane,TMC,2015-16,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+low,2035,Mumbai,BMC,2024,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+low,2035,Mumbai,BMC,2026,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+low,2035,Mumbai,BMC,2015-16,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+low,2035,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+low,2035,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+low,2035,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+low,2035,Pune,PMC,2024,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+low,2035,Pune,PMC,2026,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+low,2035,Pune,PMC,2015-16,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+low,2035,Thane,TMC,2024,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+low,2035,Thane,TMC,2026,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+low,2035,Thane,TMC,2015-16,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2030,Mumbai,BMC,2024,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+mid,2030,Mumbai,BMC,2026,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+mid,2030,Mumbai,BMC,2015-16,2024,0.3552659999999998,3975.0,689.0,8.93750943396226e-05,True,True,False,False,False,False,False,False
+mid,2030,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+mid,2030,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+mid,2030,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,0.8289540000000004,402.0,,0.0020620746268656728,False,False,False,False,False,False,False,False
+mid,2030,Pune,PMC,2024,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+mid,2030,Pune,PMC,2026,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+mid,2030,Pune,PMC,2015-16,2026,0.1657908000000001,1110.18,,0.000149336864292277,False,False,False,False,False,False,False,False
+mid,2030,Thane,TMC,2024,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2030,Thane,TMC,2026,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2030,Thane,TMC,2015-16,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2035,Mumbai,BMC,2024,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+mid,2035,Mumbai,BMC,2026,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+mid,2035,Mumbai,BMC,2015-16,2024,0.7105320000000006,3975.0,689.0,0.00017875018867924544,True,True,False,False,False,False,False,False
+mid,2035,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+mid,2035,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+mid,2035,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,1.657908,402.0,,0.004124149253731343,False,False,False,False,False,False,False,False
+mid,2035,Pune,PMC,2024,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+mid,2035,Pune,PMC,2026,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+mid,2035,Pune,PMC,2015-16,2026,0.3315815999999998,1110.18,,0.00029867372858455364,False,False,False,False,False,False,False,False
+mid,2035,Thane,TMC,2024,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2035,Thane,TMC,2026,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+mid,2035,Thane,TMC,2015-16,2026,0.0,590.0,40.0,0.0,True,True,False,False,False,False,False,False
+high,2030,Mumbai,BMC,2024,2024,3.767442485018768,3975.0,689.0,0.0009477842729606964,True,True,False,False,False,False,False,False
+high,2030,Mumbai,BMC,2026,2024,3.767442485018768,3975.0,689.0,0.0009477842729606964,True,True,False,False,False,False,False,False
+high,2030,Mumbai,BMC,2015-16,2024,3.767442485018768,3975.0,689.0,0.0009477842729606964,True,True,False,False,False,False,False,False
+high,2030,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,11.752279360986597,402.0,,0.0292345257735985,False,False,False,True,False,False,False,False
+high,2030,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,11.752279360986597,402.0,,0.0292345257735985,False,False,False,True,False,False,False,False
+high,2030,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,11.752279360986597,402.0,,0.0292345257735985,False,False,False,True,False,False,False,False
+high,2030,Pune,PMC,2024,2026,3.2126265243142926,1110.18,,0.00289378886695337,False,False,False,False,False,False,False,False
+high,2030,Pune,PMC,2026,2026,3.2126265243142926,1110.18,,0.00289378886695337,False,False,False,False,False,False,False,False
+high,2030,Pune,PMC,2015-16,2026,3.2126265243142926,1110.18,,0.00289378886695337,False,False,False,False,False,False,False,False
+high,2030,Thane,TMC,2024,2026,2.9490015496803466,590.0,40.0,0.004998307711322621,True,True,False,False,False,False,False,False
+high,2030,Thane,TMC,2026,2026,2.9490015496803466,590.0,40.0,0.004998307711322621,True,True,False,False,False,False,False,False
+high,2030,Thane,TMC,2015-16,2026,2.9490015496803466,590.0,40.0,0.004998307711322621,True,True,False,False,False,False,False,False
+high,2035,Mumbai,BMC,2024,2024,10.183565942348526,3975.0,689.0,0.0025619033817228997,True,True,False,False,False,False,False,False
+high,2035,Mumbai,BMC,2026,2024,10.183565942348526,3975.0,689.0,0.0025619033817228997,True,True,False,False,False,False,False,False
+high,2035,Mumbai,BMC,2015-16,2024,10.183565942348526,3975.0,689.0,0.0025619033817228997,True,True,False,False,False,False,False,False
+high,2035,Navi Mumbai / Panvel / Taloja,NMMC,2024,2026,31.983722729179625,402.0,,0.07956149932631748,False,False,False,True,False,True,False,False
+high,2035,Navi Mumbai / Panvel / Taloja,NMMC,2026,2026,31.983722729179625,402.0,,0.07956149932631748,False,False,False,True,False,True,False,False
+high,2035,Navi Mumbai / Panvel / Taloja,NMMC,2015-16,2026,31.983722729179625,402.0,,0.07956149932631748,False,False,False,True,False,True,False,False
+high,2035,Pune,PMC,2024,2026,8.790340506496184,1110.18,,0.00791794169098361,False,False,False,False,False,False,False,False
+high,2035,Pune,PMC,2026,2026,8.790340506496184,1110.18,,0.00791794169098361,False,False,False,False,False,False,False,False
+high,2035,Pune,PMC,2015-16,2026,8.790340506496184,1110.18,,0.00791794169098361,False,False,False,False,False,False,False,False
+high,2035,Thane,TMC,2024,2026,8.187147381975663,590.0,40.0,0.013876520986399429,True,True,False,False,False,False,False,False
+high,2035,Thane,TMC,2026,2026,8.187147381975663,590.0,40.0,0.013876520986399429,True,True,False,False,False,False,False,False
+high,2035,Thane,TMC,2015-16,2026,8.187147381975663,590.0,40.0,0.013876520986399429,True,True,False,False,False,False,False,False

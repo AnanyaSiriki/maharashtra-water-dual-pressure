@@ -1,0 +1,381 @@
+page,sno,state,name,approved,feed,cap,loan
+1,4,Maharashtra,"M/S Loknete Sunderraoji Solanke Sahakari Sakhar Karkhana Ltd, Sundernagar, Dist- Beed, Maharashtra(Expansion)",July'2018,Molasses,45,57.80
+1,5,Maharashtra,"M/S Kancheshwar Sugar Ltd, Dist- Osmanabad, Maharashtra",July'2018,Molasses,45,57.80
+1,6,Maharashtra,"M/S Padmashri Dr. D Y Patil Sahakari Sakhar Karkhana Ltd, Kolhapur, Maharashtra",July'2018,Molasses,45,57.80
+1,7,Maharashtra,"M/S Padambushan Krantiveer Dr. Nagnathanna Nayakwadi Hutatma Kisan Ahir Sahakari Sakhar Karkhana Ltd,Dist Sangli, Maharashtra(Expansion Of Distillery)",July'2018,Molasses,70,47.77
+1,8,Maharashtra,"M/S Padambushan Krantiveer Dr. Nagnathanna Nayakwadi Hutatma Kisan Ahir Sahakari Sakhar Karkhana Ltd,Dist Sangli, Maharashtra (For Incineration Boiler)",July'2018,Molasses,Boiler for proposed 70 KLPD,20.00
+1,9,Maharashtra,"M/S Tokai Sahakari Sakhar Karkhana Ltd, Kurunda, Distt. Hingoli, Maharashtra",July'2018,Molasses,30,43.50
+1,11,Maharashtra,"M/S Deccan Sugar Pvt Ltd., Mangrul, Post Belora Distt. Yavatmal- 445001, Maharashtra",July'2018,Molasses,100,96.60
+1,12,Maharashtra,"M/S Baliraja Sakhar Karkhana Ltd, Purna, Pune, Maharashtra",July'2018,Molasses,45,57.75
+1,13,Maharashtra,"M/S Utopian Sugars Ltd, Pantamil Naduagar, Dist.-Solapur, Maharashtra",July'2018,Molasses,45,57.80
+1,14,Maharashtra,"M/S Prasad Sugar & Allied Agro Products Ltd, Ahmednagar, Maharashtra",July'2018,Molasses,30,35.00
+1,15,Maharashtra,"M/S Shraddha Energy & Infraprojects Private Limited, Pune,Maharashtra",July'2018,Molasses,80,78.62
+1,16,Maharashtra,"M/S Ashok Sahakari Sakhar Karkhana Ltd, Ashoknagar Distt. Ahmednagar, Maharashtra(For Incineration Boiler)",July'2018,Molasses,Boiler for 60 KLPD,23.00
+1,17,Maharashtra,"M/S Ashok Sahakari Sakhar Karkhana Ltd, Ashoknagar Distt. Ahmednagar, Maharashtra(For Expansion Of Distillery)",July'2018,Molasses,70,47.77
+1,18,Maharashtra,"M/S Sant Muktai Sugar & Energy Limited, Pune, Maharashtra",July'2018,Molasses,30,38.48
+1,25,Maharashtra,"M/S Jai Hind Sugar Pvt Ltd,, Pune, Maharashtra",July'2018,Molasses,45,45.90
+1,26,Maharashtra,"M/S Parag Agro Foods & Allied Products Pvt Ltd, Pune, Maharashtra",July'2018,Molasses,60,68.12
+1,27,Maharashtra,"M/S Pannageshwar Sugar Mills Ltd, Renapur, Dist.-Latur, Maharashtra",July'2018,Molasses,60,55.50
+1,28,Maharashtra,"M/S Vitthalrao Shinde Sahakari Sakhar Karkhana Ltd, Distt. Solapur, Maharashtra (Expansion) Page",July'2018 1 of 45,Molasses,90,80.00
+2,29,State Maharashtra,"Name of Distillery Unit M/S Loknete Balasaheb Desai Ssk Ltd, Daulatamil Naduagar, Dist- Satara, Maharashtra",Project Approved under Scheme July'2018,Proposed feedstock Molasses,Proposed capacity (in KLPD) 30,Loan amount recommended by DFPD(in Cr. Rs.) 43.50
+2,31,Maharashtra,"M/S Kumbhi-Kasari Ssk Ltd, Distt. Kolhapur, Maharashtra (Incineration Boiler)",July'2018,Molasses,Boiler for 60 KLPD,23.00
+2,32,Maharashtra,"M/S Kumbhi-Kasari Ssk Ltd, Distt. Kolhapur, Maharashtra( Expansion )",July'2018,Molasses,30,28.50
+2,33,Maharashtra,"M/S Vikas Sahakari Sakhar Karkhana Ltd, Tq. Udgir, Distt. Latur, Maharashtra",July'2018,Molasses,Boiler for 60 KLPD,23.00
+2,34,Maharashtra,"M/S Shri Sant Kurmadas Sahakari Sakhar Karkhana Ltd., Distt. Solapur Maharashtra",July'2018,Molasses,30,43.50
+2,42,Maharashtra,"M/S Gokul Sugar Industries Limited, Dist. Solapur, Maharashtra",July'2018,Molasses,35,50.75
+2,43,Maharashtra,"M/S Sharad Sahakari Sakhar Karkhana Ltd,Kolhapur, Maharashtra",July'2018,Molasses,30,43.50
+2,47,Maharashtra,"M/S Kukadi Sahakari Sakhar Karkhana Ltd, Pimpalgaon, Ahmednagar, Maharashtra",July'2018,Molasses,45,51.09
+3,59,Maharashtra,"M/S Aayan Multitrade LLP , Dist- Nandurbar, Maharashtra",July'2018,Molasses,60,68.12
+3,68,Maharashtra,"M/S Siddhi Sugar And Allied Industries Ltd, Dist- Latur, Maharashtra",July'2018,Molasses,30,16.62
+3,72,Maharashtra,"M/S Jaywant Sugars Ltd, Dist. Satara, Maharashtra",July'2018,Molasses,45,55.00
+3,73,Maharashtra,"M/S The Kadwa Sahakari Sakhar Karkhana Ltd, Materewadi, Nasik, Maharashtra",July'2018,Molasses,30,43.50
+3,74,Maharashtra,"M/S Chhatrapati Sahakari Sakhar Karkhana Ltd, Majalgaon, Beed, Maharashtra",July'2018,Molasses,30,43.50
+3,77,Maharashtra,"M/S Shreenath Mhaskoba Sakhar Karkhana Ltd., Distt. Pune, Maharashtra(Expansion)",July'2018,Molasses,15,20.00
+3,78,Maharashtra,"M/S Utech Sugars Ltd, Dist- Ahmednagar, Maharashtra",July'2018,Molasses,30,37.10
+3,79,Maharashtra,"M/S Vitthal Corporation Ltd.,Dist-Solapur, Maharashtra",July'2018,Molasses,30,43.50
+3,81,Maharashtra,"M/S Yashwantrao Mohite Krishna S.S.K. Ltd, Rethare Bk, Tal. Karad, Distt. Satara, Maharashtra( Incineration Boiler)",July'2018,Molasses,Boiler for 125 KLPD,39.58
+3,82,Maharashtra,"M/S Yashwantrao Mohite Krishna S.S.K. Ltd, Rethare Bk, Tal. Karad, Distt. Satara, Maharashtra(Expansion)",July'2018,Molasses,30,28.50
+3,83,Maharashtra,"M/S Babanraoji Shinde Sugar & Allied Industries Ltd, Pimpari, Solapur, Maharashtra",July'2018,Molasses,60,68.12
+3,84,Maharashtra,"M/S Vitthal Refined Sugars Ltd,Dist- Solapur, Maharashtra",July'2018,Molasses,60,68.12
+4,91,Maharashtra,"M/S Padmashri Dr. Vithalrao Vikhe Patil Ssk Ltd, Dist-Ahmednagar, Maharashtra(Expansion)",July'2018,Molasses,20,10.00
+4,92,Maharashtra,"M/S Natural Sugar & Allied Industries Ltd, Ranjani, Distt-Osmanabad, Maharashtra",July'2018,Molasses,Boiler for 60 KLPD,23.00
+4,96,Maharashtra,"M/S Manas Agro Industries And Infrastructure Ltd, Dist-Nagpur, Maharashtra(** Expansion 45 Klpd)",July'2018,Molasses,Boiler for 135 KLPD,42.75
+4,97,Maharashtra,"M/S Manas Agro Industries And Infrastructure Ltd, Dist-Nagpur, Maharashtra(** Expansion 45 Klpd)",July'2018,Molasses,45,38.30
+4,98,Maharashtra,"M/S Manas Agro Industries And Infrastructure Ltd, Dist-Nagpur, Maharashtra(** Expansion 45 Klpd)",July'2018,Molasses,30,43.50
+4,102,Maharashtra,"M/S Reliable Sugar & Distillery Power Ltd, Dist- Kolhapur, Maharashtra",July'2018,Molasses,30,37.98
+4,103,Maharashtra,"M/S Jarandeshwar Sugar Mills Pvt Ltd, Distt.- Satara, Maharashtra",July'2018,Molasses,60,68.12
+4,108,Maharashtra,"M/S Lokmangal Mauli Industries Ltd, Tehsil Lohara Dist. Osmanabad, Maharashtra",July'2018,Molasses,80,83.40
+4,109,Maharashtra,"M/S Shri Gurudatt Sugars Ltd, Takaliwadi, Kolhapur, Maharashtra",July'2018,Molasses,60,68.12
+4,110,Maharashtra,"M/S Aayan Multitrade LLP , Dist- Osmanabad, Maharashtra",July'2018,Molasses,60,68.12
+4,113,Maharashtra,"M/S Sahakarmaharshi Bhausaheb Thorat Sahakari Sakhar Karkhana Ltd, Dist- Ahmednagar, Maharashtra",July'2018,Molasses,50,64.22
+4,115,Maharashtra,"M/S Shree Kranti Sugar And Power Ltd. Distt. Ahmednagar, Maharashtra Page",July'2018 4 of 45,Molasses,30,20.00
+5,116,State Maharashtra,"Name of Distillery Unit M/S Bhaurao Chavan Sahakari Sakhar Karkhana Ltd, Dist.- Nanded, Maharashtra",Project Approved under Scheme July'2018,Proposed feedstock Molasses,Proposed capacity (in KLPD) 30,Loan amount recommended by DFPD(in Cr. Rs.) 29.21
+5,117,Maharashtra,"M/S Shri Dudhganga Vedganga Sahakari Sakhar Karkhana Ltd, Bidri, Maharashtra",July'2018,Molasses,60,68.12
+5,118,Maharashtra,"M/S Shri Vridheshwar Sahakari Sakhar Karkhana Ltd.,Maharashtra",July'2018,Molasses,45,57.80
+5,120,Maharashtra,"M/S Shri Vitthalsai Sahakari Sakhar Karkhana Ltd, Rajiv Gandhi Nagar, Murum, Dist.-Osmanabad, Maharashtra",July'2018,Molasses,30,36.00
+5,123,Maharashtra,"M/S Agasti Sahakari Sakhar Karkhana Ltd, Agastinagar, Dist.- Ahmednagar,",July'2018,Molasses,30,37.50
+5,124,Maharashtra,"M/S Sahyadri Sahakari Sakhar Karkhana Ltd, Yeshwantnagar, Dist. Satara,",July'2018,Molasses,100,96.60
+5,125,Maharashtra,"M/S Shri Sant Tukaram Sahakari Sakhar Karkhana Ltd, Dist- Pune, Maharashtra",July'2018,Molasses,45,40.00
+5,127,Maharashtra,"M/S Sahakar Maharshi Shankarrao Mohite Patil Sahakari Sakhar Karkhana Ltd, Dist-Solapur, Maharashtra",July'2018,Molasses,60,68.12
+5,132,Maharashtra,"M/S Madhukar Sahakari Sakhar Karkhana Ltd, Faizpur, Dist.- Jalgaon,Maharashtra (Expansion)",July'2018,Molasses,30,28.50
+5,134,Maharashtra,"M/S Raosahebdada Pawar Ghodganga Sahakari Sakhar Karkhana Ltd, Shirur, Pune, Maharashtra (Expansion)",July'2018,Molasses,30,28.50
+5,135,Maharashtra,"M/S Vishwasrao Naik Sahakari Sakhar Karkhana Ktd, Yashwantnagar, Dist- Sangli, Maharashtra (Expansion)",July'2018,Molasses,30,28.50
+5,138,Maharashtra,"M/S Sonhira Sahakari Sakhar Karkhana Ltd, Dist- Sangli, Maharashtra (Expansion)",July'2018,Molasses,40,33.04
+5,139,Maharashtra,"M/S Sahakar Maharshi Shankarrao Kolhe Ssk Ltd, (Formerly Known As The Sanjivani (Takli) Sahakari Sakhar Karkhana Ltd.),Ahmednagar, Maharashtra(For Expansion)",July'2018,Molasses,45,33.16
+5,140,Maharashtra,"M/S Shree Pandurang Sahakari Sakhar Karkhana Ltd, Dist-Solapur, Maharashtra (Expansion)",July'2018,Molasses,45,38.30
+6,145,State Maharashtra,"Name of Distillery Unit M/S Karmayogi Ankushrao Tope Samarth Sahkari Sakhar Karkhana Ltd, Distt.- Jalna, Maharashtra",Project Approved under Scheme July'2018,Proposed feedstock Molasses,Proposed capacity (in KLPD) Boiler for existing 30 KLPD,Loan amount recommended by DFPD(in Cr. Rs.) 15.00
+6,150,Maharashtra,"M/S Green Power Sugar Ltd, Gopuj, Dist.-Satara, Maharashtra",July'2018,Molasses,Boiler for existing 45 KLPD,19.50
+6,152,Maharashtra,"M/S Loknete Baburao Patil Agro Industries Ltd, Laxminagar, Distt. Solapur Maharashtra",July'2018,Molasses,Boiler for existing 30 KLPD,15.00
+6,154,Maharashtra,"M/S Sahakar Maharshi Shankarrao Kolhe Ssk Ltd, (Formerly Known As The Sanjivani (Takli) Sahakari Sakhar Karkhana Ltd.),Ahmednagar, Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 120 KLPD,38.00
+6,155,Maharashtra,"M/S Vishwasrao Naik Sahakari Sakhar Karkhana Ktd, Yashwantnagar, Dist- Sangli, Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 60 KLPD,23.00
+6,157,Maharashtra,"M/S Shree Pandurang Sahakari Sakhar Karkhana Ltd, Dist-Solapur, Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 90 KLPD,22.00
+6,158,Maharashtra,"M/S Sonhira Sahakari Sakhar Karkhana Ltd, Dist- Sangli, Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 100 KLPD,34.50
+6,159,Maharashtra,"M/S Madhukar Sahakari Sakhar Karkhana Ltd, Faizpur, Dist.- Jalgaon,Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 60 KLPD,23.00
+6,160,Maharashtra,"M/S Raosahebdada Pawar Ghodganga Sahakari Sakhar Karkhana Ltd, Shirur, Pune, Maharashtra",July'2018,Molasses,Boiler for proposed expanded capacity of 60 KLPD,23.00
+6,164,Maharashtra,"M/S Yogeshwari Sugar Ind. Pvt. Ltd, Laxminagar, Limba, Maharashtra",July'2018,Molasses,60,55.50
+6,165,Maharashtra,"M/S Cane Agro Energy (India) Ltd., Distt. Sangli, Maharashtra",July'2018,Molasses,45,51.81
+6,170,Maharashtra,"M/S Kunturkar Sugar & Agro Pvt Ltd, Dist- Nanded, Maharashtra",July'2018,Molasses,30,43.50
+6,172,Maharashtra,"M/S Ambaji Trading Company(Ambaji Sugar), Dist- Jalgaon,Maharashtra",July'2018,Molasses,30,43.50
+7,174,State Maharashtra,"Name of Distillery Unit M/S Sadguru Sri Sri Sakhar Karkhana Ltd, Rajewadi, Sangli, Maharashtra",Project Approved under Scheme July'2018,Proposed feedstock Molasses,Proposed capacity (in KLPD) 50,Loan amount recommended by DFPD(in Cr. Rs.) 64.22
+7,179,Maharashtra,"M/S Shiur Sakhar Karkhana Ltd, Tal- Kalamnuri, Dist.- Hingoli, Maharashtra",July'2018,Molasses,30,43.50
+7,180,Maharashtra,"M/S Khatavman Taluka Agro Processing Ltd, Distt. Satara, Maharashtra",July'2018,Molasses,45,27.00
+7,181,Maharashtra,"M/S Twentyone Sugars Ltd, Distt.- Latur, Maharashtra",July'2018,Molasses,75,78.19
+7,183,Maharashtra,"M/S Sahyadri Sahakari Sakhar Karkhana Ltd, Indumatinagar, Dist. Kolhapur, Maharashtra",July'2018,Molasses,30,43.50
+7,184,Maharashtra,"M/S Swami Samarth Sugar & Agro Industries Ltd, Distt. Ahmednagar, Maharashtra",July'2018,Molasses,45,27.00
+7,185,Maharashtra,"M/S Jakraya Sugar Ltd., Mangalwedha, Dist. Solapur, Maharashtra(For Expansion Of Existing Distillery)",July'2018,Molasses,90,60.00
+7,186,Maharashtra,"M/S Jakraya Sugar Ltd., Mangalwedha, Dist. Solapur, Maharashtra(For Installation Of Bio-Composting System)",July'2018,Molasses,Biocomposting system for 90 KLPD,18.60
+7,193,Maharashtra,"M/S Jagruti Sugar & Allied Industries Limited, Telagaon, Maharashtra",March'2019 (sugar mill),Molasses,60,58.92
+7,196,Maharashtra,"M/S Swaraj India Agro Ltd., Distt. Satara, Maharashtra",March'2019 (sugar mill),Molasses,60,68.12
+7,199,Maharashtra,"M/S Ddn Sfa Ltd, Havargaon, Distt. Osmanabad, Maharashtra",March'2019 (sugar mill),Molasses,30,37.90
+7,200,Maharashtra,"M/S Yedeshwari Agro Products Ltd., Beed, Maharashtra",March'2019 (sugar mill),Molasses,45,51.00
+7,201,Maharashtra,"M/S Shree Siddheshwar Sahakari Sakhar Karkhana Ltd, Kumathe, Dist- Solapur, Maharashtra",March'2019 (sugar mill),Molasses,100,96.60
+8,204,Maharashtra,"M/S Rajarambapu Patil Ssk Ltd, Rajaramnagar, Dist.-Sangli, Maharashtra (Expansion From 75 Klpd To 130 Klpd)",March'2019 (sugar mill),Molasses,55,41.36
+8,206,Maharashtra,"M/S Sharayu Agro Industries Ltd., Dist- Satara, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,60,11.47
+8,208,Maharashtra,"M/S Sahakar Maharshi Shivajirao Narayanrao Nagawade Ssk Ltd, Ahmednagar, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,30,28.50
+8,209,Maharashtra,"M/S Mula Sahakari Sakhar Karkhana Ltd, Dist- Ahmednagar, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,15,14.25
+8,210,Maharashtra,"M/S Shri Dutt India Private Ltd., Dist-Sangli, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,60,68.12
+8,211,Maharashtra,"M/S The Ugar Sugar Works Ltd., Ugar Khurd, Dist-Belagavi, Karnataka (Expansion)",March'2019 (sugar mill),Molasses,155,80.71
+8,215,Maharashtra,"M/S Mula Sahakari Sakhar Karkhana Ltd, Dist- Ahmednagar, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for proposed expanded capacity of 45 KLPD,19.50
+8,217,Maharashtra,"M/S Sahakar Maharshi Shivajirao Narayanrao Nagawade Ssk Ltd, Ahmednagar, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for proposed expanded capacity of 60 KLPD,23.00
+8,219,Maharashtra,"M/S Rajarambapu Patil Ssk Ltd, Rajaramnagar, Dist.-Sangli, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for proposed expanded capacity of 100 KLPD,34.50
+8,220,Maharashtra,"M/S Sharayu Agro Industries Ltd., Dist- Satara, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for proposed expanded capacity of 120 KLPD,32.50
+8,224,Maharashtra,"M/S Solapur Sugar Ltd, Distt. Solapur, Maharashtra",March'2019 (sugar mill),Molasses,60,68.12
+8,225,Maharashtra,"M/S Martand Natural Sweetners Ltd, Tal. Walwa, Distt. Sangli, Maharashtra",March'2019 (sugar mill),Molasses,30,25.31
+8,226,Maharashtra,"M/S Khandoba Distilleries Ltd, Solapur, Maharashtra",March'2019 (standalone molassesl),Molasses,Boiler for existing 110 KLPD,26.49
+8,227,Maharashtra,"M/S Quinergy Industries Ltd, Dist- Osmanabad, Maharashtra",July'2018,Molasses,60,68.12
+8,231,Maharashtra,"M/S Rajgad Ssk Ltd, Dist-Pune, Maharashtra Page",March'2019 (sugar mill) 8 of 45,Molasses,45,57.80
+9,242,Maharashtra,M/S Shri Dutt India Private Ltd.,March'2019 (standalone molassesl),Molasses,60,68.12
+9,245,Maharashtra,M/S Tapkir Ethanol And Energy Pvt Ltd,March'2019 (standalone molassesl),Molasses,50,42.00
+9,257,Maharashtra,Swarvishwa Farm Fresh Private Limited.,September'2020 (standalone molasses),Molasses,100,96.50
+9,259,Maharashtra,Malhar Distilleries,September'2020 (standalone molasses),Molasses,150,122.10
+10,261,State Maharashtra,Name of Distillery Unit Sopanrao Balkrishna Dhasal Agro Products Limited,Project Approved under Scheme September'2020 (standalone molasses),Proposed feedstock Molasses,Proposed capacity (in KLPD) 60,Loan amount recommended by DFPD(in Cr. Rs.) 68.12
+10,262,Maharashtra,Arjun Blenders & Distillers,September'2020 (standalone molasses),Molasses,30,28.50
+10,263,Maharashtra,S K Distillery Private Limited,September'2020 (standalone molasses),Molasses,60,68.12
+10,265,Maharashtra,Shwetbindu Agro India Pvt Ltd.,September'2020 (standalone molasses),Molasses,30,40.00
+10,266,Maharashtra,Sujeet Industries Pvt Ltd,September'2020 (standalone molasses),Molasses,30,38.00
+10,267,Maharashtra,Kunjir Bioenergy India LLP,September'2020 (standalone molasses),Molasses,60,65.00
+10,268,Maharashtra,Shree Kadam Patil Industries Private Limited,September'2020 (standalone molasses),Molasses,45,53.00
+10,269,Maharashtra,Shyamaprasad Mukharji Abhinav Co-Operative Society Ltd,September'2020 (standalone molasses),Molasses,60,55.00
+10,270,Maharashtra,Matrubhumi Natural Food Private Limited,September'2020 (standalone molasses),Molasses,60,55.00
+10,271,Maharashtra,Automax Services,September'2020 (standalone molasses),Molasses,60,55.00
+10,272,Maharashtra,Nikhil Majur Sahakari Sanstha,September'2020 (standalone molasses),Molasses,60,55.00
+10,273,Maharashtra,Dmcssbg Shit Kendra Plant,September'2020 (standalone molasses),Molasses,30,43.50
+10,274,Maharashtra,Mannsai Distillers,September'2020 (standalone molasses),Molasses,30,43.50
+10,275,Maharashtra,Mahasugar Energy Private Limited,September'2020 (standalone molasses),Molasses,45,53.90
+10,276,Maharashtra,Mission Agro Products & Services,September'2020 (standalone molasses),Molasses,10,14.50
+10,277,Maharashtra,Nagaragro Farmers Producer Company Limited,September'2020 (standalone molasses),Molasses,55,62.44
+10,279,Maharashtra,Adityaraj Sugar And Biochemical Pvt. Ltd.,September'2020 (standalone molasses),Molasses,120,85.00
+10,280,Maharashtra,Kendre Distillaries,September'2020 (standalone molasses),Molasses,100,50.00
+10,281,Maharashtra,Vardhan Distilleries Privet Limited,September'2020 (standalone molasses),Molasses,60,56.00
+10,282,Maharashtra,Rupamata Power Ltd.,September'2020 (standalone molasses),Molasses,60,50.00
+10,285,Maharashtra,Swarajaya Nutural Sugar And Agro Private Limited,September'2020 (standalone molasses),Molasses,30,20.00
+10,289,Maharashtra,Sheelaatul Sugar Tech Pvt.Ltd. Page,September'2020 (standalone molasses) 10 of 45,Molasses,45,53.26
+11,292,Maharashtra,Wens Holidays Pvt Ltd,September'2020 (standalone molasses),Molasses,60,55.00
+11,293,Maharashtra,Maruti Shetkari Asavani Ltd,September'2020 (standalone molasses),Molasses,60,68.12
+11,294,Maharashtra,Benake Agro Chemicals And Energy,September'2020 (standalone molasses),Molasses,60,65.00
+11,295,Maharashtra,Shiv Shambhu Distilleries,September'2020 (standalone molasses),Molasses,150,121.10
+11,296,Maharashtra,Satral Chemicals Pvt Ltd,September'2020 (standalone molasses),Molasses,60,63.00
+11,298,Maharashtra,Mukteshwar Energy And Sweeteners Private Ltd,September'2020 (standalone molasses),Molasses,60,65.00
+11,300,Maharashtra,Barashiv Hanuman Sakhar Karkhana Pvt Ltd,September'2020 (standalone molasses),Molasses,45,45.00
+11,301,Maharashtra,Sugarking Pvt Ltd,September'2020 (standalone molasses),Molasses,45,45.00
+11,303,Maharashtra,Atul Sugar Tech,September'2020 (standalone molasses),Molasses,45,57.80
+11,306,Maharashtra,Sachin Ghayal Sugar Pvt Ltd,September'2020 (standalone molasses),Molasses,90,60.00
+11,307,Maharashtra,Ethanol King Private Limited,September'2020 (standalone molasses),Molasses,40,45.00
+11,308,Maharashtra,Kaka Abhinav Paryavaranpurak Co.Op.Society,September'2020 (standalone molasses),Molasses,60,55.00
+11,309,Maharashtra,Sharad Krupa Sugar And Power Private Limited,September'2020 (standalone molasses),Molasses,45,57.80
+11,311,Maharashtra,Hiq Ventures Private Limited,September'2020 (standalone molasses),Molasses,60,65.00
+11,312,Maharashtra,Umang Agro Gold Private Limited,September'2020 (standalone molasses),Molasses,60,65.00
+11,313,Maharashtra,Shrikant Agrotech Industries Limited,September'2020 (standalone molasses),Molasses,60,65.00
+11,314,Maharashtra,Sairs Advertising,September'2020 (standalone molasses),Molasses,60,55.00
+11,317,Maharashtra,M/S Trimurti Greenfield Private Ltd,September'2020 (standalone molasses),Molasses,100,96.50
+12,319,State Maharashtra,Name of Distillery Unit M/S Meir Commodities India Pvt. Ltd,Project Approved under Scheme September'2020 (standalone molasses),Proposed feedstock Molasses,Proposed capacity (in KLPD) 95,Loan amount recommended by DFPD(in Cr. Rs.) 75.00
+12,320,Maharashtra,"M/S Chhatrapati Sambhaji Raje Sakhar Udyog Ltd, Aurangabad",September'2020 (standalone molasses),Molasses,30,43.50
+12,323,Maharashtra,M/S Alkoplus Producers Pvt. Ltd,September'2020 (standalone molasses),Molasses,100,96.50
+12,326,Maharashtra,"M/S Govindparva Agro Products Pvt Ltd, Solapur",September'2020 (standalone molasses),Molasses,45,52.00
+12,330,Maharashtra,Khandoba Prasanna Sakhar Karkhana Ltd (Expansion),September'2020 (standalone molasses),Molasses,60,68.12
+12,333,Maharashtra,Khandoba Distilleries Ltd,September'2020 (standalone molasses),Molasses,Boiler for existing 110 KLPD,32.00
+12,334,Maharashtra,"M/S Gangamai Industries And Constructions Ltd, Ahmednagar (Expansion)",September'2020 (standalone molasses),Molasses,90,60.00
+12,338,Maharashtra,"Shri Dutt India Pvt Ltd, Distt Satara (Expansion)",September'2020 (standalone molasses),Molasses,45,57.80
+12,339,Maharashtra,M/S Umang Power Gold Pvt Ltd,September'2020 (standalone molasses),Molasses,60,65.00
+12,342,Maharashtra,Unniison Sugars Pvt.Ltd (Jailaxmi Sugar Products (Nitali) Pvt.Ltd),September'2020 (sugar mills),Molasses,45,57.80
+12,343,Maharashtra,Siddhanath Sugar Mills Ltd.,September'2020 (sugar mills),Molasses,100,96.50
+12,344,Maharashtra,"Karmayogi Ankushrao Tope Samarth Sahakari Sakhar Karkhana Ltd.,",September'2020 (sugar mills),Molasses,60,65.20
+13,348,State Maharashtra,Name of Distillery Unit Shri Gurudatt Sugars Ltd (Expansion),Project Approved under Scheme September'2020 (sugar mills),Proposed feedstock Molasses,Proposed capacity (in KLPD) 90,Loan amount recommended by DFPD(in Cr. Rs.) 88.45
+13,351,Maharashtra,Shikshan Maharshi Dnyandeo Mohekar Agro Industries Ltd Moha,September'2020 (sugar mills),Molasses,30,43.50
+13,352,Maharashtra,Cane Agro Energy (India) Ltd. (Expansion),September'2020 (sugar mills),Molasses,105,101.00
+13,354,Maharashtra,"Sharad Sahakari Sakhar Karkhana Ltd, Narande ,Tal- Hatkanagale Dist -Kolhapur (Expansion)",September'2020 (sugar mills),Molasses,45,57.80
+13,357,Maharashtra,Utech Sugar Ltd (Expansion),September'2020 (sugar mills),Molasses,30,43.50
+13,358,Maharashtra,Shrijee Sugar & Power Pvt Ltd,September'2020 (sugar mills),Molasses,45,54.00
+13,361,Maharashtra,M.V.K. Agro Food Product Limited,September'2020 (sugar mills),Molasses,30,43.50
+13,370,Maharashtra,"M/S Mukteshwar Sugar Mills Ltd, Dist-Aurangabad",September'2020 (sugar mills),Molasses,25,36.25
+13,371,Maharashtra,"M/S Natural Sugar & Allied Industries Ltd, Osmanabad (Expansion)",September'2020 (sugar mills),Molasses,90,87.00
+13,372,Maharashtra,M/S Shivaji Cane Processors Ltd.,September'2020 (sugar mills),Molasses,45,57.80
+13,375,Maharashtra,"M/S Dalmia Bharat Sugar & Industries Ltd, Unit Kolhapur (Expansion)",September'2020 (sugar mills),Molasses,60,22.00
+14,385,Maharashtra,Ddn Sfa Limited,September'2020 (sugar mills),Molasses,52,20.00
+14,386,Maharashtra,Loknete Sunderraoji Solanke Sahakari Sakhar Karkhana Ltd Sundernagar Post Telgaon Tal.Dharur Di Beed (Expansion),September'2020 (sugar mills),Molasses,45,35.60
+14,387,Maharashtra,Haripriyaa Agro Energy Limited.( Formerly Known As Hindustan Sugars Limited. Gujarwadi Unit. (Expansion),September'2020 (sugar mills),Molasses,60,68.12
+14,388,Maharashtra,Bhaurao Chavan Sahakari Sakhar Karkhana Ltd. (Expansion),September'2020 (sugar mills),Molasses,30,45.00
+14,390,Maharashtra,Gangamai Industries And Constructions Ltd. Najik Babhulgaon Po. Rakshi Tq. Shevgaon Dist. Ahmednagar (Expansion),September'2020 (sugar mills),Molasses,90,60.00
+14,391,Maharashtra,"Shetkari Sahakari Sakhar Karkhana Ltd,Kokale",September'2020 (sugar mills),Molasses,45,57.80
+14,392,Maharashtra,Swapnapurti Sugar Ltd Oprator Of Vasantdada Shetkari Sahakari Sakhar Karkhana Ltd Sangli,September'2020 (sugar mills),Molasses,90,88.45
+14,394,Maharashtra,Shri Sant Tukaram Sahakari Sakhar Karkhana Ltd,September'2020 (sugar mills),Molasses,45,57.80
+14,395,Maharashtra,Babanraoji Shinde Sugar And Allied Indisturies Ltd,September'2020 (sugar mills),Molasses,100,96.50
+14,398,Maharashtra,"Rajgad Sahakari Sakhar Karkhana Ltd. A/P- Anantnagar-Nigade, Tal- Bhor, Dist-Pune,Pin-412205",September'2020 (sugar mills),Molasses,90,88.45
+14,402,Maharashtra,Manganga Sahakari Sakhar Karkhana Ltd. Sonarsidhnagar (Expansion),September'2020 (sugar mills),Molasses,90,88.45
+14,405,Maharashtra,"Vitthalrao Shinde Sahakari Sakhar Karkhana Ltd, Gangamainagar, Post-Pimpalner ,Tal-Madha (Expansion) Page",September'2020 (sugar mills) 14 of 45,Molasses,100,95.48
+15,407,Maharashtra,Sahyadri Sahakari Sakhar Karkhana Ltd,September'2020 (sugar mills),Molasses,60,68.12
+15,408,Maharashtra,"Rajarambapu Patil Sahakari Sakhar Karkhana Ltd.,",September'2020 (sugar mills),Molasses,150,122.10
+15,409,Maharashtra,Chhatrapati Sahakari Sakhar Karkhana Ltd Sonajinagar Sawargaon Tq. Majalgaon Dist Beed,September'2020 (sugar mills),Molasses,30,43.50
+15,410,Maharashtra,Jagruti Sugar And Allied Industries Limited,September'2020 (sugar mills),Molasses,60,68.12
+15,411,Maharashtra,"Yashwantrao Mohite Krishna S.S.K.Ltd., Rethare Budruk, Shivnagar, Tal-Karad, Dist-Satara Maharashtra (Expansion)",September'2020 (sugar mills),Molasses,20,14.00
+15,414,Maharashtra,"M/S Twenty One Sugars Ltd, Latur",September'2020 (sugar mills),Molasses,100,96.50
+15,415,Maharashtra,"M/S Chidanand Basaprabhu Kore Ssk N, Chikodi (Expansion)",September'2020 (sugar mills),Molasses,110,94.70
+15,416,Maharashtra,"M/S Rena Sahakari Ssk Ltd, Dilip Nagar (Expansion From 30 Klpd To 60 Klpd)",September'2020 (sugar mills),Molasses,30,43.50
+15,417,Maharashtra,Ashok Sahakari Sakhar Karkhana Ltd Ashoknagar Tal. Shrirampur Dist. Ahmednagar(Ms) (Expansion),September'2020 (sugar mills),Molasses,30,66.50
+15,418,Maharashtra,Mula Sahakari Sakhar Karkhana Ltd,September'2020 (sugar mills),Molasses,45,57.80
+15,419,Maharashtra,"Shree Pandurang Sahakari Sakhar Karkhana Ltd., Shreepur (Expansion)",September'2020 (sugar mills),Molasses,45,57.80
+15,421,Maharashtra,Yogeshwari Sugar Industries Pvt.Ltd. Laxminagar Limba Ta.Pathri Dist.Parbhan (Mh)-431401,September'2020 (sugar mills),Molasses,60,68.12
+17,491,Maharashtra,Adroit Pharmaceuticals Pvt. Ltd.,January'2021,Grain,30,20.00
+17,492,Maharashtra,Baidyanath Bio Fuels Private Limited Page,January'2021 17 of 45,Grain,250,187.21
+18,493,State Maharashtra,Name of Distillery Unit Bharat Petroleum Corporation Limited,Project Approved under Scheme January'2021,Proposed feedstock Grain,Proposed capacity (in KLPD) 100,Loan amount recommended by DFPD(in Cr. Rs.) 122.75
+18,494,Maharashtra,Bhartiya Krushak Kranti Limited,January'2021,Grain,100,100.00
+18,495,Maharashtra,Carnival Industries Private Limited,January'2021,Grain,230,185.00
+18,496,Maharashtra,Grainvalley Agro Limited,January'2021,Grain,45,55.00
+18,497,Maharashtra,Karanji Farma Agro Producer Company Limited,January'2021,Grain,60,80.00
+18,498,Maharashtra,Raj Ethanol,January'2021,Grain,500,273.17
+18,499,Maharashtra,"Satral Chemicals Pvt Ltd.,",January'2021,Grain,60,12.00
+18,500,Maharashtra,Shakun Agrotech (I) Pvt Ltd,January'2021,Grain,100,122.75
+18,501,Maharashtra,Shivshakti Sahakari Glucose Karkhana,January'2021,Grain,45,55.00
+18,502,Maharashtra,Swaraj India Agro Limited (Expansion),January'2021,Grain,240,196.80
+18,503,Maharashtra,Sunanda Agro Products Ltd,January'2021,Grain,30,48.51
+18,504,Maharashtra,Binny Limited,January'2021,Grain,100,122.75
+18,505,Maharashtra,Ecoopus Agri Ventures Pvt Ltd,January'2021,Grain,45,50.00
+18,506,Maharashtra,Grainotch Industries Limited (Expansion),January'2021,Grain,35,38.50
+18,507,Maharashtra,High Spirit Distilleries Pvt. Ltd.,January'2021,Grain,100,90.00
+18,508,Maharashtra,Jeevan Sahyog Foundation,January'2021,Grain,100,75.00
+18,509,Maharashtra,Krushianand Farmers Producer Company Limited,January'2021,Grain,100,122.75
+18,510,Maharashtra,Lilasons Agro Processing & Consultant Pvt.Ltd,January'2021,Grain,95,80.00
+18,511,Maharashtra,Nagaragro Farmers Producer Company Ltd.,January'2021,Grain,55,79.46
+18,512,Maharashtra,Quadrangle Impex LLP,January'2021,Grain,60,60.00
+18,513,Maharashtra,Rahul Transconnect Pvt Ltd,January'2021,Grain,75,65.00
+18,514,Maharashtra,Ryl Energy Trades LLP,January'2021,Grain,100,75.00
+18,515,Maharashtra,"Saara Distilleries, M/S Matrubhumi Natural Foods Private Limited",January'2021,Grain,60,55.00
+18,516,Maharashtra,Shri Hake Patil Distilleries,January'2021,Grain,75,99.83
+18,517,Maharashtra,Sidus Industries Private Limited,January'2021,Grain,60,75.00
+18,518,Maharashtra,Universal Forces Industries,January'2021,Grain,100,122.75
+18,519,Maharashtra,"Veera Distilleries, Indrayani Global Welfare Foundation",January'2021,Grain,60,86.68
+18,520,Maharashtra,Yashraaj Ethanoll Processing Private Limited (Expansion),January'2021,Grain,15,27.92
+18,521,Maharashtra,Yes Enterprises Page,January'2021 18 of 45,Grain,7,3.75
+19,522,State Maharashtra,Name of Distillery Unit Ysl Digitech,Project Approved under Scheme January'2021,Proposed feedstock Grain,Proposed capacity (in KLPD) 80,Loan amount recommended by DFPD(in Cr. Rs.) 90.00
+21,598,Maharashtra,Baramati Agro Limited (Expansion),January'2021,Molasses,340,89.92
+21,599,Maharashtra,Deccan Sugar Private Limited (Expansion),January'2021,Molasses,30,45.00
+21,600,Maharashtra,Dhage-Patil Agro Products Private Limited,January'2021,Molasses,60,73.23
+21,601,Maharashtra,Jagruti Sugar And Allied Industries Limited,January'2021,Molasses,110,113.68
+21,602,Maharashtra,Kapeeshwar Sugars & Chemicals Ltd,January'2021,Molasses,45,57.80
+21,603,Maharashtra,Manorama Jaggery Pvt.Ltd.,January'2021,Molasses,60,40.00
+21,604,Maharashtra,"Padmabhushan Krantiveer Dr. Nagnathanna Nayakawadi Hutatma Kisan Ahir Ssk Ltd. Nagnathannanagar , Walwe (Expansion)",January'2021,Molasses,30,55.46
+21,605,Maharashtra,Padmashri Dr. Vitthalrao Vikhe Patil Sahakari Sakhar Karkhana Ltd (Expansion),January'2021,Molasses,180,135.85
+21,606,Maharashtra,"Rajgad Sahakari Sakhar Karkhana Anantnagar-Nigade Bhor. Tal : Bhor, Dist. Pune 412205",January'2021,Molasses,45,60.00
+21,607,Maharashtra,Rupamata Agrotech Ltd.,January'2021,Molasses,60,40.00
+21,608,Maharashtra,Satral Chemicals Pvt. Ltd. Page,January'2021 21 of 45,Molasses,60,63.00
+22,609,State Maharashtra,Name of Distillery Unit Shree Siddhivinayak Agritech Industries Ltd.,Project Approved under Scheme January'2021,Proposed feedstock Molasses,Proposed capacity (in KLPD) 60,Loan amount recommended by DFPD(in Cr. Rs.) 39.00
+22,610,Maharashtra,Shri Ambalika Sugar Pvt Ltd (Expansion),January'2021,Molasses,90,24.82
+22,611,Maharashtra,Vishwasrao Naik Sahakari Sakhar Karkhana Ltd. Yashwantnagar (Expansion),January'2021,Molasses,70,78.40
+22,612,Maharashtra,Yedeshwari Agro Products Ltd Anandgaon Sarni Tq Kaij Dist Beed Maharashtra 431518 (Expansion From 45 Klpd To 105 Klpd),January'2021,Molasses,60,73.23
+22,613,Maharashtra,Bhadra Agrotech,January'2021,Molasses,7.5,3.50
+22,614,Maharashtra,Nagaragro Farmers Producer Company Ltd.,January'2021,Molasses,55,79.46
+22,615,Maharashtra,Rajarambapu College Of Sugar Technology Islampur,January'2021,Molasses,10,18.60
+22,616,Maharashtra,Shriram Sahakari Sakhar Karkhana Ltd Nira Valley Arkshala Vibhag,January'2021,Molasses,30,55.84
+24,691,Maharashtra,Sra Associates,January'2021 (Molasses/Grain),Dual feed,100,125.00
+24,692,Maharashtra,Bhimashankar Sugar Mills Limited,January'2021 (Molasses/Grain),Dual feed,30,55.00
+24,693,Maharashtra,Blueh Drop Bioenergy Private Limited.,January'2021 (Molasses/Grain),Dual feed,105,130.00
+24,694,Maharashtra,Ghumare Green Biofuels Private Limited,January'2021 (Molasses/Grain),Dual feed,45,55.00
+24,695,Maharashtra,Hule Patil Agro Pvt Lrd Page,January'2021 (Molasses/Grain) 24 of 45,Dual feed,60,75.00
+25,696,State Maharashtra,Name of Distillery Unit Janshakti Chemicals Pvt. Ltd.,Project Approved under Scheme January'2021 (Molasses/Grain),Proposed feedstock Dual feed,Proposed capacity (in KLPD) 85,Loan amount recommended by DFPD(in Cr. Rs.) 120.15
+25,697,Maharashtra,Jogdand Green Boifuels Private Limited,January'2021 (Molasses/Grain),Dual feed,45,55.00
+25,698,Maharashtra,K Kotecha Agro Industries Pvt Ltd,January'2021 (Molasses/Grain),Dual feed,45,55.00
+25,699,Maharashtra,Karmayogi Ankushrao Tope Samarth Sahakari Sakhar Karkhana Ltd (Expansion),January'2021 (Molasses/Grain),Dual feed,100,125.00
+25,700,Maharashtra,Kion Industries Private Limited,January'2021 (Molasses/Grain),Dual feed,60,70.00
+25,701,Maharashtra,Kotecha Enterprises Pvt Ltd,January'2021 (Molasses/Grain),Dual feed,45,55.00
+25,702,Maharashtra,Krushiraj Sugar Limited,January'2021 (Molasses/Grain),Dual feed,30,38.00
+25,703,Maharashtra,Narico Bioenergy,January'2021 (Molasses/Grain),Dual feed,120,117.00
+25,704,Maharashtra,Om Jay Farmers Producer Company Limited,January'2021 (Molasses/Grain),Dual feed,100,89.00
+25,705,Maharashtra,"Piccadily Agro Industries Limited, Maharashtra",January'2021 (Molasses/Grain),Dual feed,100,74.00
+25,706,Maharashtra,Pure Tree Farmers Producer Company Limited,January'2021 (Molasses/Grain),Dual feed,60,75.00
+25,707,Maharashtra,Purethanol Industries Private Limited,January'2021 (Molasses/Grain),Dual feed,45,25.00
+25,708,Maharashtra,R.V.Agritech LLP,January'2021 (Molasses/Grain),Dual feed,90,90.00
+25,709,Maharashtra,Rackotech Distributors Private Limited,January'2021 (Molasses/Grain),Dual feed,60,85.00
+25,710,Maharashtra,Rvj Agro Fuel Private Limited,January'2021 (Molasses/Grain),Dual feed,110,130.00
+25,711,Maharashtra,Sadguru Sri Sri Sakhar Karkhana Ltd (Expansion),January'2021 (Molasses/Grain),Dual feed,150,196.84
+25,712,Maharashtra,Satral Chemicals Private Limited,January'2021,Grain,60,86.45
+25,713,Maharashtra,Sds Ethanol Pvt Ltd.,January'2021 (Molasses/Grain),Dual feed,30,55.00
+25,714,Maharashtra,Shivam Engineers Associate,January'2021 (Molasses/Grain),Dual feed,30,38.00
+25,715,Maharashtra,Shree Angadi Dutta Sugars Ltd,January'2021 (Molasses/Grain),Dual feed,200,183.83
+25,716,Maharashtra,Shreyash Clean Biofuels Private Limited,January'2021 (Molasses/Grain),Dual feed,45,55.00
+25,717,Maharashtra,Sipul Enterprises Limited,January'2021 (Molasses/Grain),Dual feed,320,244.69
+25,718,Maharashtra,Swaraj India Agro Limited,January'2021 (Molasses/Grain),Dual feed,440,293.48
+25,719,Maharashtra,Ampra Distillery Private Limited,January'2021 (Molasses/Grain),Dual feed,100,100.00
+25,720,Maharashtra,D.G.Agro,January'2021 (Molasses/Grain),Dual feed,100,122.75
+25,721,Maharashtra,Jijau Sugar And Allied Industries,January'2021 (Molasses/Grain),Dual feed,12,12.00
+25,722,Maharashtra,Soma Agrotech,January'2021 (Molasses/Grain),Dual feed,100,122.75
+25,723,Maharashtra,Vidarbha Green Fuel Ltd.,January'2021 (Molasses/Grain),Dual feed,60,60.00
+27,761,Maharashtra,Alkoplus Producers Pvt. Ltd. (Conversion To Dual),January'2021 (Molasses/Grain),Dual feed,60,80.00
+27,762,Maharashtra,Khandoba Distilleries Ltd (Conversion To Dual),January'2021 (Molasses/Grain),Dual feed,110,32.75
+27,763,Maharashtra,Victoria Agro Foods Processing Private Limited (Conversion To Dual),January'2021 (Molasses/Grain),Dual feed,75,51.99
+27,764,Maharashtra,Kunjir Bioenergy India LLP (Conversion To Dual),January'2021 (Molasses/Grain),Dual feed,60,21.78
+27,765,Maharashtra,Ncc Radhakrishna Cotton Private Limited,January'2021 (Molasses/Grain),Dual feed,500,298.32
+28,783,State Maharashtra,"Name of Distillery Unit Dr.Babasaheb Ambedkar Sahakari Sakhar Karkhana Ltd;Arvindnagar,Kasegaon,Tq & Dist Osmanabad-413506",Project Approved under Scheme January'2021 MSDH,Proposed feedstock Column,Proposed capacity (in KLPD) Installation of MSDH Column in existing distillery of 32 KLPD,Loan amount recommended by DFPD(in Cr. Rs.) 2.64
+28,784,Maharashtra,Udagiri Sugar And Power Ltd. (Expansion From 30 Klpd To 55 Klpd),January'2021,molasses,25,21.13
+28,785,Maharashtra,"M/S. Vilas Sakhar Karkhana Ltd. Tq. Udgir, Distt. Latur, Maharashtra",July'2018,Molasses,60,68.12
+28,787,Maharashtra,"M/S. Dharashiv Sahakar Karkhana Ltd., Distt. Osmanabad, Maharashtra",July'2018,Molasses,45,50.00
+28,791,Maharashtra,"M/S. Baramati Agro Ltd., Pimpli, Baramati, Maharashtra",July'2018,Molasses,100,10.50
+28,792,Maharashtra,"M/S. Baramati Agro Ltd., Pimpli, Baramati, Maharashtra",July'2018,Molasses,Boiler for 100 KLPD,20.80
+28,793,Maharashtra,"M/S. Jawahar Shetkari Ssl Ltd., Hupari, Kolhapur, Maharashtra",March'2019 (sugar mill),Molasses,100,96.60
+28,795,Maharashtra,"M/S. Malegaon Shakari Sakhar Karkhana Ltd., Dist- Pune, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,40,29.77
+28,797,Maharashtra,"M/S. Neera Binma Ssk Ltd., Distt. Pune, Maharashtra (Expansion)",March'2019 (sugar mill),Molasses,60,45.12
+28,798,Maharashtra,"M/S. Neera Bhima Ssk Ltd., Distt. Pune, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for 90 KLPD,31.00
+28,799,Maharashtra,"M/S. Malegaon Sahakari Sakhar Karkhana Ltd., Dist. - Pune, Maharashtra",March'2019 (sugar mill),Molasses,Boiler for 100 KLPD,34.50
+28,802,Maharashtra,"M/S Shri Sant Damaji Ssk Ltd, Mangalwedha, Solapur",July'2018,Molasses,45,57.80
+28,803,Maharashtra,"M/S Rena Sahakari Ssk Ltd, Dilip Nagar",July'2018,Molasses,Boiler for existing 30 KLPD,15.00
+28,804,Maharashtra,Ncc Radhakrishna Cotton Private Limited,January'2021 (Molasses/Grain),Dual feed,500,298.32
+30,868,Maharashtra,Sufalam Industries Limited,April'2022,Grain,210,172.59
+30,869,Maharashtra,Jai Hind Sugar Private Limited Page,April'2022 30 of 45,Molasses,315,198.95
+31,870,State Maharashtra,Name of Distillery Unit Padmabhushan Krantiveer Dr Nagnathanna Nayakawadi Hutatma Kisan Ahir Sahakari Sakhar Karkhana Ltd Walwe,Project Approved under Scheme April'2022,Proposed feedstock Molasses,Proposed capacity (in KLPD) 70,Loan amount recommended by DFPD(in Cr. Rs.) 66.22
+31,871,Maharashtra,"Sar Senapati Santaji Ghorpade Sugar Factoty Ltd.,",April'2022,Molasses,45,61.61
+31,880,Maharashtra,Mahatma Agricos Agro Industries Private Limited,April'2022,Grain,100,122.75
+31,886,Maharashtra,Shri Vighnahar Sahakari Sakhar Karkhana Ltd.,April'2022,Molasses,35,54.90
+31,888,Maharashtra,"Shri Dudhganga Vedganga Sahakari Sakhar Karkhana Ltd, Bidri",April'2022,Molasses,50,68.45
+31,889,Maharashtra,Alphalogic Techsys Limited (Alphalogic Distillery),April'2022,Grain,150,120.00
+31,892,Maharashtra,Jakraya Sugar Ltd,April'2022,Molasses,80,65.00
+31,897,Maharashtra,Gangamai Industries And Constructions Ltd.,April'2022,Molasses,150,110.00
+31,898,Maharashtra,Daund Sugar Private Limited Page,April'2022 31 of 45,Molasses,250,161.00
+32,901,Maharashtra,"Jarandeshwar Sugar Mills Pvt Ltd, Koregaon",April'2022,Molasses,240,163.40
+32,908,Maharashtra,Shree Balaji Biofuels Private Limited,April'2022,Grain,200,160.00
+32,917,Maharashtra,M/S Prasad Sugar And Allied Agro Products Limited,April'2022,Molasses,30,39.00
+32,925,Maharashtra,Malhar Sakhar Karkhana Limited,April'2022,Molasses,150,129.57
+32,926,Maharashtra,Dhage-Patil Chemical Private Limited,April'2022,Grain,75,99.83
+32,927,Maharashtra,Satyam Distilleries & Industries Private Limited Page,April'2022 32 of 45,Molasses,100,100.00
+33,928,State Maharashtra,Name of Distillery Unit Purna Sahakari Sakhar Karkhana Ltd Basmat,Project Approved under Scheme April'2022,Proposed feedstock Molasses,Proposed capacity (in KLPD) 30,Loan amount recommended by DFPD(in Cr. Rs.) 47.06
+33,931,Maharashtra,Shakun Agrotech (I) Pvt. Ltd.,April'2022,Grain,100,122.75
+33,932,Maharashtra,Shreenath Mhaskoba Sakhar Karkhana Ltd,April'2022,Molasses,120,73.00
+33,939,Maharashtra,Gokul Mauli Sugars Ltd,April'2022,Molasses,110,89.94
+33,944,Maharashtra,Bhimashankar Sahakari Sakhar Karkhana Ltd.,April'2022,Molasses,90,93.01
+33,946,Maharashtra,Piyush Sugar And Power Private Limited,April'2022,Molasses,60,60.00
+33,949,Maharashtra,Swaraj Green Power & Fuel Ltd.,April'2022,Molasses,499,247.59
+33,952,Maharashtra,Padmashri Dr. D. Y. Patil Sahkari Sakhar Karkhana Ltd,April'2022,Molasses,15,23.53
+33,954,Maharashtra,Baramati Agro Limited,April'2022 (Molasses/Grain),Dual feed,150,150.00
+33,955,Maharashtra,Yedeshwari Agro Products Ltd (Expansion From 105 Klpd To 305 Klpd),April'2022,Molasses,200,150.95
+34,958,Maharashtra,Alcochem Agro Industries Private Limited,April'2022,Grain,100,122.75
+34,964,Maharashtra,Alchemy Bio Fuels India Private Limited,April'2022,Grain,200,164.38
+34,973,Maharashtra,Shri Kedareshwar Sahakari Sakhar Karkhana Ltd Sumannagar,April'2022,Molasses,30,40.76
+34,984,Maharashtra,Venkateshkrupa Sugar Mills Limited,April'2022,Molasses,60,62.23
+35,996,Maharashtra,Shri Rameshwar Sahakari Sakhar Karkhana Ltd,April'2022,Molasses,30,40.76
+35,998,Maharashtra,Sureshwaram Biofuel Private Limited,April'2022,Grain,105,128.88
+35,1005,Maharashtra,Rbs Renewables Private Limited,April'2022,Grain,200,164.38
+35,1014,Maharashtra,Siddhi Sugar And Allied Industries Limited Page,April'2022 35 of 45,Molasses,50,68.45
+36,1015,State Maharashtra,Name of Distillery Unit Agromark Foods Private Limited,Project Approved under Scheme April'2022,Proposed feedstock Grain,Proposed capacity (in KLPD) 105,Loan amount recommended by DFPD(in Cr. Rs.) 120.00
+36,1018,Maharashtra,Mymsmart Indulink Private Limited -Ethanol Unit,April'2022,Grain,45,57.00
+36,1023,Maharashtra,Twentyone Sugars Limited (Expansion From 90 Klpd To 200 Klpd),April'2022,Molasses,110,108.64
+36,1029,Maharashtra,Umashri Biofuels Private Limited,April'2022,Grain,100,122.75
+37,1046,Maharashtra,Bhagyalaxmi Biofuels Private Limited,April'2022,Grain,60,86.68
+37,1047,Maharashtra,Shree Chhatrapati Shahu Sahakari Sakhar Karkhana Limited; Kagal,April'2022,Molasses,120,94.74
+37,1050,Maharashtra,Chintamani Agrotech (India) Limited,April'2022,Grain,100,122.75
+37,1053,Maharashtra,"Loknete Sunderraoji Solanke Sahakari Sakhar Karkhana Ltd., Sundernagar",April'2022,Molasses,60,26.00
+37,1061,Maharashtra,Shree Datta Shetakari Sakahari Sakhar Karkhana Ltd Shirol,April'2022,Molasses,30,63.89
+37,1063,Maharashtra,Vaishali Biofuels Private Limited,April'2022,Grain,75,99.83
+37,1066,Maharashtra,Greenative Petrochem Private Limited,April'2022,Grain,95,85.00
+38,1073,State Maharashtra,Name of Distillery Unit Vikasratna Vilasrao Deshmukh Manjara Shetkari Sahakari Sakhar Karkhana Ltd.,Project Approved under Scheme April'2022,Proposed feedstock Molasses,Proposed capacity (in KLPD) 60,Loan amount recommended by DFPD(in Cr. Rs.) 62.23
+38,1074,Maharashtra,Apro Biofuels Private Limited,April'2022 (Molasses/Grain),Dual feed,105,135.97
+38,1082,Maharashtra,Dinkarrao Jadhav Industries LLP,April'2022,Grain,100,122.75
+38,1096,Maharashtra,Mohatadevi Sugar Mills And Agro Ltd,April'2022,Molasses,150,129.57
+38,1098,Maharashtra,"Krantiagarni Dr. G. D. Bapu Lad Sahakari Sakhar Karkhana Ltd., Kundal",April'2022,Molasses,150,129.57
+38,1099,Maharashtra,Asgaon Agro Processors And Beverages Private Limited,April'2022,Grain,60,86.68
+39,1102,State Maharashtra,Name of Distillery Unit Sp Sugar & Agro Private Limited,Project Approved under Scheme April'2022,Proposed feedstock Molasses,Proposed capacity (in KLPD) 280,Loan amount recommended by DFPD(in Cr. Rs.) 176.84
+39,1113,Maharashtra,Kailasbapu Agro Industries Producer Company Limited,April'2022 (Molasses/Grain),Dual feed,105,135.97
+39,1115,Maharashtra,Khatav Man Taluka Agro Processing Ltd,April'2022,Molasses,120,113.94
+39,1121,Maharashtra,Loknete Baburao Patil Agro Industries Limited,April'2022,Molasses,30,47.06
+39,1122,Maharashtra,Shri Dutt India Private Limited,April'2022,Molasses,245,134.15
+39,1124,Maharashtra,Vasundhara Green Bio-Energy Private Limited,April'2022,Grain,60,70.00
+40,1158,Maharashtra,Anuraj Sugars Limited,April'2022,Molasses,30,40.56
+40,1159,Maharashtra,Ashtavinayak Bio Fuels & Exports Privatelimited Page,April'2022 40 of 45,Grain,250,187.21
+41,1160,State Maharashtra,Name of Distillery Unit Baramati Agro Limited,Project Approved under Scheme April'2022,Proposed feedstock Molasses,Proposed capacity (in KLPD) 100,Loan amount recommended by DFPD(in Cr. Rs.) 56.00
+41,1161,Maharashtra,"Dalmia Bharat Sugar And Industries Limited, Unit - Ninaidevi",April'2022,Grain,150,144.44
+41,1162,Maharashtra,Jaywant Sugars Limited,April'2022,Molasses,65,79.33
+41,1163,Maharashtra,Kokan Biofuel Private Limited,April'2022,Grain,100,122.75
+41,1164,Maharashtra,Matoshri Laxmi Sugar Co-Generation Industries Limited,April'2022,Molasses,45,61.61
+41,1165,Maharashtra,"Mohanrao Shinde Sahakari Sakhar Karkhana Limited.,",April'2022,Molasses,45,61.61
+41,1166,Maharashtra,Nsl Sugars Limited,April'2022 (Molasses/Grain),Dual feed,200,183.83
+41,1167,Maharashtra,Onkar Sakhar Karkhana Private Limited,April'2022,Molasses,105,108.51
+41,1168,Maharashtra,Rocking Bombay Beverages Private Limited,April'2022,Grain,125,125.00
+41,1169,Maharashtra,Sharayu Agro Industries Limited,April'2022,Molasses,240,163.40
+41,1170,Maharashtra,Shivneri Sugars Limited,April'2022,Molasses,200,150.95
+41,1171,Maharashtra,Shree Tatyasaheb Kore Warana Sahakari Sakhar Karkhana Ltd. Warananagar,April'2022,Molasses,140,99.09
+41,1172,Maharashtra,Shri Gurudatt Sugars Ltd,April'2022 (Molasses/Grain),Dual feed,250,206.62
+41,1173,Maharashtra,Sugar Grid Limited,April'2022,Molasses,120,113.94
+41,1174,Maharashtra,Udagiri Sugar And Power Limited,April'2022,Molasses,120,94.74
+41,1175,Maharashtra,Sgz & Sga Sugar (Jv) Limited,April'2022 (Molasses/Grain),Dual feed,350,248.16
+42,1199,Maharashtra,Utopian Sugars Limited,April'2022,Molasses,140,113.94
+42,1200,Maharashtra,Yashwant Sugar And Power Private Limited,April'2022,Molasses,105,120.93
+42,1201,Maharashtra,Sopanroa Dhasal Agro Products Ltd,April'2022,Molasses,120,89.40
+42,1202,Maharashtra,Vasantdada Sahakari Maka Prakriya Karkhana Ltd,April'2022,Grain,75,99.83
+42,1209,Maharashtra,SHK Chemtech Industries LLP,April'2022,Grain,100,101.00

@@ -1,0 +1,10 @@
+table,category,units,annual_capacity_crore_litres
+distillery_projects_annual_capacity,Co-operative,46,111.85
+distillery_projects_annual_capacity,Private,50,138.27
+distillery_projects_annual_capacity,Sugar-factory subtotal,96,250.12
+distillery_projects_annual_capacity,Stand alone unit,40,65.15
+distillery_projects_annual_capacity,Total,136,315.27
+ethanol_annual_capacity,Co-operative,77,110.40
+ethanol_annual_capacity,Private,55,106.99
+ethanol_annual_capacity,Stand alone unit,21,44.10
+ethanol_annual_capacity,Total,153,261.49

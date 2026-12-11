@@ -1,0 +1,20 @@
+{
+  "output_year": 2030,
+  "lhs_draws": 5000,
+  "sobol_base": 512,
+  "threshold": 0.05,
+  "ethanol_total_inc_mcm": {
+    "p05": 949.889271160951,
+    "p50": 1106.228045632881,
+    "p95": 1269.301498336216,
+    "deterministic_mode": 1152.7530774687164,
+    "scenario": "higher_blend / current_mix / allocated"
+  },
+  "dc_total_inc_mld": {
+    "p05": 18.652346423649966,
+    "p50": 24.273456125740644,
+    "p95": 32.444981564884486,
+    "deterministic_mode": 21.681349920000006,
+    "scenario": "high"
+  }
+}

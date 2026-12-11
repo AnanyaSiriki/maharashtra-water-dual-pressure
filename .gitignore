@@ -1,0 +1,14 @@
+# temporary / local
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.tmp
+test_run/
+# LaTeX build files
+*.aux
+*.log
+*.out
+# oversized raw files (> 50 MB, or large third-party grids): fetch with scripts/fetch_india_data.py
+data/raw/imd/
+*.grd

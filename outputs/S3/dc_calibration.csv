@@ -1,0 +1,2 @@
+facility_id,operator,cluster,district,it_mw,mw_basis,status,commissioning_year,cooling_type,green_park,declared_fresh_kld,declared_treated_kld,declared_municipal_alloc_mld,source_id,it_mw_used,modelled_kld,declared_total_kld,ratio_vs_potable_only,ratio_modelled_to_declared,ratio_vs_municipal_alloc
+ANCHOR-AMAZON-THANE,"Amazon Data Services India, Balkum Thane",Thane,Thane,422,facility,announced,2030,closed_loop_air_cooled,False,10.0,115.0,12.0,AMAZON_THANE_2026,270.5128205128205,111.6676923076923,125.0,11.16676923076923,0.8933415384615384,0.009305641025641026

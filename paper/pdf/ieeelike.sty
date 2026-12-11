@@ -1,0 +1,38 @@
+% IEEE-conference-like layout (IEEEtran.cls unavailable offline); XeLaTeX
+\usepackage[letterpaper,top=0.75in,bottom=1in,left=0.625in,right=0.625in,columnsep=0.25in]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{microtype,graphicx,booktabs,array,multirow,tabularx,enumitem,xcolor,float,balance,etoolbox}
+\usepackage[font={small},labelsep=period]{caption}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{subsubsection}}
+\titleformat{\section}{\centering\normalfont\small\scshape}{\thesection.}{0.6em}{\MakeUppercase}
+\titleformat{\subsection}{\normalfont\small\itshape}{\thesubsection.}{0.6em}{}
+\titleformat{\subsubsection}[runin]{\normalfont\small\itshape}{\thesubsubsection)}{0.5em}{}[:]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\setlength{\parindent}{1em}\setlength{\parskip}{0pt}
+\setlength{\columnsep}{0.25in}
+\renewcommand{\arraystretch}{1.05}
+\captionsetup[table]{labelformat=simple,labelsep=newline,textfont=sc,justification=centering,position=top}
+\renewcommand{\thetable}{\Roman{table}}
+\captionsetup[figure]{labelfont=rm,name={Fig.}}
+\setlist{nosep,leftmargin=1.4em,itemsep=1pt}
+\pagestyle{empty}
+\newcommand{\ieeeauthors}{%
+\begin{center}\setlength{\tabcolsep}{14pt}
+\begin{tabular}{ccc}
+\textbf{Ananya Siriki} & \textbf{Dr.\ Amrutha K} & \textbf{Dr.\ Smera C}\\
+Department of Computer Science & Department of Computer Science & Department of Computer Science\\
+Christ (Deemed To Be University) & Christ (Deemed To Be University) & Christ (Deemed To Be University)\\
+Central Campus, Bangalore & Central Campus, Bangalore & Central Campus, Bangalore\\
+Karnataka, India & Karnataka, India & Karnataka, India\\
+{\footnotesize ananya.siriki@bsccsh.christuniversity.in} & {\footnotesize amrutha.k@christuniversity.in} & {\footnotesize smera.c@christuniversity.in}
+\end{tabular}\end{center}}
+\newcommand{\ieeetitle}[1]{\begin{center}{\fontsize{22}{26}\selectfont #1}\end{center}\vspace{4pt}}
+\newenvironment{ieeeabstract}{\par\noindent\small\bfseries\itshape}{\par\vspace{4pt}}

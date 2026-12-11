@@ -1,0 +1,174 @@
+# Researcher approvals: the only way a lead or a judgment becomes a model input.
+# Each entry needs values, basis (source, with page), approved_by and date.
+approvals:
+  eth.kc.maize_kharif:
+    values:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.16
+    - 0.614
+    - 1.177
+    - 1.114
+    - 0.316
+    - 0.0
+    - 0.0
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: FAO-56 Table 12 (mid 1.20, end 0.35 dry harvest; ini 0.30 cereals value) and Table 11 'Nigeria (humid)' 20/35/40/30 d; sowing mid-June
+      (assumption); built by tools/build_kc.py
+  eth.kc.rice:
+    values:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.576
+    - 1.078
+    - 1.189
+    - 1.2
+    - 1.105
+    - 0.293
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: FAO-56 Table 12 (1.05/1.20/end 0.75 = midpoint of 0.90-0.60) and Table 11 'Tropics' 30/30/60/30 d; transplanting mid-July (assumption).
+      Used only for embedded water (FCI rice, damaged foodgrains)
+  eth.kc.sugarcane:
+    values:
+    - 0.674
+    - 0.856
+    - 1.069
+    - 1.145
+    - 1.149
+    - 1.149
+    - 1.163
+    - 1.168
+    - 1.136
+    - 1.072
+    - 0.833
+    - 0.743
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Area-weighted mix of Maharashtra cane types from CACP, Price Policy for Sugarcane 2013-14 (as reproduced by SANDRP 2013): ratoon 40%
+      (11 mo), pre-seasonal 30% (14.5 mo), suru 20% (12 mo), adsali 10% (17 mo). FAO-56 Kc 0.40/1.25/0.75 with Table 11 stage proportions scaled
+      to each duration. Planting months mid-Jul / mid-Oct / mid-Jan confirmed by the researcher and match MPKV Rahuri windows (adsali 15 Jul-15
+      Aug, preseason 15 Oct-15 Nov, suru 15 Jan-15 Feb); ratoon mid-Dec = centre of the Oct-Feb harvest window. Shares are from 2013-14 and may
+      have changed.'
+  dc.high.mw_basis:
+    values: IT
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Source silent on basis; IT load is the usual Indian reporting basis (Rajya Sabha answer, 10 Feb 2025: 854 MW of IT load). Facility-load
+      filings are divided by PUE at ingestion. Run ''facility'' as a sensitivity.'
+  dc.load_factor:
+    values:
+      low: 0.65
+      mid: 0.86
+      high: 0.95
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Mode: E3 (Jul 2024) white paper ''Load Growth Is Here to Stay, but Are Data Centers?'' assumes an 86% data-centre load factor (an
+      assumption, not a measurement). Range 0.65-0.95 is a researcher sensitivity choice.'
+  eth.kc_scale:
+    values:
+      low: 0.9
+      mid: 1.0
+      high: 1.1
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Researcher sensitivity assumption: +/-10% triangular multiplier on the district FAO-56 net irrigation requirement (ETc - Peff). State
+      in Methods.'
+  dc.cooling_mix.2025:
+    values:
+      closed_loop_air_cooled: 0.65
+      hybrid: 0.25
+      evaporative: 0.1
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: Researcher scenario assumption (no published Indian mix found).
+  dc.cooling_mix.2035:
+    values:
+      closed_loop_air_cooled: 0.55
+      hybrid: 0.3
+      evaporative: 0.15
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: Researcher scenario assumption; 'closed_loop_air_cooled' here includes closed-loop direct-to-chip liquid cooling, given the same WUE
+      range.
+  dc.wue.evaporative:
+    values:
+      low: 1.41
+      mid: 1.55
+      high: 2.06
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Operator disclosures, site WUE per kWh of IT energy. Mid: Equinix FY2024, evaporative sites 1.55 (Annual Report FY2024; 2024 Sustainability
+      Data Summary). Low: Equinix 2025, evaporative sites 1.41 (2025 report, as reported). High: Microsoft Singapore 2.06 (datacenter fact sheet,
+      Jan-Dec 2022). AWS Singapore 2025 = 1.57 (AWS fact sheet) sits inside the range. Low end chosen by Claude; confirm.'
+  dc.wue.hybrid:
+    values:
+      low: 0.95
+      mid: 1.04
+      high: 1.13
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Low: Equinix FY2024 portfolio-wide WUE 0.95 (a blend of evaporative and non-evaporative sites, not a hybrid-system measurement). High:
+      1.13 mixed-fleet operator figure reported in arXiv 2603.02705 (lead). Mid = midpoint (Claude''s default). Caveat for Methods: these are
+      fleet blends used as a proxy for hybrid cooling.'
+  dc.wue.closed_loop_air_cooled:
+    values:
+      low: 0.0
+      mid: 0.02
+      high: 0.05
+    approved_by: researcher (approved in chat, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Researcher assumption: no evaporative cooling water, only humidification and make-up. Consistent with the PDG Turbhe EC (32.5 KLD
+      fresh for a ~103 MVA campus), though that campus''s IT load is not stated.'
+  # ---- decided by Claude under the researcher's delegation of 7 Dec 2026 (see docs/decisions_log.md) ----
+  dc.pue:
+    values: {low: 1.40, mid: 1.56, high: 1.61}
+    approved_by: Claude (delegated by researcher, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Uptime Institute Global Data Center Survey 2024 (UII Data Report 154, Sept 2024, regional view): average annual PUE of the
+      largest facility - China 1.40 (n=49), global 1.56 (n=526), Asia-Pacific excluding China 1.61 (n=98). Survey self-reports; decision D-05.'
+  dc.ewif:
+    values: {low: 1.73, mid: 2.30, high: 2.80}
+    approved_by: Claude (delegated by researcher, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'EWIF = thermal share of generation x specific water consumption (SWC). SWC: CEA report of 28 Nov 2023 - average 3.02 m3/MWh for
+      Category 1 units (norm 3.5) and 2.89 for Category 2 (norm 3.0); high uses the 3.5 norm because CSE (2021) documents under-reporting.
+      Thermal share: mid 0.76 = 2024-25 national generation target, 1444.9 of 1900 BU thermal (MoP, Power Sector at a Glance, Feb 2025);
+      low 0.60 = researcher-delegated assumption for a 2035 grid with more RE; high 0.80. low 0.60x2.89, mid 0.76x3.02, high 0.80x3.5.
+      Hydro reservoir evaporation excluded. Replace the share with Maharashtra plant data (grid_plants) when ingested. Decision D-06.'
+  dc.re_share.park:
+    values: 0.51
+    approved_by: Claude (delegated by researcher, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Maharashtra GR of 9 Jun 2026 amending the GR of 9 Oct 2024 (MATANDHO-2024/C.R.138/Industry-2), mandatory green energy floor 51%
+      for Integrated Green Data Centre Park core operations, as reported; the GR text itself is in DOWNLOAD_THESE_FILES.md. Decision D-07.'
+  dc.re_share.non_park:
+    values: {low: 0.0, mid: 0.0, high: 0.51}
+    approved_by: Claude (delegated by researcher, 7 Dec 2026)
+    date: '2026-12-07'
+    basis: 'Contracted renewable power beyond the grid mix. Mid and low 0 (grid power only; the grid RE share is already inside EWIF), so
+      indirect water is not understated; high = the park floor applied to all. Decision D-07.'
+  eth.operating_days:
+    values:
+      low: 300
+      mid: 330
+      high: 330
+    approved_by: researcher (instruction in chat, 10 Dec 2026 00:28 IST)
+    date: '2026-12-10'
+    basis: 'Researcher-instructed. 330 operating days/yr is the design convention in Maharashtra distillery EIA executive summaries (MPCB public-hearing documents) and company filings (e.g. Triveni: 330 average operating days). Lower bound 300 is researcher sensitivity.'
+  eth.utilisation:
+    values:
+      low: 0.66
+      mid: 0.73
+      high: 0.85
+    approved_by: researcher (instruction in chat, 10 Dec 2026 00:28 IST)
+    date: '2026-12-10'
+    basis: 'Researcher-instructed. Mid = 261.49 crore L (mahasugar ethanol table, no as-of date) / (396 crore L/yr x 330/365 = 358.0 crore L). Low 0.66 = 261.49/396. High 0.85 = researcher bound (~OMC realisation, unverified here).'

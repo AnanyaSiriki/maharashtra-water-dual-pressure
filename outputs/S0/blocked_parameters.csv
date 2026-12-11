@@ -1,0 +1,5 @@
+stage,key,required,reason
+S2,eth.operating_days,False,status is 'TO_SOURCE'
+S2,eth.utilisation,False,status is 'TO_SOURCE'
+S2,eth.irr_eff.drip,False,status is 'TO_SOURCE'
+S2,eth.irr_eff.flood,False,status is 'TO_SOURCE'

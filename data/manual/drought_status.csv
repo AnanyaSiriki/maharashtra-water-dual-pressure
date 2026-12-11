@@ -1,0 +1,109 @@
+district,stress_year,drought,basis,source_id
+Ahmadnagar,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 14 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Ahmadnagar,2015-16,True,IMD gridded Jun-Sep rainfall -36% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Ahmadnagar,2024,False,IMD gridded Jun-Sep rainfall +27% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Akola,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 7 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Akola,2015-16,False,IMD gridded Jun-Sep rainfall -8% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Akola,2024,False,IMD gridded Jun-Sep rainfall +9% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Amravati,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 14 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Amravati,2015-16,False,IMD gridded Jun-Sep rainfall -10% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Amravati,2024,False,IMD gridded Jun-Sep rainfall +8% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Aurangabad,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 9 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Aurangabad,2015-16,True,IMD gridded Jun-Sep rainfall -21% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Aurangabad,2024,False,IMD gridded Jun-Sep rainfall +10% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Bhandara,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 5 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Bhandara,2015-16,False,IMD gridded Jun-Sep rainfall -10% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Bhandara,2024,False,IMD gridded Jun-Sep rainfall +5% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Bid,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 11 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Bid,2015-16,True,IMD gridded Jun-Sep rainfall -51% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Bid,2024,False,IMD gridded Jun-Sep rainfall +26% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Buldana,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 13 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Buldana,2015-16,False,IMD gridded Jun-Sep rainfall -18% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Buldana,2024,False,IMD gridded Jun-Sep rainfall +14% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Chandrapur,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 15 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Chandrapur,2015-16,False,IMD gridded Jun-Sep rainfall -18% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Chandrapur,2024,False,IMD gridded Jun-Sep rainfall +9% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Dhule,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 4 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Dhule,2015-16,True,IMD gridded Jun-Sep rainfall -24% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Dhule,2024,False,IMD gridded Jun-Sep rainfall +35% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Gadchiroli,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 2 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Gadchiroli,2015-16,True,IMD gridded Jun-Sep rainfall -27% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Gadchiroli,2024,False,IMD gridded Jun-Sep rainfall +17% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Gondiya,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Gondiya,2015-16,False,IMD gridded Jun-Sep rainfall -15% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Gondiya,2024,False,IMD gridded Jun-Sep rainfall +11% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Hingoli,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 5 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Hingoli,2015-16,False,IMD gridded Jun-Sep rainfall -20% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Hingoli,2024,False,IMD gridded Jun-Sep rainfall -15% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Jalgaon,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 15 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Jalgaon,2015-16,True,IMD gridded Jun-Sep rainfall -34% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Jalgaon,2024,False,IMD gridded Jun-Sep rainfall +32% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Jalna,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Jalna,2015-16,True,IMD gridded Jun-Sep rainfall -28% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Jalna,2024,False,IMD gridded Jun-Sep rainfall +23% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Kolhapur,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Kolhapur,2015-16,True,IMD gridded Jun-Sep rainfall -56% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Kolhapur,2024,False,IMD gridded Jun-Sep rainfall +29% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Latur,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 10 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Latur,2015-16,True,IMD gridded Jun-Sep rainfall -49% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Latur,2024,False,IMD gridded Jun-Sep rainfall +14% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Mumbai,2026,False,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 0 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Mumbai,2015-16,True,IMD gridded Jun-Sep rainfall -36% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Mumbai,2024,False,IMD gridded Jun-Sep rainfall +10% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Mumbai Suburban,2026,False,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 0 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Mumbai Suburban,2015-16,True,IMD gridded Jun-Sep rainfall -36% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Mumbai Suburban,2024,False,IMD gridded Jun-Sep rainfall -19% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Nagpur,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 14 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Nagpur,2015-16,False,IMD gridded Jun-Sep rainfall -3% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Nagpur,2024,False,IMD gridded Jun-Sep rainfall +2% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Nanded,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 16 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Nanded,2015-16,True,IMD gridded Jun-Sep rainfall -44% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Nanded,2024,False,IMD gridded Jun-Sep rainfall +5% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Nandurbar,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 6 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Nandurbar,2015-16,False,IMD gridded Jun-Sep rainfall -16% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Nandurbar,2024,False,IMD gridded Jun-Sep rainfall +25% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Nashik,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 13 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Nashik,2015-16,True,IMD gridded Jun-Sep rainfall -33% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Nashik,2024,False,IMD gridded Jun-Sep rainfall +20% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Osmanabad,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Osmanabad,2015-16,True,IMD gridded Jun-Sep rainfall -51% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Osmanabad,2024,False,IMD gridded Jun-Sep rainfall +14% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Palghar,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 3 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Palghar,2015-16,True,IMD gridded Jun-Sep rainfall -38% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Palghar,2024,False,IMD gridded Jun-Sep rainfall +13% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Parbhani,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 9 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Parbhani,2015-16,True,IMD gridded Jun-Sep rainfall -48% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Parbhani,2024,False,IMD gridded Jun-Sep rainfall +13% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Pune,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 10 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Pune,2015-16,True,IMD gridded Jun-Sep rainfall -37% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Pune,2024,False,IMD gridded Jun-Sep rainfall +16% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Raigarh,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 1 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Raigarh,2015-16,True,IMD gridded Jun-Sep rainfall -36% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Raigarh,2024,False,IMD gridded Jun-Sep rainfall +13% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Ratnagiri,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 6 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Ratnagiri,2015-16,True,IMD gridded Jun-Sep rainfall -43% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Ratnagiri,2024,False,IMD gridded Jun-Sep rainfall +20% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Sangli,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 10 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Sangli,2015-16,True,IMD gridded Jun-Sep rainfall -39% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Sangli,2024,False,IMD gridded Jun-Sep rainfall +32% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Satara,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 11 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Satara,2015-16,True,IMD gridded Jun-Sep rainfall -37% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Satara,2024,False,IMD gridded Jun-Sep rainfall +16% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Sindhudurg,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Sindhudurg,2015-16,True,IMD gridded Jun-Sep rainfall -45% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Sindhudurg,2024,False,IMD gridded Jun-Sep rainfall +26% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Solapur,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 11 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Solapur,2015-16,True,IMD gridded Jun-Sep rainfall -47% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Solapur,2024,False,IMD gridded Jun-Sep rainfall +11% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Thane,2026,False,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 0 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Thane,2015-16,True,IMD gridded Jun-Sep rainfall -37% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Thane,2024,False,IMD gridded Jun-Sep rainfall +3% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Wardha,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 8 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Wardha,2015-16,False,IMD gridded Jun-Sep rainfall -4% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Wardha,2024,False,IMD gridded Jun-Sep rainfall +11% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Washim,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 6 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Washim,2015-16,False,IMD gridded Jun-Sep rainfall -19% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Washim,2024,False,IMD gridded Jun-Sep rainfall +15% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd
+Yavatmal,2026,True,GoM GR 14 Oct 2026 Annexure-1 (corrected by corrigendum of same date): 16 talukas with Trigger-1/2 declared; drought = at least one declared taluka,GR_202610141255534341.pdf
+Yavatmal,2015-16,False,IMD gridded Jun-Sep rainfall -15% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2015.grd
+Yavatmal,2024,False,IMD gridded Jun-Sep rainfall +13% vs 2010-2025 district mean; drought = departure <= -20% (IMD 'deficient'); derived by this project,rain_2024.grd

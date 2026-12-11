@@ -1,0 +1,9 @@
+# How the human sign-off gates are handled.
+#   manual    : the pipeline stops at S0, S1, S2, S3, S5 and S7 until someone runs
+#               `python run_pipeline.py signoff S? --name ... --decision approve`
+#   delegated : the researcher has delegated sign-off (chat, 7 Dec 2026). When a stage's
+#               automatic review passes, the pipeline records a sign-off in the name below,
+#               with the warnings listed, and continues. Automatic FAILs still stop the run.
+#               Each delegated sign-off is kept in reviews/signoff/<stage>.history.jsonl.
+mode: delegated
+signer: "Claude (delegated by researcher, 7 Dec 2026)"

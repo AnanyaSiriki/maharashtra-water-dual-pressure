@@ -1,0 +1,17 @@
+demand_scenario,feedstock_scenario,year,allocated,dfg_embedded,diversion,diversion_opportunity,fci_rice_embedded,layer_b_process,litres,net_new
+e20_hold,cane_heavy,2030,380.893,0.0,-7.624,2083.695,65.214,-0.0,0.0,0.0
+e20_hold,cane_heavy,2035,380.893,0.0,-7.624,2083.695,65.214,-0.0,0.0,0.0
+e20_hold,current_mix,2030,0.0,0.0,-0.0,0.0,0.0,-0.0,-0.0,0.0
+e20_hold,current_mix,2035,0.0,0.0,-0.0,0.0,0.0,-0.0,-0.0,0.0
+e20_hold,grain_pivot,2030,-1188.043,0.0,44.092,463.043,108.689,-0.0,0.0,0.0
+e20_hold,grain_pivot,2035,-1188.043,0.0,44.092,463.043,108.689,-0.0,0.0,0.0
+e20_hold,zero_diversion,2030,-1462.425,244.551,36.256,0.0,108.689,-0.0,0.0,0.0
+e20_hold,zero_diversion,2035,-1462.425,244.551,36.256,0.0,108.689,-0.0,0.0,0.0
+higher_blend,cane_heavy,2030,1666.958,0.0,-1.042,2812.988,88.038,2.671,914.76,0.0
+higher_blend,cane_heavy,2035,2218.129,0.0,1.779,3125.542,97.821,3.816,1306.801,0.0
+higher_blend,current_mix,2030,1152.753,0.0,9.251,0.0,0.0,2.671,914.76,0.0
+higher_blend,current_mix,2035,1646.79,0.0,13.215,0.0,0.0,3.816,1306.801,0.0
+higher_blend,grain_pivot,2030,-451.105,0.0,68.775,625.108,146.731,2.671,914.76,0.0
+higher_blend,grain_pivot,2035,-135.274,0.0,79.353,694.565,163.034,3.816,1306.801,0.0
+higher_blend,zero_diversion,2030,-821.521,330.144,58.197,0.0,146.731,2.671,914.76,0.0
+higher_blend,zero_diversion,2035,-546.848,366.827,67.599,0.0,163.034,3.816,1306.801,0.0

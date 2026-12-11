@@ -1,0 +1,27 @@
+\documentclass[10pt,letterpaper,twocolumn]{article}
+\usepackage{ieeelike}
+\input{tables.tex}
+\captionsetup[figure]{labelformat=empty}
+\newcommand{\figbox}[4]{\begin{#1}[!t]\centering\includegraphics[width=#2]{#3}\caption{#4}\end{#1}}
+\newcommand{\floatEth}{\begin{table}[!t]\caption{Incremental water relative to 2025 (million m$^3$/yr), by framing and feedstock. ``Grain embedded'' sums rice and damaged-foodgrain water. Net-new is not estimated.}\centering\footnotesize\resizebox{\columnwidth}{!}{\tabEthFull}\end{table}}
+\newcommand{\floatEthFig}{\figbox{figure*}{0.9\textwidth}{fig2_ethanol_by_framing.png}{Fig.~2. Incremental ethanol-related water demand by accounting framing, feedstock mix and year.}}
+\newcommand{\floatDC}{\begin{table}[!t]\caption{Data-centre incremental water demand (MLD) by capacity scenario.}\centering\footnotesize\tabDC\end{table}\figbox{figure}{\columnwidth}{fig3_datacentre_scenarios.png}{Fig.~3. Direct and indirect data-centre water demand under the low, mid and high capacity pathways.}}
+\newcommand{\floatHot}{\begin{table}[!t]\caption{Ethanol groundwater/surface-water hotspot counts, 2035, 2026 stress year, by threshold.}\centering\footnotesize\tabHot\end{table}\figbox{figure}{\columnwidth}{fig4_ethanol_isr_normal_vs_drought.png}{Fig.~4. District ethanol incremental supply ratio (higher blend, current mix, allocated, 2030) under 2024 and 2026 stress-year supply.}\figbox{figure*}{0.85\textwidth}{fig5_ethanol_hotspot_map.png}{Fig.~5. Ethanol incremental supply ratio by district, higher blend, current mix, allocated framing, 2030, shown for the 2024, 2026 and 2015--16 stress years.}\figbox{figure}{0.8\columnwidth}{fig5b_hotspot_frequency_map.png}{Fig.~5b. Frequency with which each district is flagged across scenarios.}}
+\newcommand{\floatMun}{\begin{table}[!t]\caption{Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply.}\centering\footnotesize\resizebox{\columnwidth}{!}{\tabMun}\end{table}}
+\newcommand{\floatOv}{\begin{table}[!t]\caption{Overlap between ethanol and data-centre hotspot districts (5\% threshold).}\centering\footnotesize\tabOv\end{table}\figbox{figure}{\columnwidth}{fig7_overlap_map.png}{Fig.~7. Overlap test for 2030 (2015--16 stress year): ethanol hotspot districts and data-centre hotspot districts; no district is flagged for both.}}
+\newcommand{\floatSobol}{\begin{table}[!t]\caption{Sobol indices for 2030 outputs (first-order $S_1$, total-order $S_T$). Factors with zero indices omitted.}\centering\footnotesize\tabSobol\end{table}\figbox{figure}{0.92\columnwidth}{fig6_sobol_eth.png}{Fig.~6a. Sobol indices, ethanol model (2030).}\figbox{figure}{0.92\columnwidth}{fig6_sobol_dc.png}{Fig.~6b. Sobol indices, data-centre model (2030).}}
+\begin{document}
+\twocolumn[\ieeetitle{Water Demand Under Dual Pressure: Matched-Scale Water Stress from Ethanol Blending and Data-Centre Expansion in Maharashtra, India, 2025--2035}
+\ieeeauthors\vspace{6pt}]
+\begin{ieeeabstract}
+Abstract---Ethanol blending and data-centre growth are both expanding rapidly in Maharashtra, India, and both are being debated as new claims on scarce water. We estimate incremental water demand from each sector for 2030 and 2035 and test where it exceeds local supply, using a district-scale framework with sector-specific supply denominators. Ethanol is accounted in separate framings (allocated, diversion, net-new and zero-diversion); data-centre water is split into direct cooling and indirect power-generation water. Under a 27--30\% blend scenario with a cane-heavy feedstock mix, allocated crop and process water rises by 1,667 million m$^3$ per year in 2030 and 2,218 million m$^3$ in 2035, whereas a grain-pivot mix lowers it. Process water alone is 2.7--3.8 million m$^3$ per year. Direct data-centre demand reaches 21.7 MLD (2030) and 59.1 MLD (2035) in the high scenario, with indirect water of 224 and 441 MLD. Groundwater ratios flag Ahmednagar, Solapur and Jalgaon under cane-heavy and current-mix feedstocks and none under grain-pivot or zero-diversion mixes. No municipal deficit-test hotspot arises; Navi Mumbai's supply ratio reaches 8.0\% in the high 2035 case, but its deficit is undocumented. Overlap between sectors is zero in all 432 combinations. Molasses allocation (total-order Sobol index 0.60) and the high 2030 data-centre pathway (0.74) dominate uncertainty. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated.
+\end{ieeeabstract}
+\noindent\small\textbf{\textit{Index Terms}---\textit{ethanol blending; data centres; water stress; groundwater; spatial decoupling; Maharashtra}}
+\normalsize
+\input{body.tex}
+\section*{Data and Code Availability}
+Pipeline code, configuration, the decision log (D-01 to D-34) and the logged raw-file manifest with SHA-256 hashes will be released at [repository link to be added]; an archived release will be deposited with a DOI. Files whose licences do not permit redistribution are listed with their source addresses.
+\section*{Acknowledgment}
+[To be completed by the authors. Per IEEE policy, the use of AI tools in preparing this work, and the sections where they were used, should be disclosed here.]
+{\footnotesize\input{refs.tex}}
+\end{document}

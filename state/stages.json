@@ -1,0 +1,151 @@
+{
+  "S0": {
+    "ran_at": "2026-12-07T20:21:19",
+    "auto_pass": true,
+    "fingerprint": "0bae0dc8e9b678cc",
+    "outputs": [
+      "outputs/S0/blocked_parameters.csv"
+    ],
+    "upstream": {},
+    "n_fail": 0,
+    "n_warn": 1
+  },
+  "S1": {
+    "ran_at": "2026-12-11T17:04:44",
+    "auto_pass": true,
+    "fingerprint": "8abb4204ff40739f",
+    "outputs": [
+      "data/interim/districts.csv",
+      "data/interim/climate_monthly.csv",
+      "data/interim/groundwater_units.csv",
+      "data/interim/reservoir_storage.csv",
+      "data/interim/distilleries.csv",
+      "data/interim/crop_panel.csv",
+      "data/interim/irrigation_source.csv",
+      "data/interim/datacentres.csv",
+      "data/interim/municipal.csv",
+      "data/interim/drought_status.csv"
+    ],
+    "upstream": {
+      "S0": "0bae0dc8e9b678cc"
+    },
+    "n_fail": 0,
+    "n_warn": 0
+  },
+  "S2": {
+    "ran_at": "2026-12-11T17:07:16",
+    "auto_pass": true,
+    "fingerprint": "e57159ca78bbe14f",
+    "outputs": [
+      "outputs/S2/ethanol_demand.csv",
+      "outputs/S2/ethanol_incremental.csv",
+      "outputs/S2/ethanol_wf_by_district.csv"
+    ],
+    "upstream": {
+      "S1": "8abb4204ff40739f"
+    },
+    "n_fail": 0,
+    "n_warn": 1
+  },
+  "S3": {
+    "ran_at": "2026-12-11T17:07:18",
+    "auto_pass": true,
+    "fingerprint": "20dbf24d0362a1d6",
+    "outputs": [
+      "outputs/S3/dc_direct.csv",
+      "outputs/S3/dc_incremental.csv",
+      "outputs/S3/dc_capacity_gw.csv",
+      "outputs/S3/dc_calibration.csv",
+      "outputs/S3/dc_indirect.csv"
+    ],
+    "upstream": {
+      "S1": "8abb4204ff40739f"
+    },
+    "n_fail": 0,
+    "n_warn": 1
+  },
+  "S4": {
+    "ran_at": "2026-12-11T17:07:19",
+    "auto_pass": true,
+    "fingerprint": "6ce971bd842e8068",
+    "outputs": [
+      "outputs/S4/gw_district.csv",
+      "outputs/S4/sw_basin.csv",
+      "outputs/S4/municipal.csv"
+    ],
+    "upstream": {
+      "S1": "8abb4204ff40739f"
+    },
+    "n_fail": 0,
+    "n_warn": 1
+  },
+  "S5": {
+    "ran_at": "2026-12-11T17:07:21",
+    "auto_pass": true,
+    "fingerprint": "331f6358ea118c52",
+    "outputs": [
+      "outputs/S5/ethanol_isr.csv",
+      "outputs/S5/dc_isr.csv",
+      "outputs/S5/overlap.csv"
+    ],
+    "upstream": {
+      "S2": "e57159ca78bbe14f",
+      "S3": "20dbf24d0362a1d6",
+      "S4": "6ce971bd842e8068"
+    },
+    "n_fail": 0,
+    "n_warn": 1
+  },
+  "S6": {
+    "ran_at": "2026-12-11T17:07:23",
+    "auto_pass": true,
+    "fingerprint": "a24451cb24586eef",
+    "outputs": [
+      "outputs/S6/eth_hotspot_frequency.csv",
+      "outputs/S6/dc_hotspot_frequency.csv",
+      "outputs/S6/eth_sobol.csv",
+      "outputs/S6/dc_sobol.csv",
+      "outputs/S6/factors.csv",
+      "outputs/S6/summary.json"
+    ],
+    "upstream": {
+      "S2": "e57159ca78bbe14f",
+      "S3": "20dbf24d0362a1d6",
+      "S4": "6ce971bd842e8068",
+      "S5": "331f6358ea118c52"
+    },
+    "n_fail": 0,
+    "n_warn": 0
+  },
+  "S7": {
+    "ran_at": "2026-12-11T17:07:25",
+    "auto_pass": true,
+    "fingerprint": "d5ed5e813415dadb",
+    "outputs": [
+      "outputs/S7/fig2_ethanol_by_framing.png",
+      "outputs/S7/fig3_datacentre_scenarios.png",
+      "outputs/S7/fig4_ethanol_isr_normal_vs_drought.png",
+      "outputs/S7/fig6_sobol_eth.png",
+      "outputs/S7/fig6_sobol_dc.png",
+      "outputs/S7/fig5_ethanol_hotspot_map.png",
+      "outputs/S7/fig5b_hotspot_frequency_map.png",
+      "outputs/S7/fig7_overlap_map.png",
+      "outputs/S7/numbers.json",
+      "results/numbers.json",
+      "results/tables/table1_ethanol_incremental_mcm.csv",
+      "results/tables/table2_datacentre_mld.csv",
+      "results/tables/table3_ethanol_hotspot_counts.csv",
+      "results/tables/table4_datacentre_isr.csv",
+      "results/tables/table5_overlap.csv",
+      "results/tables/table6_sobol.csv"
+    ],
+    "upstream": {
+      "S2": "e57159ca78bbe14f",
+      "S3": "20dbf24d0362a1d6",
+      "S5": "331f6358ea118c52",
+      "S6": "a24451cb24586eef"
+    },
+    "n_fail": 0,
+    "n_warn": 0
+  }
+}

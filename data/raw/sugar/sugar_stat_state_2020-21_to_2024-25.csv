@@ -1,0 +1,19 @@
+indicator,unit,2020-21,2021-22,2022-23,2023-24,2024-25
+registered_cooperative_factories,count,175,175,172,172,172
+cooperative_factories_in_operation,count,95,101,106,104,99
+private_factories_in_operation,count,95,99,105,104,101
+total_factories_in_operation,count,190,200,211,208,200
+operational_capacity,LMT TCD,7.95,8.01,8.85,9.51,9.7
+sugarcane_area,lakh ha,11.42,14.88,14.87,14.07,13.73
+sugarcane_yield,t/ha,87,95,78,84.5,74
+avg_crushing_days,days,141,167,116,130,102
+sugarcane_crushed,LMT,1014.42,1322.32,1053.91,1076.18,855.10
+sugar_produced,LMT,106.40,137.36,105.32,110.50,81.04
+avg_recovery,percent,11.24,11.30,11.27,11.07,11.29
+distillery_plants_total,count,117,117,132,132,132
+distillery_plants_cooperative,count,60,60,60,60,60
+distillery_plants_private,count,59,59,59,69,69
+cogeneration_plants_total,count,119,119,119,129,129
+cogen_capacity_cooperative,MW,1237.9,1237.9,1237.9,1243.4,1243.4
+cogen_capacity_private,MW,965.85,965.85,965.85,1466.9,1466.9
+cogen_capacity_total,MW,2203.75,2203.75,2203.75,2710.3,2710.3

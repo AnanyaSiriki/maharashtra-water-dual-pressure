@@ -1,0 +1,29 @@
+# District name harmonisation and surface-supply region (decision D12 in docs/decisions_log.md).
+# Canonical names are those in the boundary file (Census 2011 spellings, data/raw/MAHARASHTRA_DISTRICTS.geojson).
+
+aliases:            # any spelling found in a source -> canonical name
+  Ahmednagar: Ahmadnagar
+  Ahilyanagar: Ahmadnagar
+  Chhatrapati Sambhajinagar: Aurangabad
+  Sambhajinagar: Aurangabad
+  Beed: Bid
+  Buldhana: Buldana
+  Dharashiv: Osmanabad
+  Gondia: Gondiya
+  Raigad: Raigarh
+  Mumbai City: Mumbai
+  Greater Mumbai: Mumbai
+  Nasik: Nashik
+  Yeotmal: Yavatmal
+
+# WRD reservoir reports are organised by six regions that follow the revenue divisions.
+# Used as the surface-water supply unit when no basin map is available (D12). Status: lead -
+# divisional membership to be checked against the Government of Maharashtra list.
+region:
+  Konkan: [Mumbai, Mumbai Suburban, Thane, Palghar, Raigarh, Ratnagiri, Sindhudurg]
+  Pune: [Pune, Satara, Sangli, Solapur, Kolhapur]
+  Nashik: [Nashik, Dhule, Nandurbar, Jalgaon, Ahmadnagar]
+  Aurangabad: [Aurangabad, Jalna, Bid, Latur, Osmanabad, Nanded, Parbhani, Hingoli]
+  Amravati: [Amravati, Akola, Washim, Buldana, Yavatmal]
+  Nagpur: [Nagpur, Wardha, Bhandara, Gondiya, Chandrapur, Gadchiroli]
+region_status: lead

@@ -1,0 +1,10 @@
+# Which parser reads which raw files (globs relative to data/raw/). Used by src/01_ingest.py.
+# A matching file is parsed only if it is logged in data_log.csv (python run_pipeline.py log-file ...).
+parsers:
+  - {parser: boundaries, files: "MAHARASHTRA_DISTRICTS.geojson"}
+  - {parser: imd_grd, files: "imd/*.[gG][rR][dD]", boundaries: "MAHARASHTRA_DISTRICTS.geojson"}
+  - {parser: ingres, files: "ingres/*.xls*"}
+  - {parser: ingres, files: "ingres/*.csv"}
+  - {parser: wrd, files: "wrd/*.pdf"}
+  - {parser: sugar, files: "sugar/factories*.csv"}
+  - {parser: parivesh, files: "parivesh/*.pdf"}

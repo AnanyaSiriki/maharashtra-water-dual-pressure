@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it using these metadata."
+title: "Water demand under dual pressure: matched-scale stress from ethanol blending and data-centre expansion in Maharashtra, India, 2025-2035"
+type: software
+abstract: "Matched-scale water stress modelling of ethanol blending and data-centre expansion in Maharashtra, India (2025-2035): pipeline, data manifest, decision log, results and manuscript."
+authors:
+  - family-names: "Siriki"
+    given-names: "Ananya"
+    email: "ananya.siriki@bsccsh.christuniversity.in"
+    affiliation: "Department of Computer Science, Christ (Deemed To Be University), Central Campus, Bangalore, Karnataka, India"
+  - family-names: "K"
+    given-names: "Amrutha"
+    email: "amrutha.k@christuniversity.in"
+    affiliation: "Department of Computer Science, Christ (Deemed To Be University), Central Campus, Bangalore, Karnataka, India"
+  - family-names: "C"
+    given-names: "Smera"
+    email: "smera.c@christuniversity.in"
+    affiliation: "Department of Computer Science, Christ (Deemed To Be University), Central Campus, Bangalore, Karnataka, India"
+# TODO before release: confirm author order and spellings, add ORCID iDs.
+# TODO after the first Zenodo archive: uncomment and fill in the DOI.
+# doi: 10.5281/zenodo.XXXXXXX
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/OWNER/maharashtra-water-dual-pressure"
+keywords:
+  - water stress
+  - ethanol blending
+  - data centres
+  - groundwater
+  - Maharashtra
+  - India

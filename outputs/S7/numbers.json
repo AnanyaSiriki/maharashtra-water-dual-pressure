@@ -1,0 +1,3151 @@
+{
+  "publishable": true,
+  "stamp": "",
+  "values": {
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.allocated": {
+      "value": 380.89269522206644,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.diversion": {
+      "value": -7.624112809188363,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.diversion_opportunity": {
+      "value": 2083.694981765935,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.fci_rice_embedded": {
+      "value": 65.21367143710356,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.layer_b_process": {
+      "value": -2.8984647588526968e-06,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.litres": {
+      "value": 2.4790642783045767e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.allocated": {
+      "value": 380.89269522206644,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.diversion": {
+      "value": -7.624112809188363,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.diversion_opportunity": {
+      "value": 2083.694981765935,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.fci_rice_embedded": {
+      "value": 65.21367143710356,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.layer_b_process": {
+      "value": -2.8984647588526968e-06,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.litres": {
+      "value": 2.4790642783045767e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.cane_heavy.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.allocated": {
+      "value": 5.762558430433273e-15,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.diversion": {
+      "value": -2.9258728773129404e-15,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.fci_rice_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.layer_b_process": {
+      "value": -3.1286617740988733e-16,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.litres": {
+      "value": -8.661299943923951e-14,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.allocated": {
+      "value": 5.762558430433273e-15,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.diversion": {
+      "value": -2.9258728773129404e-15,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.fci_rice_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.layer_b_process": {
+      "value": -3.1286617740988733e-16,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.litres": {
+      "value": -8.661299943923951e-14,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.current_mix.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.allocated": {
+      "value": -1188.042729232729,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.diversion": {
+      "value": 44.09211522063242,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.diversion_opportunity": {
+      "value": 463.04332928131885,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.fci_rice_embedded": {
+      "value": 108.6894523951726,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.layer_b_process": {
+      "value": -2.751527575562068e-05,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.litres": {
+      "value": 1.5925616025924683e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.allocated": {
+      "value": -1188.042729232729,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.diversion": {
+      "value": 44.09211522063242,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.diversion_opportunity": {
+      "value": 463.04332928131885,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.fci_rice_embedded": {
+      "value": 108.6894523951726,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.layer_b_process": {
+      "value": -2.751527575562068e-05,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.litres": {
+      "value": 1.5925616025924683e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.grain_pivot.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.allocated": {
+      "value": -1462.4253464280816,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.dfg_embedded": {
+      "value": 244.55126788913836,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.diversion": {
+      "value": 36.256323094901994,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.fci_rice_embedded": {
+      "value": 108.6894523951726,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.layer_b_process": {
+      "value": -2.3028818048140238e-05,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.litres": {
+      "value": 1.7881393432617188e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.allocated": {
+      "value": -1462.4253464280816,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.dfg_embedded": {
+      "value": 244.55126788913836,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.diversion": {
+      "value": 36.256323094901994,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.fci_rice_embedded": {
+      "value": 108.6894523951726,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.layer_b_process": {
+      "value": -2.3028818048140238e-05,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.litres": {
+      "value": 1.7881393432617188e-13,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.e20_hold.zero_diversion.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.allocated": {
+      "value": 1666.9582160185055,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.diversion": {
+      "value": -1.0420474235748116,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.diversion_opportunity": {
+      "value": 2812.9882253840115,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.fci_rice_embedded": {
+      "value": 88.03845644008979,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.layer_b_process": {
+      "value": 2.671112150072573,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.litres": {
+      "value": 914.7604157999996,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.allocated": {
+      "value": 2218.1291535026944,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.diversion": {
+      "value": 1.7788377416881367,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.diversion_opportunity": {
+      "value": 3125.5424726489014,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.fci_rice_embedded": {
+      "value": 97.8205071556553,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.layer_b_process": {
+      "value": 3.8158757423028593,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.litres": {
+      "value": 1306.8005939999998,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.cane_heavy.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.allocated": {
+      "value": 1152.7530774687164,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.diversion": {
+      "value": 9.250504868829475,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.fci_rice_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.layer_b_process": {
+      "value": 2.6711160629999986,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.litres": {
+      "value": 914.7604157999997,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.allocated": {
+      "value": 1646.7901106695945,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.diversion": {
+      "value": 13.21500695547068,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.fci_rice_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.layer_b_process": {
+      "value": 3.815880089999998,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.litres": {
+      "value": 1306.8005939999994,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.current_mix.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.allocated": {
+      "value": -451.1046069954673,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.diversion": {
+      "value": 68.77486041668323,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.diversion_opportunity": {
+      "value": 625.1084945297804,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.fci_rice_embedded": {
+      "value": 146.73076073348298,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.layer_b_process": {
+      "value": 2.671078917377728,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.litres": {
+      "value": 914.7604157999997,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.allocated": {
+      "value": -135.2739831794979,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.dfg_embedded": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.diversion": {
+      "value": 79.35317978641929,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.diversion_opportunity": {
+      "value": 694.5649939219782,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.fci_rice_embedded": {
+      "value": 163.0341785927589,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.layer_b_process": {
+      "value": 3.815838817086365,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.litres": {
+      "value": 1306.8005939999998,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.grain_pivot.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.allocated": {
+      "value": -821.521140209194,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.dfg_embedded": {
+      "value": 330.14421165033673,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.diversion": {
+      "value": 58.19654104694717,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.fci_rice_embedded": {
+      "value": 146.73076073348298,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.layer_b_process": {
+      "value": 2.6710849740956335,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.litres": {
+      "value": 914.7604157999998,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2030.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.allocated": {
+      "value": -546.8479089725276,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.dfg_embedded": {
+      "value": 366.8269018337075,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.diversion": {
+      "value": 67.59949159782366,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.diversion_opportunity": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.fci_rice_embedded": {
+      "value": 163.0341785927589,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.layer_b_process": {
+      "value": 3.8158455467729255,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.litres": {
+      "value": 1306.8005939999996,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "eth.inc_mcm.higher_blend.zero_diversion.2035.net_new": {
+      "value": 0.0,
+      "source": "S2/ethanol_incremental.csv",
+      "how": "sum over districts / 1e6"
+    },
+    "dc.inc_mld.high.2030": {
+      "value": 21.681349920000006,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "dc.inc_mld.high.2035": {
+      "value": 59.14477656,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "dc.inc_mld.low.2030": {
+      "value": 1.3500108000000004,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "dc.inc_mld.low.2035": {
+      "value": 2.7000216000000004,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "dc.inc_mld.mid.2030": {
+      "value": 1.3500108000000004,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "dc.inc_mld.mid.2035": {
+      "value": 2.7000216000000004,
+      "source": "S3/dc_incremental.csv",
+      "how": "sum over clusters"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2015-16.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2024.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2026.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2015-16.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2024.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2026.0.05": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.cane_heavy.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.current_mix.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.grain_pivot.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.e20_hold.zero_diversion.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2015-16.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2015-16.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2024.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2024.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2026.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.allocated.2026.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2015-16.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2015-16.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2024.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2024.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2026.0.05": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.allocated.2026.0.1": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.cane_heavy.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2015-16.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2015-16.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2024.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2024.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2026.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.allocated.2026.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2015-16.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2015-16.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2015-16.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2024.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2024.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2024.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2026.0.025": {
+      "value": 3.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2026.0.05": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.allocated.2026.0.1": {
+      "value": 2.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.current_mix.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2015-16.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2024.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2026.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2015-16.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2024.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2026.0.025": {
+      "value": 1.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.grain_pivot.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2030.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.allocated.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.diversion.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.025"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.05"
+    },
+    "eth.n_hotspots.higher_blend.zero_diversion.2035.net_new.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/ethanol_isr.csv",
+      "how": "count of districts with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2030.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2030.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2030.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2030.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2030.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2030.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2030.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2030.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2030.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2035.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2035.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2035.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2035.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2035.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2035.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.high.2035.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.high.2035.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.high.2035.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2030.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2030.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2030.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2030.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2030.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2030.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2030.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2030.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2030.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2035.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2035.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2035.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2035.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2035.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2035.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.low.2035.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.low.2035.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.low.2035.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2030.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2030.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2030.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2030.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2030.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2030.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2030.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2030.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2030.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2035.2015-16.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2035.2015-16.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2035.2015-16.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2035.2024.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2035.2024.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2035.2024.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "dc.n_hotspots.mid.2035.2026.0.025": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.025"
+    },
+    "dc.n_hotspots.mid.2035.2026.0.05": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.05"
+    },
+    "dc.n_hotspots.mid.2035.2026.0.1": {
+      "value": 0.0,
+      "source": "S5/dc_isr.csv",
+      "how": "count of clusters with hotspot_0.1"
+    },
+    "overlap.max_districts": {
+      "value": 0.0,
+      "source": "S5/overlap.csv",
+      "how": "max overlap count over all scenario combinations"
+    },
+    "mc.ethanol_total_inc_mcm.p05": {
+      "value": 949.889271160951,
+      "source": "S6/summary.json",
+      "how": "higher_blend / current_mix / allocated, year 2030"
+    },
+    "mc.ethanol_total_inc_mcm.p50": {
+      "value": 1106.228045632881,
+      "source": "S6/summary.json",
+      "how": "higher_blend / current_mix / allocated, year 2030"
+    },
+    "mc.ethanol_total_inc_mcm.p95": {
+      "value": 1269.301498336216,
+      "source": "S6/summary.json",
+      "how": "higher_blend / current_mix / allocated, year 2030"
+    },
+    "mc.ethanol_total_inc_mcm.deterministic_mode": {
+      "value": 1152.7530774687164,
+      "source": "S6/summary.json",
+      "how": "higher_blend / current_mix / allocated, year 2030"
+    },
+    "mc.dc_total_inc_mld.p05": {
+      "value": 18.652346423649966,
+      "source": "S6/summary.json",
+      "how": "high, year 2030"
+    },
+    "mc.dc_total_inc_mld.p50": {
+      "value": 24.273456125740644,
+      "source": "S6/summary.json",
+      "how": "high, year 2030"
+    },
+    "mc.dc_total_inc_mld.p95": {
+      "value": 32.444981564884486,
+      "source": "S6/summary.json",
+      "how": "high, year 2030"
+    },
+    "mc.dc_total_inc_mld.deterministic_mode": {
+      "value": 21.681349920000006,
+      "source": "S6/summary.json",
+      "how": "high, year 2030"
+    }
+  }
+}

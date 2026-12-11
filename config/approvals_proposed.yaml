@@ -1,0 +1,88 @@
+# 7 Dec 2026: maize, rice, sugarcane Kc and the IT-load basis were approved and moved to approvals.yaml.
+# Proposals prepared 2026-12-07. Nothing here is used until you copy it into approvals.yaml.
+approvals_proposed:
+  _how_to_use: NOT read by the pipeline. Check each entry against its source; copy the ones you accept into approvals.yaml
+    with your name and date.
+  eth.kc.maize_kharif:
+    values:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.16
+    - 0.614
+    - 1.177
+    - 1.114
+    - 0.316
+    - 0.0
+    - 0.0
+    basis: FAO-56 Table 12 Kc mid 1.20, end 0.35 (dry harvest); Kc ini 0.30 = Table 12 cereals value, VERIFY; Table 11 'Nigeria
+      (humid)' 125 d as nearest tropical kharif row; sowing mid-June - assumption
+    decide: confirm sowing month for Maharashtra kharif maize; verify Kc ini 0.30 in Table 12
+  eth.kc.rice:
+    values:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.576
+    - 1.078
+    - 1.189
+    - 1.2
+    - 1.105
+    - 0.293
+    basis: FAO-56 Table 12 Kc ini 1.05, mid 1.20, end 0.90-0.60 (0.75 taken as midpoint - choice); Table 11 'Tropics; Mediterranean'
+      150 d; transplanting mid-July - assumption
+    decide: confirm transplanting month; Kc end 0.75 is a midpoint choice
+  eth.kc.sugarcane:
+    options:
+      sugarcane_adsali:
+      - 0.951
+      - 0.951
+      - 0.951
+      - 0.951
+      - 0.951
+      - 0.945
+      - 1.044
+      - 1.097
+      - 1.139
+      - 1.338
+      - 1.049
+      - 0.951
+      sugarcane_suru:
+      - 1.016
+      - 0.975
+      - 0.692
+      - 1.054
+      - 1.127
+      - 1.127
+      - 1.127
+      - 1.127
+      - 1.127
+      - 1.125
+      - 1.05
+      - 0.935
+      sugarcane_ratoon:
+      - 0.494
+      - 0.952
+      - 1.247
+      - 1.25
+      - 1.25
+      - 1.25
+      - 1.25
+      - 1.25
+      - 1.121
+      - 0.843
+      - 0.0
+      - 0.219
+    basis: FAO-56 Tables 11-12 via tools/build_kc.py
+    decide: weight the three by Maharashtra's area shares of adsali / pre-seasonal / suru / ratoon cane (Sugar Commissionerate).
+      Pre-seasonal is not built yet.
+  dc.high.mw_basis:
+    values: IT
+    basis: Source silent; IT load is the usual reporting basis (Rajya Sabha answer 798, 10 Feb 2025). Run 'facility' as a
+      sensitivity.
+    decide: accept as an assumption, stated in Methods

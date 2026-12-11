@@ -1,0 +1,138 @@
+# scenarios.yaml - fixed scenario definitions (design s.2-s.5)
+# Version v0, prepared 2026-12-06. Freeze with a dated commit before any results run.
+# TO_SOURCE = a fact still to find; TO_DECIDE = a choice for the researcher.
+
+snapshots: [2025, 2030, 2035]      # 2025 = baseline; no year-by-year projection
+
+stress_years:
+  normal: 2024
+  drought_current:
+    year: 2026
+    status: provisional
+    date_stamp: 2026-12-06
+    note: >
+      The 2026 deficit is uneven across regions. IMD's Maharashtra summary to 2 Sep 2026
+      shows Marathwada -32%, Vidarbha -24%, Konkan-Goa -9%, Madhya Maharashtra +1%.
+      End-of-season news reports give Marathwada -40%, Konkan -14%, Madhya Maharashtra -11%.
+      Assign drought status by district/taluka SPI, not a statewide label (see docs/verification_log.md).
+  drought_historical: "2015-16"     # robustness case
+
+geography:
+  ethanol_unit: district
+  datacentre_clusters:
+    - Mumbai
+    - Navi Mumbai / Panvel / Taloja
+    - Thane
+    - Pune
+    - Nagpur
+  supply_units:
+    surface: basin / city reservoir system
+    groundwater: taluka (CGWB assessment unit; needs crosswalk to revenue talukas)
+    municipal: city
+    treated_wastewater: city
+
+water_type: consumptive_blue_only
+
+denominators:
+  ethanol: irrigation_or_basin_supply
+  datacentre: municipal_supply
+
+ethanol:
+  accounting_framings:              # always report all three, never combined
+    - allocated                     # economic allocation for molasses
+    - diversion                     # existing cane redirected; report opportunity cost
+    - net_new                       # new area/irrigation after the 2018 biofuel policy (2010-2025 district panel)
+  demand_scenarios:
+    e20_hold:
+      blend: 0.20
+    higher_blend:                   # ETH-High; first to cut if time is short
+      blend_by_year: {2030: 0.27, 2035: 0.30}
+      status: decided 2026-12-06 (researcher; proposed in external review)
+      note: "A scenario choice, not a forecast. The review's claim that it follows MoPNG/NITI flex-fuel pathways is not yet sourced; cite a policy document if the paper says so."
+  feedstock_scenarios:
+    current_mix:
+      shares: COMPUTE_FROM_DATA     # from Sugar Commissionerate / PPAC distillery records, not national averages
+      note: "The review proposed 75% cane / 25% grain as Maharashtra's mix without a source. Keep TO_SOURCE until the distillery data give the real mix."
+    cane_heavy:
+      shares: {molasses: 0.40, cane_juice: 0.45, grain_total: 0.15}
+      grain_split: {maize: 0.12, fci_rice: 0.03}   # decided 2026-12-06 (researcher)
+      status: decided 2026-12-06 (researcher; proposed in external review)
+    zero_diversion:                 # cane juice and B-heavy barred, as in ESY 2026-27, held to 2030/2035
+      shares: {molasses: 0.45, cane_juice: 0.0, maize: 0.40, damaged_foodgrains: 0.10, fci_rice: 0.05}
+      status: decided 2026-12-07 (researcher, via chat)
+      rationale: >
+        DFPD letter and OMC tender of 16 Oct 2026 set sugar diversion to zero for ESY 2026-27 (Nov 2026 - Oct 2027);
+        FCI rice capped at 108 crore L per quarter for Q1-Q3. Juice was also barred in 2023-24 and reopened for 2024-25.
+        The share split is a scenario choice; the claim that it mirrors Maharashtra's distillery base is not sourced.
+      molasses_here_means: C-heavy only
+    grain_pivot:                    # renamed from grain_heavy
+      shares: {molasses: 0.40, cane_juice: 0.10, kharif_maize: 0.45, fci_rice: 0.05}
+      status: decided 2026-12-06 (researcher; proposed in external review)
+  capacity_basis: [installed, actual_utilised]
+
+datacentre:
+  capacity_scenarios:
+    low:
+      definition: "operating + under construction"
+      realisation_rate: see parameters.yaml
+    mid:
+      definition: "low + announced projects holding MIDC land or MSEDCL grid allotments"
+      realisation_rate: see parameters.yaml
+    high:
+      definition: "state target path: 5.7 GW by 2032, extrapolated to 2035"
+      target_gw: 5.7
+      target_year: 2032
+      target_status: "statement, not gazetted policy (Kaustubh Dhavse, early Sep 2026); upper bound only"
+      extrapolation_2032_to_2035:
+        method: "constant 10%/yr compound growth after 2032"
+        gross_2035_gw: 7.59         # 5.7 x 1.10^3 (computed 2026-12-06)
+        status: decided 2026-12-06 (researcher; proposed in external review)
+        note: "The review called this 'tapered logistic'; it is a constant 10% rate. Realisation is applied separately (parameters.yaml)."
+      mw_basis: TO_SOURCE           # 'IT' or 'facility': is 5.7 GW IT load or total facility load?
+      mw_basis_evidence: "No report of the Sep 2026 statement says (checked 2026-12-07: Swarajya, the420, Elets, W.Media). Indian capacity is usually quoted as IT load (e.g. Rajya Sabha answer 798, 10 Feb 2025: 854 MW of IT load). Researcher decision; test the other basis as a sensitivity."
+      mw_basis_status: TO_SOURCE    # set to 'verified' once the basis is confirmed in a primary source
+  baseline_anchor_documents:
+    - "Maharashtra IT/ITES Policy 2023 (verify GR number and date)"
+    - "Green Integrated Data Centre Parks policy GR (verify date and 2026 amendment)"
+  cooling_mix_trajectory: see parameters.yaml
+  indirect_water:
+    report_separately: true
+    locate_at: power-plant clusters (mainly Vidarbha)
+    cut_order: 1                    # first item dropped if time is short (design s.10)
+
+hotspot_rule:
+  baseline_stress_required: true    # GW Semi-Critical or worse, OR low surface storage
+  isr_threshold: see parameters.yaml
+  report: hotspot frequency across Monte Carlo draws, not a single ranking
+
+# Method defaults used by the pipeline (added v0.3). These are modelling choices,
+# not facts: each is reviewed and approved at the S0 sign-off.
+method_defaults:
+  status: default_pending_signoff
+  et0_method: hargreaves_fao56        # FAO-56 eq. 52; needs only Tmax, Tmin, latitude
+  effective_rainfall: usda_scs        # as in CROPWAT
+  ethanol_volume_projection: proportional_to_blend   # MH output in year y = MH output 2025 x blend_y / 0.20
+  feedstock_spatial_allocation: by_2025_distillery_capacity_share
+  grain_feedstock_origin: state_production_weighted  # unless the distillery record names an origin district
+  fci_rice: embedded_reported_separately             # no additional irrigation counted
+  net_new_method: >
+    district excess irrigated area = max(0, mean area 2019-2025 minus the 2010-2017 linear trend
+    extended to 2019-2025); all excess attributed to ethanol (upper bound)
+  stress_reference_date: "10-15"      # post-monsoon storage date used for every stress year
+  groundwater_district_stressed_if: "share of district's CGWB units that are semi-critical or worse > 0.5"
+  datacentre_cluster_city:
+    "Mumbai": BMC
+    "Navi Mumbai / Panvel / Taloja": NMMC
+    "Thane": TMC
+    "Pune": PMC
+    "Nagpur": NMC
+  datacentre_district_from: facility_record   # each facility's own district (Navi Mumbai/Panvel/Taloja spans Thane and Raigad)
+  high_scenario_unassigned_capacity: by_mid_scenario_cluster_share
+  uncertainty_output_year: 2030
+  sobol_base_samples: 512
+  lhs_draws: 5000
+  seed: 20261206
+
+never_drop:
+  - three-framing split
+  - sensitivity analysis

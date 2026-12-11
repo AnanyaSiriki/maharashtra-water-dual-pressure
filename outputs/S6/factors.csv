@@ -1,0 +1,15 @@
+factor,low,mode,high,key
+kc_scale,0.9,1.0,1.1,eth.kc_scale
+alloc_molasses,0.09,0.109,0.125,eth.alloc_molasses
+yield_molasses,8.55,9.0,10.125,eth.yield.molasses
+yield_cane_juice,70.0,70.0,70.0,eth.yield.cane_juice
+yield_maize,380.0,380.0,380.0,eth.yield.maize
+yield_fci_rice,450.0,450.0,450.0,eth.yield.fci_rice
+yield_damaged_foodgrains,400.0,400.0,400.0,eth.yield.dfg
+wue_closed_loop_air_cooled,0.0,0.02,0.05,dc.wue.closed_loop_air_cooled
+wue_hybrid,0.95,1.04,1.13,dc.wue.hybrid
+wue_evaporative,1.41,1.55,2.06,dc.wue.evaporative
+load_factor,0.65,0.86,0.95,dc.load_factor
+real_low_2030,0.5,1.0,1.0,dc.realisation.range
+real_mid_2030,0.5,0.75,1.0,dc.realisation.range
+real_high_2030,0.5,0.6,1.0,dc.realisation.range

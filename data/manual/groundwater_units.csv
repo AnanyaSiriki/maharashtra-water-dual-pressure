@@ -1,0 +1,37 @@
+unit_id,unit_name,district,extractable_mcm,extraction_mcm,soe_pct,category,source_id
+MH_Ahmadnagar,Ahmadnagar (district aggregate),Ahmadnagar,1526.71,1170.24,76.65,semi_critical,CGWB_NATCOMP_2025.pdf
+MH_Akola,Akola (district aggregate),Akola,374.91,237.99,63.48,safe,CGWB_NATCOMP_2025.pdf
+MH_Amravati,Amravati (district aggregate),Amravati,776.2,596.38,76.83,semi_critical,CGWB_NATCOMP_2025.pdf
+MH_Aurangabad,Aurangabad (district aggregate),Aurangabad,1134.2,728.15,64.2,safe,CGWB_NATCOMP_2025.pdf
+MH_Bid,Bid (district aggregate),Bid,1245.12,729.2,58.56,safe,CGWB_NATCOMP_2025.pdf
+MH_Bhandara,Bhandara (district aggregate),Bhandara,870.59,261.15,30.0,safe,CGWB_NATCOMP_2025.pdf
+MH_Buldana,Buldana (district aggregate),Buldana,879.19,636.31,72.37,semi_critical,CGWB_NATCOMP_2025.pdf
+MH_Chandrapur,Chandrapur (district aggregate),Chandrapur,1101.66,328.03,29.78,safe,CGWB_NATCOMP_2025.pdf
+MH_Dhule,Dhule (district aggregate),Dhule,739.78,357.82,48.37,safe,CGWB_NATCOMP_2025.pdf
+MH_Gadchiroli,Gadchiroli (district aggregate),Gadchiroli,1013.87,265.32,26.17,safe,CGWB_NATCOMP_2025.pdf
+MH_Gondiya,Gondiya (district aggregate),Gondiya,621.23,165.3,26.61,safe,CGWB_NATCOMP_2025.pdf
+MH_Hingoli,Hingoli (district aggregate),Hingoli,979.88,385.18,39.31,safe,CGWB_NATCOMP_2025.pdf
+MH_Jalgaon,Jalgaon (district aggregate),Jalgaon,1363.42,1064.56,78.08,semi_critical,CGWB_NATCOMP_2025.pdf
+MH_Jalna,Jalna (district aggregate),Jalna,928.24,459.95,49.55,safe,CGWB_NATCOMP_2025.pdf
+MH_Kolhapur,Kolhapur (district aggregate),Kolhapur,1277.45,543.37,42.54,safe,CGWB_NATCOMP_2025.pdf
+MH_Latur,Latur (district aggregate),Latur,697.56,345.03,49.46,safe,CGWB_NATCOMP_2025.pdf
+MH_Mumbai,Mumbai (district aggregate),Mumbai,14.78,6.8,46.03,safe,CGWB_NATCOMP_2025.pdf
+MH_Mumbai_Suburban,Mumbai Suburban (district aggregate),Mumbai Suburban,72.64,18.7,25.74,safe,CGWB_NATCOMP_2025.pdf
+MH_Nagpur,Nagpur (district aggregate),Nagpur,1402.93,640.93,45.68,safe,CGWB_NATCOMP_2025.pdf
+MH_Nanded,Nanded (district aggregate),Nanded,1186.57,382.52,32.24,safe,CGWB_NATCOMP_2025.pdf
+MH_Nandurbar,Nandurbar (district aggregate),Nandurbar,493.75,206.19,41.76,safe,CGWB_NATCOMP_2025.pdf
+MH_Nashik,Nashik (district aggregate),Nashik,1900.45,1094.42,57.59,safe,CGWB_NATCOMP_2025.pdf
+MH_Osmanabad,Osmanabad (district aggregate),Osmanabad,854.57,509.34,59.6,safe,CGWB_NATCOMP_2025.pdf
+MH_Palghar,Palghar (district aggregate),Palghar,209.17,49.48,23.65,safe,CGWB_NATCOMP_2025.pdf
+MH_Parbhani,Parbhani (district aggregate),Parbhani,822.19,381.62,46.42,safe,CGWB_NATCOMP_2025.pdf
+MH_Pune,Pune (district aggregate),Pune,1826.53,1154.97,63.23,safe,CGWB_NATCOMP_2025.pdf
+MH_Raigarh,Raigarh (district aggregate),Raigarh,352.44,64.99,18.44,safe,CGWB_NATCOMP_2025.pdf
+MH_Ratnagiri,Ratnagiri (district aggregate),Ratnagiri,390.46,69.38,17.77,safe,CGWB_NATCOMP_2025.pdf
+MH_Sangli,Sangli (district aggregate),Sangli,1327.51,700.34,52.76,safe,CGWB_NATCOMP_2025.pdf
+MH_Satara,Satara (district aggregate),Satara,1135.14,657.26,57.9,safe,CGWB_NATCOMP_2025.pdf
+MH_Sindhudurg,Sindhudurg (district aggregate),Sindhudurg,222.92,99.15,44.48,safe,CGWB_NATCOMP_2025.pdf
+MH_Solapur,Solapur (district aggregate),Solapur,1403.54,1009.43,71.92,semi_critical,CGWB_NATCOMP_2025.pdf
+MH_Thane,Thane (district aggregate),Thane,163.19,31.23,19.13,safe,CGWB_NATCOMP_2025.pdf
+MH_Wardha,Wardha (district aggregate),Wardha,890.28,425.68,47.81,safe,CGWB_NATCOMP_2025.pdf
+MH_Washim,Washim (district aggregate),Washim,601.05,342.98,57.06,safe,CGWB_NATCOMP_2025.pdf
+MH_Yavatmal,Yavatmal (district aggregate),Yavatmal,1194.03,451.03,37.77,safe,CGWB_NATCOMP_2025.pdf

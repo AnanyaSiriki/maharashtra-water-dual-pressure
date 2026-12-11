@@ -1,0 +1,363 @@
+# parameters.yaml - Water demand from ethanol and data centres, Maharashtra 2025-2035
+# Version v0, prepared 2026-12-06. Freeze with a dated commit before any results run.
+#
+# Status codes:
+#   verified  - value opened in a primary source; URL and access date given
+#   lead      - value found, but only in a secondary source; open the primary before use
+#   derived   - arithmetic on other values; never an input on its own
+#   TO_SOURCE - no value yet; must be sourced before the model runs
+#   TO_DECIDE - a choice for the researcher, not a fact to look up
+#   proposed_unsourced - a value suggested in review whose named source was not
+#               found to contain it; recorded for transparency, never a model input
+#   decided   - a researcher choice, dated
+#
+# v0.1 (2026-12-06): adds the external review's decisions and proposals.
+# Rule (design s.0): no value is used as a model input unless status is "verified"
+# or the researcher signs off on it in writing.
+
+meta:
+  version: v0.1
+  prepared_on: 2026-12-06
+  units_note: "Water in litres (L) unless stated. Energy in kWh. Power in kW/MW of IT load unless stated."
+
+constants:
+  hours_per_year:
+    value: 8760
+    unit: h
+    status: verified
+    source: "definition (365 x 24)"
+
+# ---------------------------------------------------------------------------
+# ETHANOL
+# ---------------------------------------------------------------------------
+ethanol:
+
+  conversion_yield:            # litres of ethanol per tonne of feedstock
+    unit: L_per_t
+    cane_juice_or_b_heavy:
+      low: 70
+      mid: 70
+      high: 70
+      status: verified
+      basis: "cane juice / sugar / syrup: 70 L per tonne of sugarcane"
+      source: "NITI Aayog & MoPNG (2021), Roadmap for Ethanol Blending in India 2020-25, Table 4.1, p.25"
+      source_url: "https://www.niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf"
+      accessed: 2026-12-07
+      range_note: "single value in source; held fixed (low = mid = high) in the Monte Carlo"
+      caveat: "B-heavy molasses is 300 L per tonne of MOLASSES (same table), not per tonne of cane; B-heavy volumes need their own conversion (TO_DECIDE)"
+    damaged_foodgrains:
+      low: 400
+      mid: 400
+      high: 400
+      status: verified
+      source: "NITI Aayog & MoPNG (2021), Table 4.1, p.25 (damaged food grains / broken rice: 400 L per tonne)"
+      irrigation_treatment: "like FCI rice: embedded water reported separately, no additional irrigation (added 2026-12-07 for the zero_diversion scenario)"
+    c_heavy_molasses:          # NOTE: litres of ethanol per tonne of CANE crushed via the molasses route (not per t molasses)
+      low: 8.55      # 0.038 t molasses/t cane x 225 L/t molasses
+      mid: 9.00      # 0.040 x 225
+      high: 10.125   # 0.045 x 225
+      status: "decided 2026-12-07 (Claude, delegated by researcher; see docs/decisions_log.md D-01)"
+      recovery_used: {low: 0.038, mid: 0.040, high: 0.045, status: "decided (D-01); researcher attributed 0.040 to Sugar Commissionerate by-product norms - attribution NOT yet verified against a primary document", replace_with: "cane-weighted molasses % cane from the sugar_mills table when a Sugar Commissionerate season report is parsed"}
+      per_tonne_molasses: {c_heavy: 225, b_heavy: 300, status: verified, source: "NITI Aayog & MoPNG 2021, Table 4.1, p.25"}
+      molasses_recovery_t_per_t_cane: TO_SOURCE   # Sugar Commissionerate season reports; then mid = recovery x 225
+      recovery_leads_2026_12_07:
+        - {value: 0.0404, claim: "ISMA Maharashtra C-heavy (external review)", status: unverified, note: "no ISMA table found containing it"}
+        - {value: [0.0497, 0.0509], basis: "ISMA all-India molasses / cane crushed, 2022-23 and 2021-22, INCLUDING B-heavy sent to ethanol (computed 2026-12-07 from the ISMA table reproduced by ChiniMandi)", status: lead, note: "national and includes B-heavy, so an upper bound for Maharashtra C-heavy"}
+      note: "the model needs litres per tonne of CANE: recovery x 225 L/t molasses. A 2026 explainer (The Wire) gives 310 and 235 L/t for B- and C-heavy; NITI 2021 gives 300 and 225 - use the primary (NITI) and note the difference"
+    maize:
+      low: 380
+      mid: 380
+      high: 380
+      status: verified
+      source: "NITI Aayog & MoPNG (2021), Roadmap for Ethanol Blending in India 2020-25, Table 4.1, p.25"
+      source_url: "https://www.niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf"
+      accessed: 2026-12-07
+      range_note: "single value in source; held fixed (low = mid = high) in the Monte Carlo"
+      note: "the 400 L/t attributed to NITI by a CGIAR paper is not in Table 4.1"
+    fci_rice:
+      low: 450
+      mid: 450
+      high: 450
+      status: verified
+      source: "NITI Aayog & MoPNG (2021), Roadmap for Ethanol Blending in India 2020-25, Table 4.1, p.25"
+      source_url: "https://www.niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf"
+      accessed: 2026-12-07
+      range_note: "single value in source; held fixed (low = mid = high) in the Monte Carlo"
+      note: "damaged food grains (broken rice): 400 L/t in the same table; the 350 L/t attributed to NITI by CGIAR is not in Table 4.1"
+
+  # Layer B - distillery process water. Never added to Layer A (design s.3).
+  process_freshwater:
+    unit: L_per_L_ethanol
+    low: 3
+    mid: TO_SOURCE
+    high: 5
+    status: lead
+    source: "PIB fact-check document, July 2026 (government communication, not an engineering study)"
+    source_url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202675912001.pdf"
+    accessed: 2026-11-26
+    note: "Replace with facility-level KLD from PARIVESH EC and MPCB consent orders; record ZLD status per distillery."
+
+  # Layer A - crop blue water is COMPUTED (FAO-56, district level), not a parameter.
+  # Published per-litre figures are a comparison range only (design s.3).
+  crop_blue_water_comparison_only:
+    unit: L_water_per_L_ethanol
+    isma_icar:
+      cane: 2469
+      maize: 4500
+      status: TO_SOURCE
+      note: "Industry-funded study; flag the bias. Figures came to us via news; open the study itself."
+    critics:
+      cane: 3630
+      maize: 4670
+      rice: ">10000"
+      status: TO_SOURCE
+      note: "Figures came to us via news; trace each to its primary study."
+    benchmark_method:
+      citation: "Mekonnen & Hoekstra 2011, Hydrol. Earth Syst. Sci. 15:1577-1600"
+      doi: "10.5194/hess-15-1577-2011"
+      status: verified   # citation verified; values per crop still to extract
+    benchmark_maharashtra:
+      citation: "Jadhav et al. 2025, ISPRS Annals X-5/W2-2025: 249 (Kolhapur sugarcane blue/green WF)"
+      doi: "10.5194/isprs-annals-X-5-W2-2025-249-2025"
+      status: verified   # citation verified; values not yet extracted
+
+  allocation_factor_molasses:
+    method: economic allocation (share of revenue of sugar vs molasses)
+    low: 0.090
+    mid: 0.109
+    high: 0.125
+    status: "decided 2026-12-07 (Claude, delegated by researcher; see docs/decisions_log.md D-02)"
+    computed_2026_12_07: {r: 0.0936, P_sugar: 39000, P_mol: 11200, "m=0.038": 0.1044, "m=0.040": 0.1093, "m=0.045": 0.1213, "price_range_at_m=0.040": [0.0898, 0.1247], note: "low/high span both the recovery range and +-~15% price variation; inputs are leads, so the factor is a Sobol factor"}
+    inputs_needed: "Sugar ex-mill prices and molasses/ethanol prices by season (Sugar Commissionerate, OMC ethanol procurement prices)"
+    leads_2026_12_07:
+      sugar_ex_mill_maharashtra_inr_per_t: {value: "38000-40000", date: "Nov 2025", source: "ISMA DG quoted by Informist", status: lead}
+      molasses_inr_per_t: {value: 11200, source: "Sugar Times market ticker (no date, no grade)", status: lead}
+      formula: "a = (P_mol x m) / (P_sugar x r + P_mol x m), with r = sugar recovery and m = molasses recovery per t cane"
+      sugar_recovery_2024_25_state: {value: "9.36% (to 2 Mar 2025)", source: "Sugar Commissionerate report via ChiniMandi", status: lead}
+      still_missing: "molasses recovery m (t molasses per t cane) - not published in the reports found"
+      review_proposal: {values: [0.10, 0.11, 0.13], status: proposed_unsourced, note: "mid 0.110 reproduces the formula with r = 9.36%, P_sugar = 39,000, m = 4.04% (unverified), P_mol = 11,200 (ticker); low/high have no basis"}
+
+  irrigation_efficiency:
+    unit: fraction
+    drip: {low: TO_SOURCE, mid: TO_SOURCE, high: TO_SOURCE}
+    flood: {low: TO_SOURCE, mid: TO_SOURCE, high: TO_SOURCE}
+    status: TO_SOURCE
+    inputs_needed: "Peer-reviewed field efficiency values for India; district shares of drip vs flood (Minor Irrigation Census / Agriculture Census)"
+
+  # --- added v0.3 for the automated pipeline -------------------------------
+  crop_kc:                     # monthly crop coefficient (Jan..Dec); 0 outside the season
+    status: TO_SOURCE
+    fao56_table12_stage_values:   # verified 2026-12-07, https://www.fao.org/3/x0490e/x0490e0b.htm
+      sugarcane: {ini: 0.40, mid: 1.25, end: 0.75}
+      maize_grain: {mid: 1.20, end_high_moisture: 0.60, end_dry: 0.35}
+      rice: {ini: 1.05, mid: 1.20, end: "0.90-0.60"}
+    build_tool: "tools/build_kc.py turns stage values + stage lengths (Table 11) + planting date into the 12-month vector"
+    candidates: "docs/kc_candidates.md; proposals in config/approvals_proposed.yaml"
+    still_needed: "Maharashtra planting calendars and the area shares of adsali / pre-seasonal / suru / ratoon cane (Sugar Commissionerate)"
+    sugarcane:   TO_SOURCE     # list of 12 numbers
+    maize_kharif: TO_SOURCE
+    rice:        TO_SOURCE
+
+  kc_scale:                    # multiplier on Kc for uncertainty in crop water requirement
+    low: TO_SOURCE
+    mid: 1.0
+    high: TO_SOURCE
+    status: TO_SOURCE
+
+  distillery_operating_days:   # used only for the 'installed capacity' basis
+    unit: days_per_year
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+
+  distillery_utilisation:      # share of installed capacity actually used
+    unit: fraction
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+
+  fci_rice_additional_irrigation:
+    value: 0
+    status: TO_DECIDE
+    source: "design s.3 (researcher's choice): embedded water reported separately, new irrigation ~0"
+
+# ---------------------------------------------------------------------------
+# DATA CENTRES
+# ---------------------------------------------------------------------------
+datacentre:
+
+  mw_basis_rule: "For every capacity figure, record whether it is IT load or total facility load; convert to IT load before use."
+
+  wue_by_cooling:              # site water per kWh of IT energy (The Green Grid definition)
+    unit: L_per_kWh_IT
+    closed_loop_air_cooled: {low: TO_SOURCE, mid: TO_SOURCE, high: TO_SOURCE}
+    hybrid:                 {low: TO_SOURCE, mid: TO_SOURCE, high: TO_SOURCE}
+    evaporative:            {low: TO_SOURCE, mid: TO_SOURCE, high: TO_SOURCE}
+    status: TO_SOURCE
+    reference_points_not_inputs:
+      - {value: 0.83, status: derived, basis: "2,000,000 L/day / (100,000 kW x 24 h), full load; the 20 lakh L/day per 100 MW figure"}
+      - {value: 0.33, status: derived, basis: "800,000 L/day / (100,000 kW x 24 h), full load"}
+      - {value: 0.84, status: lead, basis: "industry average quoted alongside Amazon's claim; primary not identified"}
+      - {value: 0.12, status: lead, basis: "Amazon's stated 2025 global figure; company claim"}
+    calibration: "PARIVESH clearance filings for major campuses (design s.4)"
+    calibration_anchors:
+      - {project: "Princeton Digital Group data centre, Plot D-31/D-32, TTC Turbhe, Navi Mumbai", ec: EC23B038MH169990, ec_date: 2023-07-21, status: verified, source: "https://princetondg.com/wp-content/uploads/2026/07/EC-Compliance-Report-A.pdf", water_kld: {dry_season_total: 40.7, dry_season_fresh: 32.5, dry_season_recycled: 8.2, wet_season_total: 8.7, wet_season_fresh: 4.8}, water_source: "MIDC (no groundwater)", connected_load_kva: 103367, demand_load_kva: 108807, it_mw: TO_SOURCE, note: "declared requirement in EC compliance report (read 2026-12-07); under construction, no actual use yet. Very low water per MVA suggests closed-loop/air cooling; IT load needed before a WUE can be computed"}
+      - {project: "Nxtra (Airtel) Mahape DC-02, Navi Mumbai", ec: EC24C3802MH5926451N, status: lead, source: "https://assets.airtel.in/nxtra/pdf/EC_Environmental_Clearance_Certificate_Nxtra%20Mahape_DC-02_25.11.25.pdf", water_kld: TO_SOURCE}
+      - {project: "Datascape Realty (CapitaLand), TTC Digha, Thane", ec: TO_SOURCE, status: lead, source: "https://capitaland.com/content/dam/capitaland-media-library/businesspark-industrial-logistics/india/mumbai/Environmental_Clearance_18-04-2024.pdf", water_kld: TO_SOURCE}
+      - {project: "AdaniConneX PNQ04 / ACXPNQ27-29, Pune", ec: "EC23B038MH110896 (claimed)", status: unverified, note: "EC number not found in any search; check PARIVESH"}
+    proposed_unsourced:           # external review, 2026-12-06. NOT model inputs.
+      closed_loop_air_cooled: [0.02, 0.08, 0.20]
+      hybrid: [0.25, 0.35, 0.50]
+      evaporative: [0.65, 0.85, 1.30]
+      problem: "Hybrid and evaporative ranges are built around the derived 0.33 and 0.83 points, which come from headline news figures, so they are circular. They also conflict with TERI-Grundfos below (evaporative 1.2-2.0 there vs 0.65-1.30 here)."
+    teri_grundfos_2026:           # India-specific, but weak: see provenance below
+      status: lead
+      provenance_checked_2026_12_07: "India 1.5-2.5 L/kWh (p.20) is cited to NetSol Water (2025), a commercial source; the Fig. 5 per-type ranges (p.17) carry no source. Not citable as primary values."
+      read_via: "web-fetch summary of the PDF, 2026-12-06; open the PDF and confirm page numbers before use"
+      source: "TERI & Grundfos (Dec 2026), Managing the Water-Energy Nexus in India's Rapidly Digitalizing Economy"
+      source_url: "https://www.grundfos.com/content/dam/global/page-assets/learn/research-and-insights/documents/Grundfos_Whitepaper_A4_PRINT.pdf"
+      fig5_p17_by_cooling: {air_cooled_chillers: [0.2, 0.4], closed_loop: [0.3, 0.6], evaporative_cooling_towers: [1.2, 2.0]}
+      s2_2_p20: {india_range_per_kWh_IT: [1.5, 2.5], global_industry_average: [1.8, 1.9], leading_hyperscale: [0.3, 0.7], advanced_recycling: [0.2, 0.5]}
+      caveat: "White paper; check whether these are its own measurements or cited from elsewhere, and cite the original."
+    lbnl_2024_fleet_average:
+      value: 0.36
+      status: verified
+      basis: "'stays just over 0.36 L/kWh through 2023', then 0.45-0.48 L/kWh in projections; Fig. 4.7, p.49; US total direct water 66 billion litres in 2023, p.56"
+      source: "Shehabi et al. (2024), 2024 United States Data Center Energy Usage Report, LBNL"
+      use: "US all-cooling-type average: a cross-check on the blended Indian result, not a per-type input"
+    other_leads_unverified:
+      - "LBNL per-cooling-type WUE (dry 0.00-0.05; hot-humid tower 1.5-2.0) claimed by a review: only in Fig. 4.4, not checked"
+      - "Siddik et al. 2021: 1.8 L/kWh blended average claimed; not checked in text."
+      - "ISO/IEC 30134-9: defines WUE; a '~2.0 L/kWh benchmark' was claimed but not checked. A metric standard is unlikely to set a benchmark."
+
+  load_factor:
+    unit: fraction
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+    proposed_unsourced: [0.50, 0.65, 0.80]
+    problem: "Attributed to CEEW-Systemiq (Feb 2026), but that white paper gives no load factor or utilisation figure (checked 2026-12-06)."
+    teri_grundfos_assumption: {value: 0.40, status: lead, note: "An assumption behind its 45 TWh by 2030 projection (Exec. Summary p.8), not a measurement"}
+    lf_leads_2026_12_07:
+      - {value: 0.86, source: "E3 (2024) white paper 'Load Growth Is Here to Stay, but Are Data Centers?': 'an assumed 86% data center load factor'", status: lead, note: "an assumption in a consultancy paper"}
+      - {value: 0.50, claim: "EPRI 2024 Powering Intelligence, average capacity utilisation (external review)", status: unverified}
+      - {value: 0.72, claim: "ARES / Energy Futures Group utility studies (external review)", status: unverified}
+    lbnl_2024_note: "LBNL 2024 (p.27) gives SERVER utilisation (colocation 21% in 2014 to 35% in 2027; hyperscale 45% to 50%; AI training 80% operational time; inference 40%). Server utilisation is not the facility load factor (average IT power / rated IT capacity), so it is not a direct input."
+
+  pue:
+    unit: ratio
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+    proposed_unsourced: [1.25, 1.42, 1.65]
+    problem: "Attributed to CEEW-Systemiq, which gives no PUE value; it notes that state policies lack PUE standards (checked 2026-12-06)."
+    teri_grundfos_assumption: {value: 1.6, status: lead, note: "Assumption behind its 45 TWh projection (p.8). It reports only 2 of 8 leading Indian operators disclose PUE (s.3.2, p.28)."}
+    lbnl_2024_fig4_4: {status: TO_SOURCE, note: "Simulated PUE by cooling system and space type; values are in the figure, not extracted. Second review's 1.1-2.5 range not checked."}
+
+  realisation_rate:            # share of announced capacity actually built by the snapshot year
+    low_scenario:  TO_SOURCE
+    mid_scenario:  TO_SOURCE
+    high_scenario: TO_SOURCE
+    status: TO_SOURCE
+    note: "No primary source found. Researcher to decide: historical announced-vs-built ratio from CBRE/JLL series, or a stated assumption tested in the Monte Carlo."
+    researcher_assumption:        # a judgment, stated as such in Methods
+      2030: {low_scenario: 1.00, mid_scenario: 0.75, high_scenario: 0.60}
+      2035: {low_scenario: 1.00, mid_scenario: 0.85, high_scenario: 0.75}   # researcher, 7 Dec 2026 (chat)
+      sensitivity_range: [0.50, 1.00]
+      applies_to: "tiers: low_scenario rate -> under-construction capacity; mid_scenario -> MIDC/grid-allotted; high_scenario -> extra capacity needed to reach the target path. Operating capacity is never discounted."
+      sign_off: "researcher, 2026-12-06 (chat)"
+      status: decided
+
+  cooling_mix:                 # shares by snapshot year, must sum to 1
+    2025: TO_SOURCE
+    2030: TO_SOURCE
+    2035: TO_SOURCE
+    status: TO_SOURCE
+    proposed_unsourced:
+      2025: {air_closed_loop: 0.70, hybrid: 0.20, evaporative: 0.10}
+      2035: {air_closed_loop: 0.60, liquid_hybrid: 0.25, evaporative: 0.15}
+      problem: "Attributed to a TERI-Grundfos roadmap; not checked. CEEW-Systemiq gives no mix shares."
+
+  ewif_grid:                   # water consumed per kWh generated, Maharashtra grid
+    unit: L_per_kWh
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+    inputs_needed: "CEA plant-wise generation for Maharashtra; MoEFCC thermal plant water-consumption norms (verify notification and limits)"
+    regulatory_caps:              # specific water consumption limits = upper bounds, not actual use
+      existing_cooling_tower_plants: {value: 3.5, unit: m3_per_MWh}
+      new_plants_after_2017_01_01: {value: 3.0, unit: m3_per_MWh}
+      status: verified
+      source: "MoEFCC S.O. 3305(E), 7 Dec 2015 (Gazette, 8 Dec 2015), as amended by G.S.R. 593(E), 28 Jun 2018"
+      source_url: "https://egazette.gov.in/WriteReadData/2015/167141.pdf"
+      note: "The 2015 rule set 2.5 m3/MWh for new plants; the 2018 amendment raised it to 3.0. 1 m3/MWh = 1 L/kWh. Sea-water plants exempt."
+    proposed_unsourced: [1.80, 2.60, 3.50]
+    problem: "Range from first review; no source. The second review's '3.0-4.0 L/kWh fleet range' and '+0.22-0.25 for wet FGD' are also unsourced. Use the caps as the high bound; build mid from CEA plant-level data."
+
+  re_share:
+    unit: fraction
+    green_park_floor:
+      value: 0.51
+      status: lead
+      applies_to: "core operations of Integrated Green Data Centre Parks only, not all data centres"
+      source: "GR of 9 Jun 2026 amending GR of 9 Oct 2024 (No. MATANDHO-2024/C.R.138/Industry-2): mandatory green energy cut from 100% to 51% (as reported; open the GR itself)"
+    low: TO_SOURCE
+    mid: TO_SOURCE
+    high: TO_SOURCE
+    status: TO_SOURCE
+    proposed_unsourced: [0.20, 0.51, 0.75]
+    problem: "Only 0.51 has a basis, and only for parks. 0.20 and 0.75 have none."
+    non_park_facilities: COMPUTE_FROM_DATA   # Maharashtra grid RE share from CEA/MERC data
+
+# ---------------------------------------------------------------------------
+# STRESS METRIC
+# ---------------------------------------------------------------------------
+stress:
+  isr_threshold:
+    primary: 0.05
+    robustness: [0.025, 0.10]
+    status: decided
+    source: "design s.5 (researcher's pre-registered choice, 6 Dec 2026)"
+
+  groundwater_baseline_category:
+    rule: "Semi-Critical or worse counts as high baseline stress"
+    categories_by_stage_of_extraction_pct:
+      safe: "<= 70"
+      semi_critical: "70-90"
+      critical: "90-100"
+      over_exploited: "> 100"
+    status: lead
+    note: "Check thresholds against the CGWB GEC-2015 methodology document before freezing."
+
+  surface_low_storage:
+    reference_date: "15 October (post-monsoon)"
+    severe_frac: 0.50
+    moderate_frac: 0.65
+    moderate_below_10yr_mean_frac: 0.20
+    severe: "live storage < 50% of design live capacity"
+    moderate: "live storage < 65% of design live capacity, OR > 20% below the WRD 10-year mean for that date"
+    status: decided 2026-12-06 (researcher; proposed in external review)
+    note: "Thresholds are a choice. Report hotspot results at both levels. The review's claim that Marathwada stood at 40% in Nov 2026 is unverified; do not cite it."
+
+# ---------------------------------------------------------------------------
+# UNCERTAINTY
+# ---------------------------------------------------------------------------
+uncertainty:
+  sampling: latin_hypercube
+  draws: 5000
+  sensitivity: sobol
+  library: SALib
+  random_seed: 20261206        # my pick; any fixed seed works, it only has to be recorded
+  varied_factors:
+    - datacentre.wue_by_cooling
+    - datacentre.load_factor
+    - datacentre.cooling_mix
+    - datacentre.realisation_rate
+    - ethanol.crop_blue_water (computed; vary its inputs)
+    - ethanol.irrigation_efficiency
+    - ethanol.allocation_factor_molasses

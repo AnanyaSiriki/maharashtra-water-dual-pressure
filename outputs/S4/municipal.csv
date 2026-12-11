@@ -1,0 +1,5 @@
+city,year,supply_mld,demand_mld,stp_installed_mld,stp_treated_mld,source_id,gap_mld,stp_available_mld
+BMC,2024,3975.0,4664.0,,,PRAJA_BMC_2025,689.0,
+TMC,2026,590.0,630.0,,,FPJ_THANE_2026,40.0,
+PMC,2026,1110.18,,477.0,,PMC_ESR_2026,,
+NMMC,2026,402.0,,,,NMMC_MORBE_2026,,

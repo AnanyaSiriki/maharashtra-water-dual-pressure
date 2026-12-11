@@ -1,0 +1,30 @@
+# How each standard table is built from the files in data/raw/.
+#
+#   parsed : use data/parsed/<table>.csv, written by `make ingest` (src/01_ingest.py) from the raw files
+#            listed in config/parsers.yaml; if the parser output is absent, use the hand-transcribed
+#            data/manual/<table>.csv instead (templates in data/manual/templates/).
+#   manual : always use data/manual/<table>.csv (tables no parser covers yet).
+#   csv / xlsx / pdf_table : direct column mapping (examples at the end of this file).
+#
+# Every row must carry a source_id equal to a file_name in data_log.csv.
+adapters:
+  - {table: districts, type: parsed}           # from MAHARASHTRA_DISTRICTS.geojson
+  - {table: climate_monthly, type: parsed}     # from IMD .grd files
+  - {table: groundwater_units, type: parsed}   # from INGRES / CGWB export
+  - {table: reservoir_storage, type: parsed}   # from WRD storage reports (PDF)
+  - {table: sugar_mills, type: parsed}         # optional: Sugar Commissionerate season report
+  - {table: distilleries, type: manual}        # PARIVESH / MPCB / OMC allocation lists (drafts from parivesh parser)
+  - {table: crop_panel, type: manual}          # DES / Maharashtra Agriculture Dept. district crop statistics
+  - {table: irrigation_source, type: manual}   # Minor Irrigation Census / Agriculture Census
+  - {table: datacentres, type: manual}         # PARIVESH EC + operator filings (drafts from parivesh parser)
+  - {table: municipal, type: manual}           # municipal ESRs / budgets
+  - {table: drought_status, type: manual}      # GoM drought declarations
+  - {table: grid_plants, type: manual}         # optional: CEA plant-wise generation
+
+# Example of a direct mapping (not used):
+#  - table: municipal
+#    type: xlsx
+#    file: data/raw/PMC_ESR_2024*.xlsx
+#    sheet: 0
+#    skiprows: 3
+#    column_map: {city: City, year: Year, supply_mld: "Supply (MLD)", demand_mld: "Demand (MLD)"}
