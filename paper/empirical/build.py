@@ -367,7 +367,7 @@ impl_tex = qc.group(1) + (
     f"The unit-test suite ({ntests} tests) passes on the released code. It covers the parsers, the district-name guards and the map joins. "
     "A synthetic-fixture run of the full pipeline precedes any real-data run, and its outputs are stamped NOT FOR PUBLICATION. "
     "Every raw file is listed with its size and SHA-256 hash (Appendix D), and every parameter decision is numbered (Appendix C). "
-    "These checks show that the instrument works as specified; they are not evidence about the research questions, which Section 6 answers from the real-data run.")
+    "These checks show that the software works as specified. They say nothing about the research questions, which Section 6 answers from the real-data run.")
 impl = render("Implementation and Validation", impl_tex)
 impl = impl.replace("<p>XXFLOATStagesXX</p>", table_block("S1", stage_tab, "Pipeline stages and their automatic reviews (<code>make all</code> runs them in order)."))
 html_parts.append(impl)
