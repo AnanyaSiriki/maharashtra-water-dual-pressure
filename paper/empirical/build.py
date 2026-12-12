@@ -208,7 +208,7 @@ abstract = """
 <li><b>Hotspots (RQ3).</b> Groundwater ratios flag Ahmednagar, Solapur and Jalgaon under cane-heavy and current-mix feedstocks and none under grain-pivot or zero-diversion mixes. No municipal hotspot is identified under the deficit rule, but Navi Mumbai's supply ratio reaches 8.0% in the high 2035 case and its deficit is undocumented.</li>
 <li><b>Overlap and uncertainty (RQ4).</b> Because no data-centre hotspot exists, the strict overlap test is empty in all 432 combinations; an exposure test that ignores stress labels finds no overlap at 5% and one district (Thane) at 2.5%. Among the parameters varied, molasses allocation (total-order Sobol index 0.60) and the high 2030 data-centre pathway (0.74) dominate output variance.</li>
 </ul>
-<p>Ethanol stress is inland and groundwater-driven; data-centre demand falls on coastal and Pune municipal systems. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated, a taluka-label sensitivity shows that the hotspot list would grow if districts were labelled by their most stressed taluka, and all results are scenarios, not forecasts.</p>
+<p>Ethanol stress is inland and groundwater-driven; data-centre demand falls on coastal and Pune municipal systems. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated. A taluka-label sensitivity shows that the hotspot list would grow if districts were labelled by their most stressed taluka. All results are scenarios, not forecasts.</p>
 <p class="kw"><b>Keywords:</b> ethanol blending; data centres; water stress; groundwater; spatial decoupling; Maharashtra</p>
 <p><b>Highlights</b></p>
 <ul>
