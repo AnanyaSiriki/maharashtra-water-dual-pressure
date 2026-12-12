@@ -119,10 +119,10 @@ for name in re.findall(r"\\newcommand\{\\(tab\w+)\}", tables_tex):
     tabs[name] = tab_html(tables_tex[start:end])
 
 TABS = {  # float -> (table number, macro, caption)
-    "Eth": (1, "tabEthFull", "Incremental ethanol-related water relative to 2025 (million m³ per year), by accounting framing, blend scenario and feedstock mix. “Grain embedded” sums FCI rice and damaged-foodgrain water. Net-new is not estimated (Section 4.2)."),
+    "Eth": (1, "tabEthFull", "Incremental ethanol-related water relative to 2025 (million m³ per year), by accounting framing, blend scenario and feedstock mix. \"Grain embedded\" sums FCI rice and damaged-foodgrain water. Net-new is not estimated (Section 4.2)."),
     "DC": (2, "tabDC", "Data-centre water (MLD) by capacity pathway. Δ: increment over 2025. Indirect water is computed for the whole fleet (Total) and differenced against the same scenario's 2025 total (Δ); range from EWIF bounds 1.73–2.80 L/kWh. Low and mid are identical because the capacity records contain no under-construction or allotted projects."),
     "Hot": (3, "tabHot", "Ethanol groundwater and surface-water hotspot counts, 2035, 2026 stress year, allocated framing, by ISR threshold; last column: diversion framing at 5%."),
-    "Mun": (4, "tabMun", "Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply; “Deficit known” marks cities with a documented municipal demand figure."),
+    "Mun": (4, "tabMun", "Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply; \"Deficit known\" marks cities with a documented municipal demand figure."),
     "Ov": (5, "tabOv", "Overlap between ethanol and data-centre hotspot districts (5% threshold), across all scenario combinations."),
     "Sobol": (6, "tabSobol", "Sobol sensitivity indices for the 2030 outputs (first-order S<sub>1</sub>, total-order S<sub>T</sub> with bootstrap 95% interval). Only the factors varied in the uncertainty run are included; factors with zero indices are omitted. First-order intervals are wide (Section 6.6)."),
     "Exp": ("5b", "tabExp", "Overlap of ethanol and data-centre stress over the 288 combinations with an estimated framing: maximum strict overlap; number of combinations with exposure overlap (stress conditions ignored on both sides); and number with an ethanol hotspot under taluka rules A–C overlapping data-centre exposure. Source: results/tables/table8_exposure_overlap.csv (scripts/exposure_overlap.py)."),
@@ -187,14 +187,14 @@ def render(title, tex, numbered=True):
 
 # ------------------------------------------------------------------ front matter
 front = f"""
-<table class="meta"><tr><td>title: “Water Demand Under Dual Pressure: Matched-Scale Water Stress from Ethanol Blending and Data-Centre Expansion in Maharashtra, India, 2025–2035”</td></tr>
-<tr><td>subtitle: “Complete research paper — district-scale empirical study, 36 districts, three stress years, 432 scenario combinations”</td></tr>
-<tr><td>date: “{DATE}”</td></tr></table>
+<table class="meta"><tr><td>title: "Water Demand Under Dual Pressure: Matched-Scale Water Stress from Ethanol Blending and Data-Centre Expansion in Maharashtra, India, 2025–2035"</td></tr>
+<tr><td>subtitle: "Complete research paper: district-scale empirical study, 36 districts, three stress years, 432 scenario combinations"</td></tr>
+<tr><td>date: "{DATE}"</td></tr></table>
 <h1>Water Demand Under Dual Pressure: Matched-Scale Water Stress from Ethanol Blending and Data-Centre Expansion in Maharashtra, India, 2025–2035</h1>
 <p class="lead"><b>Authors:</b> Ananya Siriki<sup>1</sup> (ananya.siriki@bsccsh.christuniversity.in), Dr Amrutha K<sup>1</sup> (amrutha.k@christuniversity.in), Dr Smera C<sup>1</sup> (smera.c@christuniversity.in).
 <sup>1</sup>Department of Computer Science, Christ (Deemed To Be University), Central Campus, Bangalore, Karnataka, India.
-<b>Status:</b> complete manuscript. Every table is generated from the pipeline's result files (<code>results/tables/*.csv</code>, <code>results/numbers.json</code>); figures are the pipeline's stage-S7 outputs; code and decision log at <code>github.com/AnanyaSiriki/maharashtra-water-dual-pressure</code>.
-<b>Study classification: COMPLETE for the four research questions. H1 supported where ethanol keeps cane-heavy feedstock; H2 supported; H3 partly supported; H4 supported by an exposure check (the strict test is empty), conditional on district resolution. Net-new ethanol demand not estimated.</b></p>
+Status: complete manuscript. The tables come from the pipeline's result files (<code>results/tables/*.csv</code>, <code>results/numbers.json</code>); the figures are its stage-S7 outputs, and the code and decision log are at <code>github.com/AnanyaSiriki/maharashtra-water-dual-pressure</code>.
+Study classification: all four research questions are answered. H1 holds where ethanol keeps a cane-heavy feedstock, H2 holds, H3 holds in part, and H4 holds on an exposure check (the strict test is empty) at district resolution. Net-new ethanol demand is not estimated.</p>
 """
 
 abstract = """
@@ -203,10 +203,10 @@ abstract = """
 <p>Both sectors are expanding rapidly in Maharashtra, India, and both are debated as new claims on scarce water. We estimate each sector's incremental water demand for 2030 and 2035 relative to 2025 and compare it at district scale with the water available to it (the incremental supply ratio, ISR): groundwater headroom, regional reservoir storage and municipal supply. Ethanol water is kept in accounting framings that are never summed (allocated, diversion and net-new; net-new is not estimated); data-centre water is split into direct cooling and indirect power-generation water. Three stress years are evaluated: a normal year (2024), the 2026 drought and the 2015–16 drought.</p>
 <p>Main results:</p>
 <ul>
-<li><b>Ethanol demand (RQ1).</b> Under a 27–30% blend with a cane-heavy feedstock mix, allocated crop water rises by 1,667 million m³ per year in 2030 and 2,218 million m³ in 2035; under a grain-pivot mix it is 451 and 135 million m³ below the 2025 value. Process water alone is 2.7–3.8 million m³ per year.</li>
-<li><b>Data-centre demand (RQ2).</b> In the high scenario direct demand rises by 21.7 MLD (2030) and 59.1 MLD (2035) and indirect demand by 148 and 365 MLD. The low and mid scenarios are identical because the capacity records contain no under-construction or allotted projects.</li>
-<li><b>Hotspots (RQ3).</b> Groundwater ratios flag Ahmednagar, Solapur and Jalgaon under cane-heavy and current-mix feedstocks and none under grain-pivot or zero-diversion mixes. No municipal hotspot is identified under the deficit rule, but Navi Mumbai's supply ratio reaches 8.0% in the high 2035 case and its deficit is undocumented.</li>
-<li><b>Overlap and uncertainty (RQ4).</b> Because no data-centre hotspot exists, the strict overlap test is empty in all 432 combinations; an exposure test that ignores stress labels finds no overlap at 5% and one district (Thane) at 2.5%. Among the parameters varied, molasses allocation (total-order Sobol index 0.60) and the high 2030 data-centre pathway (0.74) dominate output variance.</li>
+<li>RQ1. Under a 27–30% blend with a cane-heavy feedstock mix, allocated crop water rises by 1,667 million m³ per year in 2030 and 2,218 million m³ in 2035; under a grain-pivot mix it is 451 and 135 million m³ below the 2025 value. Process water alone is 2.7–3.8 million m³ per year.</li>
+<li>RQ2. In the high scenario direct demand rises by 21.7 MLD (2030) and 59.1 MLD (2035) and indirect demand by 148 and 365 MLD. The low and mid scenarios are identical because the capacity records contain no under-construction or allotted projects.</li>
+<li>RQ3. Groundwater ratios flag Ahmednagar, Solapur and Jalgaon under cane-heavy and current-mix feedstocks and none under grain-pivot or zero-diversion mixes. No municipal hotspot is identified under the deficit rule, but Navi Mumbai's supply ratio reaches 8.0% in the high 2035 case and its deficit is undocumented.</li>
+<li>RQ4. Because no data-centre hotspot exists, the strict overlap test is empty in all 432 combinations; an exposure test that ignores stress labels finds no overlap at 5% and one district (Thane) at 2.5%. Among the parameters varied, molasses allocation (total-order Sobol index 0.60) and the high 2030 data-centre pathway (0.74) dominate output variance.</li>
 </ul>
 <p>Ethanol stress is inland and groundwater-driven; data-centre demand falls on coastal and Pune municipal systems. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated. A taluka-label sensitivity shows that the hotspot list would grow if districts were labelled by their most stressed taluka. All results are scenarios, not forecasts.</p>
 <p class="kw"><b>Keywords:</b> ethanol blending; data centres; water stress; groundwater; spatial decoupling; Maharashtra</p>
@@ -215,14 +215,14 @@ abstract = """
 <li>Ethanol blending and data centres are compared on one water-stress scale.</li>
 <li>The feedstock mix sets the sign of ethanol's water increment.</li>
 <li>Ethanol stress is inland and groundwater-driven; data-centre demand is coastal.</li>
-<li>No ethanol–data-centre overlap at the 5% threshold, even with stress labels ignored.</li>
+<li>Ethanol and data-centre stress do not overlap at the 5% threshold, even with stress labels ignored.</li>
 <li>Hotspot lists change if districts are labelled by taluka-level groundwater status.</li>
 </ul>
 """
 
 # ------------------------------------------------------------------ section 2: background
 lit_rows = [
-    ("i", "water AND (ethanol OR biofuel* OR bioethanol) AND (India OR Maharashtra)", "1,395", "top 25 by relevance", "Ethanol–water studies for India (life-cycle, footprint, policy); none treats data centres."),
+    ("i", "water AND (ethanol OR biofuel* OR bioethanol) AND (India OR Maharashtra)", "1,395", "top 25 by relevance", "Ethanol and water studies for India (life-cycle, footprint, policy); none treats data centres."),
     ("ii", "water AND (\"data cent*\" OR \"data center*\" OR datacenter*) AND (India OR Maharashtra OR Mumbai OR Pune)", "138", "top 25 by relevance", "Data-centre water work for India, mostly preprints, grey literature and two conference papers; none includes ethanol."),
     ("iii", "water AND (ethanol OR biofuel* OR bioethanol) AND (\"data cent*\" OR \"data center*\" OR datacenter*)", "18", "all 18", "None assesses ethanol and data-centre water demand together (cooling-fluid, heat-pipe and unrelated materials studies)."),
 ]
@@ -264,7 +264,7 @@ def appendix_a():
 <p class="eq">ISR<sub>gw</sub> = <i>g</i> · Δ<i>W</i><sub>d,s,y</sub> / <i>H</i><sub>d</sub>, &nbsp;&nbsp; <i>H</i><sub>d</sub> = extractable resource<sub>d</sub> − current extraction<sub>d</sub> (CGWB 2025)</p>
 <p class="eq">ISR<sub>sw</sub> = (1 − <i>g</i>) · Δ<i>W</i><sub>d,s,y</sub> / <i>S</i><sub>r(d),z</sub>, &nbsp;&nbsp; <i>S</i>: live storage of the district's WRD region on 15 October of <i>z</i> (±10 days). Units: Mm³/yr over Mm³, so ISR<sub>sw</sub> is a demand-to-storage ratio, not a share of annual supply.</p>
 <p class="eq">ISR<sub>mun</sub> = Δ<i>D</i><sub>c,s,y</sub> / supply<sub>c</sub>, &nbsp;&nbsp; Δ<i>D</i>: incremental direct data-centre demand of cluster <i>c</i></p>
-<p><b>A.2 Hotspot rule.</b> A unit is a hotspot at threshold θ ∈ {0.025, <b>0.05</b>, 0.10} if ISR ≥ θ <i>and</i> its denominator is stressed: groundwater — district stage of extraction ≥ 70% (semi-critical or worse, CGWB bands); surface water — live storage below 50% of design capacity, or below 65%, or more than 20% below the WRD 10-year mean for the date; municipal — a documented deficit (demand above supply). A unit whose denominator cannot be tested (no documented municipal demand figure) reports its ratio but is not a hotspot. <b>Exposure</b> is ISR ≥ θ with the stress condition ignored; it is used only for the overlap check (Table 5b).</p>
+<p><b>A.2 Hotspot rule.</b> A unit is a hotspot at threshold θ ∈ {0.025, <b>0.05</b>, 0.10} if ISR ≥ θ <i>and</i> its denominator is stressed. For groundwater, the district stage of extraction ≥ 70% (semi-critical or worse, CGWB bands); for surface water, live storage below 50% of design capacity, or below 65%, or more than 20% below the WRD 10-year mean for the date; for municipal supply, a documented deficit (demand above supply). A unit whose denominator cannot be tested (no documented municipal demand figure) reports its ratio but is not a hotspot. Exposure is ISR ≥ θ with the stress condition ignored; it is used only for the overlap check (Table 5b).</p>
 <p><b>A.3 Ethanol framings</b> (never summed).</p>
 <ul>
 <li><b>Allocated:</b> crop blue water attributable to the ethanol feedstock volume, with economic allocation between sugar and molasses (molasses factor 0.109, D-02).</li>
@@ -344,23 +344,23 @@ def appendix_f():
 <ol>
 <li><code>pip install -r requirements.txt</code></li>
 <li>Place the raw files listed in Appendix D under <code>data/raw/</code> (see <code>DOWNLOAD_THESE_FILES.md</code>); check hashes against <code>data/fetch_meta/manifest.csv</code>.</li>
-<li><code>make test</code> — unit tests and a full synthetic-fixture run (outputs stamped NOT FOR PUBLICATION).</li>
-<li><code>make all</code> — stages S0–S7; any failed review stops the run. Outputs: <code>results/numbers.json</code>, <code>results/tables/</code>, <code>outputs/S7/*.png</code>.</li>
-<li><code>python3 scripts/taluka_sensitivity.py</code> — Table 7; <code>python3 scripts/exposure_overlap.py</code> — Table 5b; <code>python3 paper/pdf/tables_extra.py</code> — table macros.</li>
-<li><code>python3 scripts/audit_papers.py</code> — cross-paper number and wording audit against <code>paper/CONSISTENCY.md</code>.</li>
-<li><code>python3 paper/empirical/build.py</code> — this document.</li>
+<li><code>make test</code>: unit tests and a full synthetic-fixture run (outputs stamped NOT FOR PUBLICATION).</li>
+<li><code>make all</code>: stages S0–S7; any failed review stops the run. Outputs: <code>results/numbers.json</code>, <code>results/tables/</code>, <code>outputs/S7/*.png</code>.</li>
+<li><code>python3 scripts/taluka_sensitivity.py</code>: Table 7; <code>python3 scripts/exposure_overlap.py</code>: Table 5b; <code>python3 paper/pdf/tables_extra.py</code> — table macros.</li>
+<li><code>python3 scripts/audit_papers.py</code>: cross-paper number and wording audit against <code>paper/CONSISTENCY.md</code>.</li>
+<li><code>python3 paper/empirical/build.py</code>: this document.</li>
 </ol>"""
 
 
 # ------------------------------------------------------------------ assemble (reading order fixes citation numbers)
 html_parts = [front, abstract]
 html_parts.append(render("Introduction", intro))
-bg = render("Background and Related Work", bg_tex + "\n\n" +
+bg = render("Background and related work", bg_tex + "\n\n" +
             r"\subsection{Literature search}" + "\n\nWe searched the OpenAlex index on 12 December 2026 in the title and abstract fields with three queries (Table 0). Scopus and Web of Science were not searched. The search found no peer-reviewed study that assesses ethanol and data-centre water demand together for India or for any Indian state. " + bg_after + "\n\nXXFLOATLitXX\n")
 bg = bg.replace("<p>XXFLOATLitXX</p>", table_block("0", lit_tab, "Literature search, OpenAlex, 12 December 2026 (title and abstract fields)."))
 bg = bg.replace("(Table 0)", "(Table L1)").replace("Table 0 —", "Table L1 —")
 html_parts.append(bg)
-html_parts.append(render("Study Area and Policy Context", sec["Study area and policy context"]))
+html_parts.append(render("Study area and policy context", sec["Study area and policy context"]))
 html_parts.append(render("Methodology", method))
 impl_tex = qc.group(1) + (
     f"\n\n\\subsection{{Pipeline stages}}\n\nXXFLOATStagesXX\n\n\\subsection{{What the checks establish}}\n\n"
@@ -368,14 +368,14 @@ impl_tex = qc.group(1) + (
     "A synthetic-fixture run of the full pipeline precedes any real-data run, and its outputs are stamped NOT FOR PUBLICATION. "
     "Every raw file is listed with its size and SHA-256 hash (Appendix D), and every parameter decision is numbered (Appendix C). "
     "These checks show that the software works as specified. They say nothing about the research questions, which Section 6 answers from the real-data run.")
-impl = render("Implementation and Validation", impl_tex)
+impl = render("Implementation and validation", impl_tex)
 impl = impl.replace("<p>XXFLOATStagesXX</p>", table_block("S1", stage_tab, "Pipeline stages and their automatic reviews (<code>make all</code> runs them in order)."))
 html_parts.append(impl)
 html_parts.append(render("Results", sec["Results"]))
 html_parts.append(render("Discussion", sec["Discussion"]))
-html_parts.append(render("Policy Implications", sec["Policy implications and case box"]))
+html_parts.append(render("Policy implications", sec["Policy implications and case box"]))
 html_parts.append(render("Limitations", sec["Limitations"]))
-html_parts.append(render("Conclusion", sec["Conclusion and back matter"]))
+html_parts.append(render("Conclusion", sec["Conclusion"]))
 html_parts.append(decl)
 # references
 for k in bib:

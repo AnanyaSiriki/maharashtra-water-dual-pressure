@@ -63,6 +63,9 @@ FORBIDDEN = {  # superseded statements
     "negative as removal": r"(removes 135|subtracts 1,188)",
     "funding placeholder": r"to be confirmed by the authors before submission; list any funder|Funding and competing-interest statements are to be confirmed",
     "drought GRs not read": r"Cited as reported in press coverage; the GR texts were not consulted",
+    "net-new shown as zero": r"(net-new (column|framing)[^.]{0,40}reported as zero|is reported as zero)",
+    "old low/mid explanation": r"whose water adds nothing",
+    "literal tilde": r"et al\.~",
     "broken apostrophe": r"\w+ (s dominance|s data-centre water problem)",
 }
 
