@@ -51,11 +51,12 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
         if q in tab:
             ax.bar(x + (i - 0.5) * 0.38, tab[q], width=0.38,
                    label={"allocated": "Allocated", "diversion": "Diversion (maize water)"}[q])
-    ax.set_xticks(x, labels, fontsize=8, rotation=40, ha="right")
-    ax.set_ylabel("Incremental blue water vs 2025 (MCM/yr)")
-    ax.set_title("Ethanol: incremental blue water by accounting framing (never summed; net-new not estimated)")
+    ax.set_xticks(x, labels, fontsize=10.5, rotation=35, ha="right")
+    ax.tick_params(axis="y", labelsize=10.5)
+    ax.set_ylabel("Incremental blue water vs 2025 (MCM/yr)", fontsize=11)
+    ax.set_title("Ethanol: incremental blue water by accounting framing (never summed; net-new not estimated)", fontsize=12)
     ax.axhline(0, color="k", lw=0.6)
-    ax.legend(frameon=False)
+    ax.legend(frameon=False, fontsize=11)
     _save(fig, out / "fig2_ethanol_by_framing.png", synthetic)
     made.append("fig2_ethanol_by_framing.png")
 
@@ -91,6 +92,8 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
 
     for sector in ("eth", "dc"):
         s = pd.read_csv(stage_dir["S6"] / f"{sector}_sobol.csv")
+        # factors that do not enter this output (all indices exactly zero) are not drawn
+        s = s[(s[["S1", "ST", "S1_lo", "S1_hi", "ST_lo", "ST_hi"]] != 0).any(axis=1)].reset_index(drop=True)
         fig, ax = plt.subplots(figsize=(6, 0.45 * len(s) + 1.5))
         y = np.arange(len(s))
         ax.barh(y - 0.2, s["S1"], height=0.4, xerr=[s["S1"] - s["S1_lo"], s["S1_hi"] - s["S1"]], label="first-order")

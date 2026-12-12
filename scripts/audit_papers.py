@@ -52,7 +52,7 @@ H = {  # label: string that must appear (as printed, rounded)
 REQUIRED = {  # qualifications every paper must carry (review of 12 Dec 2026)
     "S1 interval is estimator variance": r"(untruncated|not a negative contribution)",
     "Thane exposure is not a strict hotspot": r"threshold-sensitive exposure signal",
-    "14x is a scenario-pair comparison": r"not (a comparison of )?total sectoral (water )?use",
+    "14x is a scenario-pair comparison": r"not (\S+ ){0,3}total sectoral (water )?use",  # allows a running header between words
 }
 FORBIDDEN = {  # superseded statements
     "old diversion definition": r"caused only by shifting cane",

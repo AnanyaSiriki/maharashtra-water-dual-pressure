@@ -122,7 +122,7 @@ TABS = {  # float -> (table number, macro, caption)
     "Eth": (1, "tabEthFull", "Incremental ethanol-related water relative to 2025 (million m³ per year), by accounting framing, blend scenario and feedstock mix. “Grain embedded” sums FCI rice and damaged-foodgrain water. Net-new is not estimated (Section 4.2)."),
     "DC": (2, "tabDC", "Data-centre water (MLD) by capacity pathway. Δ: increment over 2025. Indirect water is computed for the whole fleet (Total) and differenced against the same scenario's 2025 total (Δ); range from EWIF bounds 1.73–2.80 L/kWh. Low and mid are identical because the capacity records contain no under-construction or allotted projects."),
     "Hot": (3, "tabHot", "Ethanol groundwater and surface-water hotspot counts, 2035, 2026 stress year, allocated framing, by ISR threshold; last column: diversion framing at 5%."),
-    "Mun": (4, "tabMun", "Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply; “Deficit known” marks cities with a documented demand figure."),
+    "Mun": (4, "tabMun", "Data-centre municipal supply ratio, high scenario, 2026 stress year. ISR is incremental direct demand over municipal supply; “Deficit known” marks cities with a documented municipal demand figure."),
     "Ov": (5, "tabOv", "Overlap between ethanol and data-centre hotspot districts (5% threshold), across all scenario combinations."),
     "Sobol": (6, "tabSobol", "Sobol sensitivity indices for the 2030 outputs (first-order S<sub>1</sub>, total-order S<sub>T</sub> with bootstrap 95% interval). Only the factors varied in the uncertainty run are included; factors with zero indices are omitted. First-order intervals are wide (Section 6.6)."),
     "Exp": ("5b", "tabExp", "Overlap of ethanol and data-centre stress over the 288 combinations with an estimated framing: maximum strict overlap; number of combinations with exposure overlap (stress conditions ignored on both sides); and number with an ethanol hotspot under taluka rules A–C overlapping data-centre exposure. Source: results/tables/table8_exposure_overlap.csv (scripts/exposure_overlap.py)."),
@@ -135,7 +135,7 @@ FIGS = {
     "Hot": [(3, "fig4_ethanol_isr_normal_vs_drought.png", "District ethanol incremental supply ratio (higher blend, current mix, allocated framing, 2030) under 2024 and 2026 stress-year supply.", 82),
             (4, "fig5_ethanol_hotspot_map.png", "Ethanol incremental supply ratio by district, higher blend, current mix, allocated framing, 2030, for the 2024, 2026 and 2015–16 stress years. Outlined districts are hotspots at the 5% threshold.", 100),
             (5, "fig5b_hotspot_frequency_map.png", "Share of Monte Carlo draws (uncertainty run) in which each district is flagged as an ethanol hotspot.", 62)],
-    "Ov": [(8, "fig7_overlap_map.png", "Overlap test for 2030 (2015–16 stress year): ethanol hotspot districts and data-centre hotspot districts. No district is flagged for both.", 70)],
+    "Ov": [(8, "fig7_overlap_map.png", "Overlap test for one of the 432 combinations (2030, 2015–16 stress year): ethanol hotspot districts and data-centre hotspot districts. No district is flagged for both, as in every other combination.", 70)],
     "Sobol": [(6, "fig6_sobol_eth.png", "Sobol indices, ethanol model (2030), with 95% bootstrap intervals.", 72),
               (7, "fig6_sobol_dc.png", "Sobol indices, data-centre model (2030), with 95% bootstrap intervals.", 72)],
 }
@@ -229,7 +229,7 @@ lit_rows = [
 lit_tab = "<table><tr><th>#</th><th>Query (title and abstract)</th><th>Records</th><th>Screened</th><th>Outcome</th></tr>" + "".join(
     f"<tr><td>{a}</td><td><code>{html.escape(b)}</code></td><td class=num>{c}</td><td>{d}</td><td>{e}</td></tr>" for a, b, c, d, e in lit_rows) + "</table>"
 bg_tex = lit_par.split("We searched the OpenAlex index")[0]
-bg_after = "To our knowledge this is the first sub-state joint assessment of the two sectors in India."
+bg_after = "To the best of our knowledge, this study provides an early sub-state assessment of the combined water-demand implications of ethanol blending and data-centre expansion in India."
 background_html = None  # built after intro so that citation numbers follow reading order
 
 # ------------------------------------------------------------------ section 5: implementation and validation
@@ -264,7 +264,7 @@ def appendix_a():
 <p class="eq">ISR<sub>gw</sub> = <i>g</i> · Δ<i>W</i><sub>d,s,y</sub> / <i>H</i><sub>d</sub>, &nbsp;&nbsp; <i>H</i><sub>d</sub> = extractable resource<sub>d</sub> − current extraction<sub>d</sub> (CGWB 2025)</p>
 <p class="eq">ISR<sub>sw</sub> = (1 − <i>g</i>) · Δ<i>W</i><sub>d,s,y</sub> / <i>S</i><sub>r(d),z</sub>, &nbsp;&nbsp; <i>S</i>: live storage of the district's WRD region on 15 October of <i>z</i> (±10 days). Units: Mm³/yr over Mm³, so ISR<sub>sw</sub> is a demand-to-storage ratio, not a share of annual supply.</p>
 <p class="eq">ISR<sub>mun</sub> = Δ<i>D</i><sub>c,s,y</sub> / supply<sub>c</sub>, &nbsp;&nbsp; Δ<i>D</i>: incremental direct data-centre demand of cluster <i>c</i></p>
-<p><b>A.2 Hotspot rule.</b> A unit is a hotspot at threshold θ ∈ {0.025, <b>0.05</b>, 0.10} if ISR ≥ θ <i>and</i> its denominator is stressed: groundwater — district stage of extraction ≥ 70% (semi-critical or worse, CGWB bands); surface water — live storage below 50% of design capacity, or below 65%, or more than 20% below the WRD 10-year mean for the date; municipal — a documented deficit (demand above supply). A unit whose denominator cannot be tested (no demand figure) reports its ratio but is not a hotspot. <b>Exposure</b> is ISR ≥ θ with the stress condition ignored; it is used only for the overlap check (Table 5b).</p>
+<p><b>A.2 Hotspot rule.</b> A unit is a hotspot at threshold θ ∈ {0.025, <b>0.05</b>, 0.10} if ISR ≥ θ <i>and</i> its denominator is stressed: groundwater — district stage of extraction ≥ 70% (semi-critical or worse, CGWB bands); surface water — live storage below 50% of design capacity, or below 65%, or more than 20% below the WRD 10-year mean for the date; municipal — a documented deficit (demand above supply). A unit whose denominator cannot be tested (no documented municipal demand figure) reports its ratio but is not a hotspot. <b>Exposure</b> is ISR ≥ θ with the stress condition ignored; it is used only for the overlap check (Table 5b).</p>
 <p><b>A.3 Ethanol framings</b> (never summed).</p>
 <ul>
 <li><b>Allocated:</b> crop blue water attributable to the ethanol feedstock volume, with economic allocation between sugar and molasses (molasses factor 0.109, D-02).</li>
