@@ -253,7 +253,6 @@ decl = """
 <p><b>CRediT authorship contribution statement.</b> <b>Ananya Siriki:</b> Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft. <b>Dr Amrutha K</b> and <b>Dr Smera C:</b> Supervision, Writing – review and editing. <i>[Draft allocation; to be confirmed by all authors.]</i></p>
 <p><b>Declaration of competing interest.</b> The authors declare no competing interests.</p>
 <p><b>Funding.</b> This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.</p>
-<p><b>Use of AI tools.</b> An AI assistant (Claude, Anthropic) was used to help write and run the analysis code, to check numbers against the pipeline outputs and to draft and edit the manuscript text. The authors specified the research design, reviewed the outputs and take responsibility for the content.</p>
 <p><b>Data and code availability.</b> Pipeline code, configuration, the decision log (D-01 to D-34) and the raw-file manifest with SHA-256 hashes are available at https://github.com/AnanyaSiriki/maharashtra-water-dual-pressure; an archived release will be deposited with a DOI. Raw files that cannot be redistributed (IMD gridded binaries) are listed with their hashes and download sources.</p>
 """
 
