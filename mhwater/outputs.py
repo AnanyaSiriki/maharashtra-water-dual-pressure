@@ -53,7 +53,7 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
                    label={"allocated": "Allocated", "diversion": "Diversion (maize water)"}[q])
     ax.set_xticks(x, labels, fontsize=10.5, rotation=35, ha="right")
     ax.tick_params(axis="y", labelsize=10.5)
-    ax.set_ylabel("Incremental blue water vs 2025 (MCM/yr)", fontsize=11)
+    ax.set_ylabel("Incremental blue water vs 2025 (Mm³/yr)", fontsize=11)
     ax.set_title("Ethanol: incremental blue water by accounting framing (never summed; net-new not estimated)", fontsize=12)
     ax.axhline(0, color="k", lw=0.6)
     ax.legend(frameon=False, fontsize=11)
@@ -66,9 +66,11 @@ def figures(stage_dir: dict[str, Path], out: Path, synthetic: bool) -> list[str]
     piv.index = [str(c).capitalize() for c in piv.index]
     fig, ax = plt.subplots(figsize=(6, 4))
     piv.plot.bar(ax=ax, rot=0)
+    for cont in ax.containers:                       # value labels so the small low/mid bars stay readable
+        ax.bar_label(cont, fmt="%.2f", fontsize=8, padding=2)
     ax.set_ylabel("Incremental direct water vs 2025 (MLD)")
     ax.set_xlabel("Capacity scenario")
-    ax.set_title("Data centres: direct water by scenario")
+    ax.set_title("Data centres: direct water by scenario (low = mid: no under-construction or allotted records)", fontsize=9)
     ax.legend(title="Year", frameon=False)
     _save(fig, out / "fig3_datacentre_scenarios.png", synthetic)
     made.append("fig3_datacentre_scenarios.png")
@@ -217,7 +219,7 @@ def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path |
             _draw(ax, polys, g["isr"].to_dict(), cmap, norm, g[hc].to_dict())
             ax.set_title(f"Stress year {sy}", fontsize=10)
         fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), ax=list(axes), shrink=0.7,
-                     label=f"Incremental stress ratio (outlined: hotspot at {threshold:g})")
+                     label=f"ISR (outlined: hotspot, ISR ≥ {threshold:g})")
         fig.suptitle("Ethanol, higher blend, current mix, allocated framing, 2030", fontsize=10)
         _save_noTight(fig, out / "fig5_ethanol_hotspot_map.png", synthetic)
         made.append("fig5_ethanol_hotspot_map.png")
