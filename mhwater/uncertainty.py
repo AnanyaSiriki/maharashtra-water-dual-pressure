@@ -69,7 +69,11 @@ def sobol(f, ft: pd.DataFrame, n_base: int, seed: int, n_boot: int = 200) -> pd.
         var = np.var(np.concatenate([fA[idx], fB[idx]]))
         if var <= 0:
             return np.zeros(k), np.zeros(k)
-        s1 = np.array([np.mean(fB[idx] * (fAB[i][idx] - fA[idx])) / var for i in range(k)])
+        # Saltelli (2010) first-order estimator on centred outputs: subtracting the sample mean leaves the
+        # estimand unchanged but removes the large-mean noise that otherwise makes S1 intervals extremely wide
+        # (same practice as SALib). The total-order (Jansen) estimator is unaffected by centring.
+        mu = np.mean(np.concatenate([fA[idx], fB[idx]]))
+        s1 = np.array([np.mean((fB[idx] - mu) * (fAB[i][idx] - fA[idx])) / var for i in range(k)])
         st = np.array([0.5 * np.mean((fA[idx] - fAB[i][idx]) ** 2) / var for i in range(k)])
         return s1, st
 

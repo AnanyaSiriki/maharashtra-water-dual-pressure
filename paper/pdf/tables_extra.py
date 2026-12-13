@@ -19,7 +19,7 @@ def put(name, body):
 
 t2 = pd.read_csv('results/tables/table2_datacentre_mld.csv')
 rows = "".join(f"{r.scenario.capitalize()} & {r.year} & {r.direct_incremental_mld:.2f} & {r.indirect_total_mld:.1f} & "
-               f"{r.indirect_incremental_mld:.1f} & {r.indirect_incremental_mld_low:.1f}--{r.indirect_incremental_mld_high:.1f}\\\\\n"
+               f"{r.indirect_incremental_mld:.1f} & " + ("--" if abs(r.indirect_incremental_mld_high) < 0.05 else f"{r.indirect_incremental_mld_low:.1f}--{r.indirect_incremental_mld_high:.1f}") + "\\\\\n"
                for r in t2.sort_values(['scenario', 'year'], key=lambda c: c.map({'low': 0, 'mid': 1, 'high': 2}) if c.name == 'scenario' else c).itertuples())
 put('tabDC', "\\begin{tabular}{@{}llrrrr@{}}\\toprule & & Direct & \\multicolumn{3}{c}{Indirect}\\\\\\cmidrule(l){4-6}\n"
     "Scenario & Year & $\\Delta$ & Total & $\\Delta$ & $\\Delta$ range\\\\\\midrule\n" + rows + "\\bottomrule\\end{tabular}")
@@ -31,8 +31,10 @@ rows = ""
 for sec, f in (('Ethanol', 'eth'), ('Data centre', 'dc')):
     for x in pd.read_csv(f'outputs/S6/{f}_sobol.csv').itertuples():
         if x.factor in lab:
-            rows += f"{sec} & {lab[x.factor]} & {x.S1:.2f} & {x.ST:.2f} & {x.ST_lo:.2f}--{x.ST_hi:.2f}\\\\\n"
-put('tabSobol', "\\begin{tabular}{@{}llrrc@{}}\\toprule Sector & Factor & $S_1$ & $S_T$ & $S_T$ 95\\% CI\\\\\\midrule\n" + rows + "\\bottomrule\\end{tabular}")
+            n3 = lambda v: f"{v:.3f}".replace("-", "$-$")
+            rows += (f"{sec} & {lab[x.factor]} & {n3(x.S1)} & {n3(x.S1_lo)}--{n3(x.S1_hi)} & "
+                     f"{n3(x.ST)} & {n3(x.ST_lo)}--{n3(x.ST_hi)}\\\\\n")
+put('tabSobol', "\\begin{tabular}{@{}llrcrc@{}}\\toprule Sector & Factor & $S_1$ & 95\\% CI & $S_T$ & 95\\% CI\\\\\\midrule\n" + rows + "\\bottomrule\\end{tabular}")
 
 o = pd.read_csv('results/tables/table8_exposure_overlap.csv')
 rows = ""

@@ -1,6 +1,6 @@
 # S6 review: Uncertainty and sensitivity
 
-Generated 2026-12-11T17:07:23. Output fingerprint `a24451cb24586eef`.
+Generated 2026-12-13T16:24:26. Output fingerprint `b493321b9333fb8c`.
 
 **Automatic review: PASSED** (7 pass, 0 warn, 0 fail)
 
@@ -8,9 +8,9 @@ Generated 2026-12-11T17:07:23. Output fingerprint `a24451cb24586eef`.
 | --- | --- | --- |
 | factor ranges are ordered low <= mode <= high | PASS |  |
 | eth: first-order <= total index (within sampling error) | PASS |  |
-| eth: indices converged (full vs half sample, max diff <= 0.1) | PASS | max diff 0.012 |
+| eth: indices converged (full vs half sample, max diff <= 0.1) | PASS | max diff 0.008 |
 | dc: first-order <= total index (within sampling error) | PASS |  |
-| dc: indices converged (full vs half sample, max diff <= 0.1) | PASS | max diff 0.020 |
+| dc: indices converged (full vs half sample, max diff <= 0.1) | PASS | max diff 0.010 |
 | ethanol_total_inc_mcm: deterministic run inside the 1-99% MC range | PASS |  |
 | dc_total_inc_mld: deterministic run inside the 1-99% MC range | PASS |  |
 

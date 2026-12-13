@@ -46,6 +46,6 @@ All three papers (11-page IEEE `paper/pdf/full.tex`, 6-page IEEE `paper/pdf/conf
 | Strict overlap, 432 combinations (incl. net-new) | 0 | S5/overlap.csv |
 | Exposure overlap at 5% and 10%, 288 combinations (allocated, diversion) | 0 | table8_exposure_overlap |
 | Exposure overlap at 2.5% | Thane, 12 of 288 (cane-heavy, allocated, high DC; ethanol ISR_gw 2.7–4.1%). Not a strict hotspot on either side (groundwater safe; NMMC deficit undocumented): a threshold-sensitive exposure signal, not an established conflict | table8_exposure_overlap |
-| Sobol S_T (95% bootstrap CI), molasses allocation | 0.60 (0.55–0.67) | S6/eth_sobol.csv |
+| Sobol S_T (95% bootstrap CI), molasses allocation | 0.60 (0.545–0.675) | S6/eth_sobol.csv |
 | Sobol S_T, high-path realisation | 0.74 (0.67–0.82) | S6/dc_sobol.csv |
-| Sobol S_1 intervals | untruncated percentile bootstrap, wide (e.g. molasses allocation −0.58 to 1.92): a negative bound is estimator variance, not a negative contribution; S_1 not resolved at base 512, only S_T interpreted | S6 |
+| Sobol S_1 | Saltelli (2010) on mean-centred outputs (fix of 13 Dec 2026; before centring the intervals were −0.58 to 1.92). Molasses allocation S_1 0.598 (0.525–0.671). S_1 ≈ S_T for all factors; S_1 > S_T by 0.001 for closed-loop and evaporative WUE is estimator noise (S_1 CI contains S_T). N(k+2) = 4,608 runs per sector | S6 |

@@ -1,6 +1,6 @@
 import re, subprocess, pandas as pd
 T='../../results/tables/'
-f1=lambda x:f"{x:,.1f}".replace('-','−')
+f1=lambda x:f"{x:,.1f}".replace('-','−').replace('−0.0','0.0')
 # ---- Table: ethanol increments (higher_blend + e20 hold)
 t1=pd.read_csv(T+'table1_ethanol_incremental_mcm.csv')
 names={'current_mix':'Current mix','cane_heavy':'Cane-heavy','grain_pivot':'Grain pivot','zero_diversion':'Zero diversion'}

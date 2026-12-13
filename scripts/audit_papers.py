@@ -50,7 +50,7 @@ H = {  # label: string that must appear (as printed, rounded)
     "exposure 2.5% Thane": "Thane",
 }
 REQUIRED = {  # qualifications every paper must carry (review of 12 Dec 2026)
-    "S1 interval is estimator variance": r"(untruncated|not a negative contribution)",
+    "S1 > ST explained as estimator noise": r"estimator noise",
     "Thane exposure is not a strict hotspot": r"threshold-sensitive exposure signal",
     "14x is a scenario-pair comparison": r"not (\S+ ){0,3}total sectoral (water )?use",  # allows a running header between words
 }
@@ -66,6 +66,7 @@ FORBIDDEN = {  # superseded statements
     "net-new shown as zero": r"(net-new (column|framing)[^.]{0,40}reported as zero|is reported as zero)",
     "old low/mid explanation": r"whose water adds nothing",
     "literal tilde": r"et al\.~",
+    "old uncentred S1 interval": r"1\.92",
     "broken apostrophe": r"\w+ (s dominance|s data-centre water problem)",
 }
 
