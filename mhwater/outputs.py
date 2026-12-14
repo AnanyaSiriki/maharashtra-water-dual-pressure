@@ -218,8 +218,9 @@ def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path |
             g = sel[sel["stress_year"].astype(str) == sy].set_index("district")
             _draw(ax, polys, g["isr"].to_dict(), cmap, norm, g[hc].to_dict())
             ax.set_title(f"Stress year {sy}", fontsize=10)
-        fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), ax=list(axes), shrink=0.7,
-                     label=f"ISR (outlined: hotspot, ISR ≥ {threshold:g})")
+        cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), ax=list(axes), shrink=0.7,
+                          ticks=np.arange(0, vmax + 1e-9, 0.05), format="%.2f")
+        cb.set_label(f"ISR (outlined: hotspot, ISR ≥ {threshold:g})", fontsize=9)
         fig.suptitle("Ethanol, higher blend, current mix, allocated framing, 2030", fontsize=10)
         _save_noTight(fig, out / "fig5_ethanol_hotspot_map.png", synthetic)
         made.append("fig5_ethanol_hotspot_map.png")
@@ -250,7 +251,7 @@ def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path |
             from matplotlib.patches import Patch
             ax.legend(handles=[Patch(color=c, label=l) for c, l in zip(cmap.colors, ["neither", "ethanol hotspot",
                                                                                      "data-centre hotspot", "both"])],
-                      loc="upper left", bbox_to_anchor=(1.0, 1.0), frameon=False, fontsize=8)
+                      loc="lower left", frameon=True, framealpha=0.9, fontsize=8)
             ax.set_title(f"Overlap (RQ3), 2030, stress year {r['stress_year']}", fontsize=10)
             _save_noTight(fig, out / "fig7_overlap_map.png", synthetic)
             made.append("fig7_overlap_map.png")
