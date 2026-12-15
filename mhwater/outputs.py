@@ -190,6 +190,20 @@ def _draw(ax, polys, values: dict, cmap, norm, edge: dict | None = None):
         s.set_visible(False)
 
 
+def _label(ax, polys, names, fontsize=7):
+    """Write district names at their polygon centroids, with a white halo for legibility."""
+    from matplotlib import patheffects
+    from . import parsers
+    for n in sorted(names):
+        if n in polys:
+            y, x = parsers.centroid(polys[n])   # centroid returns (lat, lon)
+            ha = "center"
+            if n == "Thane":                    # coastal: label over the sea so it does not cover Ahmednagar
+                x, ha = x - 0.25, "right"
+            ax.text(x, y, n, fontsize=fontsize, ha=ha, va="center", color="black",
+                    path_effects=[patheffects.withStroke(linewidth=2.2, foreground="white")])
+
+
 def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path | None,
          threshold: float = 0.05) -> tuple[list[str], list[str]]:
     """District maps: ethanol ISR with hotspots outlined, MC hotspot frequency, and the RQ3 overlap."""
@@ -217,6 +231,7 @@ def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path |
         for ax, sy in zip(axes, sys_):
             g = sel[sel["stress_year"].astype(str) == sy].set_index("district")
             _draw(ax, polys, g["isr"].to_dict(), cmap, norm, g[hc].to_dict())
+            _label(ax, polys, set(g.index[g[hc].astype(bool)]) | {"Thane"})
             ax.set_title(f"Stress year {sy}", fontsize=10)
         cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), ax=list(axes), shrink=0.7,
                           ticks=np.arange(0, vmax + 1e-9, 0.05), format="%.2f")
@@ -248,11 +263,12 @@ def maps(stage_dir: dict[str, Path], out: Path, synthetic: bool, geojson: Path |
             _draw_cat = {k: float(v) for k, v in code.items()}
             fig, ax = plt.subplots(figsize=(5.2, 4.8))
             _draw(ax, polys, _draw_cat, cmap, colors.Normalize(0, 3))
+            _label(ax, polys, (ed | dd | {"Thane"}) & set(polys))
             from matplotlib.patches import Patch
             ax.legend(handles=[Patch(color=c, label=l) for c, l in zip(cmap.colors, ["neither", "ethanol hotspot",
                                                                                      "data-centre hotspot", "both"])],
-                      loc="lower left", frameon=True, framealpha=0.9, fontsize=8)
-            ax.set_title(f"Overlap (RQ3), 2030, stress year {r['stress_year']}", fontsize=10)
+                      loc="lower right", frameon=True, framealpha=0.9, fontsize=8)
+            ax.set_title(f"Overlap, 2030, stress year {r['stress_year']} (one illustrative combination)", fontsize=9)
             _save_noTight(fig, out / "fig7_overlap_map.png", synthetic)
             made.append("fig7_overlap_map.png")
     return made, notes

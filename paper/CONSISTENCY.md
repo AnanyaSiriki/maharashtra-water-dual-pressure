@@ -49,3 +49,13 @@ All three papers (11-page IEEE `paper/pdf/full.tex`, 6-page IEEE `paper/pdf/conf
 | Sobol S_T (95% bootstrap CI), molasses allocation | 0.60 (0.545–0.675) | S6/eth_sobol.csv |
 | Sobol S_T, high-path realisation | 0.74 (0.67–0.82) | S6/dc_sobol.csv |
 | Sobol S_1 | Saltelli (2010) on mean-centred outputs (fix of 13 Dec 2026; before centring the intervals were −0.58 to 1.92). Molasses allocation S_1 0.598 (0.525–0.671). S_1 ≈ S_T for all factors; S_1 > S_T by 0.001 for closed-loop and evaporative WUE is estimator noise (S_1 CI contains S_T). N(k+2) = 4,608 runs per sector | S6 |
+
+## Additions, 15 Dec 2026 (review of the 6-page paper)
+
+| Item | Definition or value |
+|---|---|
+| Accounting boundary, data centres | Direct = WUE (The Green Grid: site water use per kWh IT, includes recycled water). Indirect = thermal share (0.60–0.80) × specific water consumption (CEA 2022-23 emission report: 3.02 / 2.89 m³/MWh; norm 3.5). CEA's water-audit SoP (Nov 2026) defines SWC as **freshwater drawn** per MWh. Both components are intake measures, not evaporation. Ethanol allocated water is crop **consumptive** blue water. The 14× ratio therefore compares consumption with intake: a scale comparison only. |
+| Municipal sourcing | ISR_mun counts all direct demand as potable supply, an upper bound. Amazon Thane declares 115 of 125 KLD as treated sewage; at that split Navi Mumbai high-2035 ISR = 0.0796 × 10/125 = 0.64% ("about 0.6%"). |
+| Sobol reading | S_T ranks factors; S_1 used only as an interaction check. Max \|S_1 − S_T\| = 0.0087 (data centres), 0.0035 (ethanol), stated as "within 0.01". |
+| Indirect water location | Statewide generation footprint; not assigned to plants. Do not say it "falls at power plants". |
+| Surface ratio | Regional storage-stress proxy shared by districts of a WRD region; not a district's available water. |
