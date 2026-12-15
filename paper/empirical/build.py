@@ -199,8 +199,7 @@ Study classification: all four research questions are answered. H1 holds where e
 
 abstract = """
 <h2 class="nonum">Abstract</h2>
-<p>Do ethanol blending and data-centre expansion put new water demand on the same places in Maharashtra, and where does each increment exceed the local supply that serves it?</p>
-<p>Both sectors are expanding rapidly in Maharashtra, India, and both are debated as new claims on scarce water. We estimate each sector's incremental water demand for 2030 and 2035 relative to 2025 and compare it at district scale with the water available to it (the incremental supply ratio, ISR): groundwater headroom, regional reservoir storage and municipal supply. Ethanol water is kept in accounting framings that are never summed (allocated, diversion and net-new; net-new is not estimated); data-centre water is split into direct cooling and indirect power-generation water. Three stress years are evaluated: a normal year (2024), the 2026 drought and the 2015–16 drought.</p>
+<p>We test whether ethanol blending and data-centre expansion put new water demand on the same places in Maharashtra, India, and where each increment exceeds the local supply that serves it. Both sectors are expanding, and both are debated as new claims on scarce water. We estimate each sector's incremental water demand for 2030 and 2035 relative to 2025 and compare it at district scale with the water available to it (the incremental supply ratio, ISR): groundwater headroom, regional reservoir storage and municipal supply. Ethanol water is kept in accounting framings that are never summed (allocated, diversion and net-new; net-new is not estimated); data-centre water is split into direct cooling and indirect power-generation water. Three stress years are evaluated: a normal year (2024), the 2026 drought and the 2015–16 drought.</p>
 <p>Main results:</p>
 <ul>
 <li>RQ1. Under a 27–30% blend with a cane-heavy feedstock mix, allocated crop water rises by 1,667 million m³ per year in 2030 and 2,218 million m³ in 2035; under a grain-pivot mix it is 451 and 135 million m³ below the 2025 value. Process water alone is 2.7–3.8 million m³ per year.</li>
@@ -208,13 +207,13 @@ abstract = """
 <li>RQ3. Groundwater ratios flag Ahmednagar, Solapur and Jalgaon under cane-heavy and current-mix feedstocks and none under grain-pivot or zero-diversion mixes. No municipal hotspot is identified under the deficit rule, but Navi Mumbai's supply ratio reaches 8.0% in the high 2035 case and its deficit is undocumented.</li>
 <li>RQ4. Because no data-centre hotspot exists, the strict overlap test is empty in all 432 combinations; an exposure test that ignores stress labels finds no overlap at 5% or 10% and Thane in 12 of 288 combinations at 2.5%. Neither result rules out competition for water. Among the parameters varied, molasses allocation (total-order Sobol index 0.60) and the high 2030 data-centre pathway (0.74) dominate output variance.</li>
 </ul>
-<p>Ethanol stress is inland and groundwater-driven; direct data-centre demand falls on coastal and Pune municipal systems, and indirect water is a statewide generation footprint. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated. A taluka-label sensitivity shows that the hotspot list would grow if districts were labelled by their most stressed taluka. All results are scenarios, not forecasts.</p>
+<p>Ethanol stress is inland and groundwater-driven; direct data-centre demand falls on coastal and Pune municipal systems, and indirect water is a statewide generation footprint. Irrigation inputs are state-level proxies, so net-new ethanol demand is not estimated, and all results are scenarios, not forecasts. A taluka-label sensitivity shows that the hotspot list would grow if districts were labelled by their most stressed taluka.</p>
 <p class="kw"><b>Keywords:</b> ethanol blending; data centres; water stress; groundwater; spatial decoupling; Maharashtra</p>
 <p><b>Highlights</b></p>
 <ul>
 <li>Ethanol blending and data centres are compared on one water-stress scale.</li>
 <li>The feedstock mix sets the sign of ethanol's water increment.</li>
-<li>Ethanol stress is inland and groundwater-driven; data-centre demand is coastal.</li>
+<li>Ethanol stress is inland and groundwater-driven; direct data-centre demand is coastal.</li>
 <li>Ethanol and data-centre stress do not overlap at the 5% threshold, even with stress labels ignored.</li>
 <li>Hotspot lists change if districts are labelled by taluka-level groundwater status.</li>
 </ul>
